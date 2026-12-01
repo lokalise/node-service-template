@@ -1,5 +1,10 @@
 # Changelog
 
+## [2.0.4] - 2026-12-01
+
+- Bump `awilix` to 14.0.1 and `opinionated-machine` to 14.0.0. With awilix 14, a disposed container throws on resolve, and `TestContext.destroy()` disposes the container. opinionated-machine 14 gives each test context a new container, so [TestContext.ts](apps/service/test/TestContext.ts) no longer creates one in the constructor: the `AwilixManager` is created in `resolveExternalDependencies(diContainer)`, bound to that test context's container. Services that copied the old `TestContextFactory` must make the same change when they bump awilix
+- awilix 14 also changes disposal: `dispose()` waits for all disposers and rejects with an `AggregateError` holding every error, disposers run in reverse order, and nothing new is resolved while the container is being disposed. See the [awilix changelog](https://github.com/jeffijoe/awilix/blob/master/CHANGELOG.md)
+
 ## [2.0.3] - 2026-11-20
 
 - Bump `@lokalise/config` to 1.0.3. `APP_PORT` now accepts `0`, so the OS can pick a free port (e.g. in tests); `REDIS_PORT` still requires 1-65535. [environment-variables.md](apps/service/docs/environment-variables.md) is regenerated (`pnpm run docs:generate` in `apps/service`), since `docs:validate` in `lint` fails until it is. 1.0.2 also requires `envase` 2.1.0 or later as a peer dependency; the template already uses 2.1.0

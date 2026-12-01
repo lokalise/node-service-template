@@ -1,6 +1,6 @@
 import { OpenTelemetryTransactionManager } from '@lokalise/fastify-extras'
 import { globalLogger } from '@lokalise/node-core'
-import { createContainer } from 'awilix'
+import type { AwilixContainer } from 'awilix'
 import { AwilixManager } from 'awilix-manager'
 import { AbstractTestContextFactory, type DIContext } from 'opinionated-machine'
 import type { AppInstance } from '../src/app.ts'
@@ -17,30 +17,27 @@ class TestContextFactory extends AbstractTestContextFactory<
   Config
 > {
   constructor() {
-    const diContainer = createContainer<any>({
-      injectionMode: 'PROXY',
-    })
+    super({ logger: globalLogger }, ALL_MODULES)
+  }
 
-    const awilixManager = new AwilixManager({
-      diContainer,
-      asyncDispose: true,
-      asyncInit: true,
-      eagerInject: true,
-    })
-
+  // The AwilixManager is bound to the container, and each test context gets a new container.
+  protected override resolveExternalDependencies(
+    diContainer: AwilixContainer<Dependencies>,
+  ): ExternalDependencies {
     const fakeApp: Partial<AppInstance> = {
       openTelemetryTransactionManager: OpenTelemetryTransactionManager.createDisabled(),
-      awilixManager,
+      awilixManager: new AwilixManager({
+        diContainer,
+        asyncDispose: true,
+        asyncInit: true,
+        eagerInject: true,
+      }),
     }
 
-    super(
-      {
-        app: fakeApp as AppInstance,
-        logger: globalLogger,
-      },
-      ALL_MODULES,
-      diContainer,
-    )
+    return {
+      app: fakeApp as AppInstance,
+      logger: globalLogger,
+    }
   }
 
   resolveBaseAppConfig() {
