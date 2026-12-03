@@ -8,6 +8,11 @@
 - Errors are logged under `err`: `logger.error({ err }, 'message')` instead of `resolveGlobalErrorLogObject(err)` or `stdSerializers.err`. The request id goes in `x-request-id` next to it. [serverInternal.ts](apps/service/src/serverInternal.ts) loads the config with `runOrExit` instead of `executeAndHandleGlobalErrors`
 - Bump `@lokalise/fastify-extras` to 37.1.0, `@lokalise/background-jobs-common` to 18, `@lokalise/aws-config` to 12, `@lokalise/healthcheck-utils` to 8.0.2, `@message-queue-toolkit/core`, `sns` and `sqs` to 28 and `@message-queue-toolkit/amqp` to 26, the versions built on observability. aws-config 12 marks `AWS_SECRET_ACCESS_KEY` as sensitive, so [environment-variables.md](apps/service/docs/environment-variables.md) is regenerated
 
+## [2.1.1] - 2026-12-03
+
+- Import `Either` from `@lokalise/universal-ts-utils/either` instead of `@lokalise/node-core`, which is deprecated. The type is the same, so `success()` and `failure()` results don't change
+- [FakeConsumerErrorResolver.ts](apps/service/test/fakes/FakeConsumerErrorResolver.ts) takes the return type of `processError` from `AmqpConsumerErrorResolver` instead of importing `InternalError` from node-core. The Message Queue Toolkit still types it with node-core's `InternalError`, so it can't use `@lokalise/errors` yet
+
 ## [2.0.4] - 2026-12-01
 
 - Bump `awilix` to 14.0.1 and `opinionated-machine` to 14.0.0. With awilix 14, a disposed container throws on resolve, and `TestContext.destroy()` disposes the container. opinionated-machine 14 gives each test context a new container, so [TestContext.ts](apps/service/test/TestContext.ts) no longer creates one in the constructor: the `AwilixManager` is created in `resolveExternalDependencies(diContainer)`, bound to that test context's container. Services that copied the old `TestContextFactory` must make the same change when they bump awilix
