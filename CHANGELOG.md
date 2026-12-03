@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.1.0] - 2026-12-03
+
+- Take logging, error reporting and tracing from [`@lokalise/observability`](https://www.npmjs.com/package/@lokalise/observability) instead of `@lokalise/node-core`. node-core stays for `Either` and `InternalError`. `@bugsnag/node` and `@opentelemetry/api` are now direct dependencies, since observability has them as optional peers
+- Bugsnag is no longer a Fastify plugin. [CommonModule.ts](apps/service/src/infrastructure/CommonModule.ts) registers `errorReporter` as a `BugsnagErrorReporter` when `BUGSNAG_ENABLED` is on and a `NoopErrorReporter` otherwise, and [app.ts](apps/service/src/app.ts) resolves it from the container for the error handler and `unhandledExceptionPlugin`. `bugsnagPlugin` and `reportErrorToBugsnag` are gone. Don't start another Bugsnag client in the same process, or uncaught errors are reported twice
+- `transactionObservabilityManager` is an `OpenTelemetryTransactionManager` created in [CommonModule.ts](apps/service/src/infrastructure/CommonModule.ts). `openTelemetryTransactionManagerPlugin` is gone, and the test app no longer passes `openTelemetryTransactionManager` as an external dependency
+- Errors are logged under `err`: `logger.error({ err }, 'message')` instead of `resolveGlobalErrorLogObject(err)` or `stdSerializers.err`. The request id goes in `x-request-id` next to it. [serverInternal.ts](apps/service/src/serverInternal.ts) loads the config with `runOrExit` instead of `executeAndHandleGlobalErrors`
+- Bump `@lokalise/fastify-extras` to 37.1.0, `@lokalise/background-jobs-common` to 18, `@lokalise/aws-config` to 12, `@lokalise/healthcheck-utils` to 8.0.2, `@message-queue-toolkit/core`, `sns` and `sqs` to 28 and `@message-queue-toolkit/amqp` to 26, the versions built on observability. aws-config 12 marks `AWS_SECRET_ACCESS_KEY` as sensitive, so [environment-variables.md](apps/service/docs/environment-variables.md) is regenerated
+
 ## [2.0.4] - 2026-12-01
 
 - Bump `awilix` to 14.0.1 and `opinionated-machine` to 14.0.0. With awilix 14, a disposed container throws on resolve, and `TestContext.destroy()` disposes the container. opinionated-machine 14 gives each test context a new container, so [TestContext.ts](apps/service/test/TestContext.ts) no longer creates one in the constructor: the `AwilixManager` is created in `resolveExternalDependencies(diContainer)`, bound to that test context's container. Services that copied the old `TestContextFactory` must make the same change when they bump awilix
