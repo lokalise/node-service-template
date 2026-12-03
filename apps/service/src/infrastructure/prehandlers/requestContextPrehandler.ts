@@ -1,7 +1,7 @@
 import { randomUUID } from 'node:crypto'
 
 import type { RequestContext } from '@lokalise/fastify-extras'
-import type { CommonLogger } from '@lokalise/node-core'
+import type { CommonLogger } from '@lokalise/observability'
 import type { ConsumerBaseMessageType, Prehandler } from '@message-queue-toolkit/core'
 
 export type RequestContextPreHandlerOutput = {

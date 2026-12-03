@@ -1,11 +1,9 @@
 import { randomUUID } from 'node:crypto'
 
-import type { ErrorReporter, TransactionObservabilityManager } from '@lokalise/node-core'
-import { resolveGlobalErrorLogObject } from '@lokalise/node-core'
+import type { ErrorReporter, TransactionObservabilityManager } from '@lokalise/observability'
 import type { FastifyBaseLogger } from 'fastify'
 import type { Redis } from 'ioredis'
 import type { PublicDependencies } from 'opinionated-machine'
-import { stdSerializers } from 'pino'
 import type { LockOptions } from 'redis-semaphore'
 import { Mutex } from 'redis-semaphore'
 import type { ToadScheduler } from 'toad-scheduler'
@@ -67,14 +65,8 @@ export function createTask(logger: FastifyBaseLogger, job: AbstractPeriodicJob) 
     () => {
       return job.process(executorId)
     },
-    (error) => {
-      logger.error(
-        stdSerializers.err({
-          name: error.name,
-          message: error.message,
-          stack: error.stack,
-        }),
-      )
+    (err) => {
+      logger.error({ err }, 'Periodic job failed')
     },
   )
 }
@@ -162,10 +154,7 @@ export abstract class AbstractPeriodicJob {
 
       await this.processInternal(executionUuid)
     } catch (err) {
-      logger.error({
-        ...resolveGlobalErrorLogObject(err, executionUuid),
-        msg: 'Error during periodic job execution',
-      })
+      logger.error({ err, 'x-request-id': executionUuid }, 'Error during periodic job execution')
 
       if (err instanceof Error) {
         this.errorReporter.report({

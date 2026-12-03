@@ -221,7 +221,7 @@
   Type: `string`  
   Description: AWS access key ID for programmatic access
 
-- `AWS_SECRET_ACCESS_KEY` (optional)  
+- `AWS_SECRET_ACCESS_KEY` (optional, sensitive)  
   Type: `string`  
   Description: AWS secret access key for programmatic access
 

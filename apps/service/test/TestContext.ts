@@ -1,5 +1,4 @@
-import { OpenTelemetryTransactionManager } from '@lokalise/fastify-extras'
-import { globalLogger } from '@lokalise/node-core'
+import { globalLogger } from '@lokalise/observability'
 import type { AwilixContainer } from 'awilix'
 import { AwilixManager } from 'awilix-manager'
 import { AbstractTestContextFactory, type DIContext } from 'opinionated-machine'
@@ -25,7 +24,6 @@ class TestContextFactory extends AbstractTestContextFactory<
     diContainer: AwilixContainer<Dependencies>,
   ): ExternalDependencies {
     const fakeApp: Partial<AppInstance> = {
-      openTelemetryTransactionManager: OpenTelemetryTransactionManager.createDisabled(),
       awilixManager: new AwilixManager({
         diContainer,
         asyncDispose: true,
