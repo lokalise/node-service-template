@@ -207,6 +207,9 @@ importers:
       '@aws-sdk/credential-providers':
         specifier: ^3.1178.0
         version: 3.1178.0
+      '@bugsnag/node':
+        specifier: ^9.1.0
+        version: 9.1.0
       '@fastify/auth':
         specifier: ^5.1.2
         version: 5.1.2
@@ -224,7 +227,7 @@ importers:
         version: 10.2.9
       '@fastify/otel':
         specifier: 1.0.2
-        version: 1.0.2(supports-color@7.2.0)
+        version: 1.0.2(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
       '@fastify/schedule':
         specifier: ^7.0.2
         version: 7.0.2(toad-scheduler@4.2.0)
@@ -235,14 +238,14 @@ importers:
         specifier: ^9.0.1
         version: 9.0.1(zod@4.6.7)
       '@lokalise/aws-config':
-        specifier: ^10.0.0
-        version: 10.0.0(b629d54d33e0d3a9e2dd55e73693e453)
+        specifier: ^12.0.0
+        version: 12.0.0(b2c0c6391ad57af85bfa60aed6348bea)
       '@lokalise/backend-http-client':
         specifier: ^13.0.1
         version: 13.0.1(@lokalise/api-contracts@9.0.1(zod@4.6.7))(@lokalise/node-core@14.12.0(zod@4.6.7))(zod@4.6.7)
       '@lokalise/background-jobs-common':
-        specifier: ^17.0.2
-        version: 17.0.2(bullmq@6.7.10(ioredis@6.0.0(supports-color@7.2.0)))(ioredis@6.0.0(supports-color@7.2.0))(pino@10.4.0)(supports-color@7.2.0)(toad-scheduler@4.2.0)(zod@4.6.7)
+        specifier: ^18.0.0
+        version: 18.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.9.1)(bullmq@6.7.10(ioredis@6.0.0(supports-color@7.2.0)))(dd-trace@6.13.0)(ioredis@6.0.0(supports-color@7.2.0))(pino@10.4.0)(supports-color@7.2.0)(toad-scheduler@4.2.0)(zod@4.6.7)
       '@lokalise/config':
         specifier: ^1.0.3
         version: 1.0.3(envase@2.1.0)(zod@4.6.7)
@@ -253,20 +256,23 @@ importers:
         specifier: ^8.0.1
         version: 8.0.1(@fastify/sse@0.6.2(fastify@5.12.8))(@lokalise/api-contracts@9.0.1(zod@4.6.7))(@lokalise/node-core@14.12.0(zod@4.6.7))(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.9.5(supports-color@7.2.0))(fastify@5.12.8)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.8)(zod@4.6.7)
       '@lokalise/fastify-extras':
-        specifier: ^36.0.2
-        version: 36.0.2(@fastify/jwt@10.2.9)(@fastify/swagger@9.9.5(supports-color@7.2.0))(@lokalise/api-contracts@9.0.1(zod@4.6.7))(@lokalise/background-jobs-common@17.0.2(bullmq@6.7.10(ioredis@6.0.0(supports-color@7.2.0)))(ioredis@6.0.0(supports-color@7.2.0))(pino@10.4.0)(supports-color@7.2.0)(toad-scheduler@4.2.0)(zod@4.6.7))(@lokalise/errors@2.2.0(zod@4.6.7))(@lokalise/fastify-api-contracts@8.0.1(@fastify/sse@0.6.2(fastify@5.12.8))(@lokalise/api-contracts@9.0.1(zod@4.6.7))(@lokalise/node-core@14.12.0(zod@4.6.7))(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.9.5(supports-color@7.2.0))(fastify@5.12.8)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.8)(zod@4.6.7))(@lokalise/node-core@14.12.0(zod@4.6.7))(bullmq@6.7.10(ioredis@6.0.0(supports-color@7.2.0)))(dd-trace@6.13.0)(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.9.5(supports-color@7.2.0))(fastify@5.12.8)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.8)(ioredis@6.0.0(supports-color@7.2.0))(pino@10.4.0)(supports-color@7.2.0)(zod@4.6.7)
+        specifier: ^37.1.0
+        version: 37.1.0(b58f84caa7c6cf42b448a0ae20cc64e5)
       '@lokalise/healthcheck-utils':
-        specifier: ^8.0.0
-        version: 8.0.0(@lokalise/background-jobs-common@17.0.2(bullmq@6.7.10(ioredis@6.0.0(supports-color@7.2.0)))(ioredis@6.0.0(supports-color@7.2.0))(pino@10.4.0)(supports-color@7.2.0)(toad-scheduler@4.2.0)(zod@4.6.7))(@prometheus-io/client@0.16.1)(ioredis@6.0.0(supports-color@7.2.0))(supports-color@7.2.0)(toad-scheduler@4.2.0)(zod@4.6.7)
+        specifier: ^8.0.2
+        version: 8.0.2(@lokalise/background-jobs-common@18.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.9.1)(bullmq@6.7.10(ioredis@6.0.0(supports-color@7.2.0)))(dd-trace@6.13.0)(ioredis@6.0.0(supports-color@7.2.0))(pino@10.4.0)(supports-color@7.2.0)(toad-scheduler@4.2.0)(zod@4.6.7))(@prometheus-io/client@0.16.1)(ioredis@6.0.0(supports-color@7.2.0))(supports-color@7.2.0)(toad-scheduler@4.2.0)
       '@lokalise/node-core':
         specifier: ^14.12.0
         version: 14.12.0(zod@4.6.7)
+      '@lokalise/observability':
+        specifier: ^1.0.0
+        version: 1.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.9.1)(dd-trace@6.13.0)(pino@10.4.0)
       '@lokalise/opentelemetry-fastify-bootstrap':
         specifier: ^4.1.2
-        version: 4.1.2(fastify@5.12.8)(supports-color@7.2.0)
+        version: 4.1.2(@opentelemetry/api@1.9.1)(fastify@5.12.8)(supports-color@7.2.0)
       '@lokalise/pyroscope-profiling':
         specifier: ^1.1.1
-        version: 1.1.1(@opentelemetry/sdk-trace-base@2.12.0)(express@5.3.0(supports-color@7.2.0))(fastify@5.12.8)(supports-color@7.2.0)
+        version: 1.1.1(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(express@5.3.0(supports-color@7.2.0))(fastify@5.12.8)(supports-color@7.2.0)
       '@lokalise/universal-ts-utils':
         specifier: ^4.12.0
         version: 4.12.0
@@ -274,35 +280,38 @@ importers:
         specifier: ^3.0.2
         version: 3.0.2
       '@message-queue-toolkit/amqp':
-        specifier: ^25.0.2
-        version: 25.0.2(@message-queue-toolkit/core@27.2.0(zod@4.6.7))(@message-queue-toolkit/schemas@8.1.0(zod@4.6.7))(amqplib@2.2.1)(zod@4.6.7)
+        specifier: ^26.0.0
+        version: 26.0.0(@bugsnag/node@9.1.0)(@message-queue-toolkit/core@28.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.9.1)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7))(@message-queue-toolkit/schemas@8.1.0(zod@4.6.7))(@opentelemetry/api@1.9.1)(amqplib@2.2.1)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7)
       '@message-queue-toolkit/core':
-        specifier: ^27.2.0
-        version: 27.2.0(zod@4.6.7)
+        specifier: ^28.0.0
+        version: 28.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.9.1)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7)
       '@message-queue-toolkit/metrics':
         specifier: ^6.0.0
-        version: 6.0.0(@message-queue-toolkit/core@27.2.0(zod@4.6.7))(@prometheus-io/client@0.16.1)(zod@4.6.7)
+        version: 6.0.0(@message-queue-toolkit/core@28.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.9.1)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7))(@prometheus-io/client@0.16.1)(zod@4.6.7)
       '@message-queue-toolkit/schemas':
         specifier: ^8.1.0
         version: 8.1.0(zod@4.6.7)
       '@message-queue-toolkit/sns':
-        specifier: ^27.2.2
-        version: 27.2.2(@aws-sdk/client-sns@3.1178.0)(@aws-sdk/client-sqs@3.1178.0)(@aws-sdk/client-sts@3.1178.0)(@message-queue-toolkit/core@27.2.0(zod@4.6.7))(@message-queue-toolkit/schemas@8.1.0(zod@4.6.7))(@message-queue-toolkit/sqs@27.2.2(@aws-sdk/client-sqs@3.1178.0)(@message-queue-toolkit/core@27.2.0(zod@4.6.7))(supports-color@7.2.0)(zod@4.6.7))(supports-color@7.2.0)(zod@4.6.7)
+        specifier: ^28.0.0
+        version: 28.0.0(@aws-sdk/client-sns@3.1178.0)(@aws-sdk/client-sqs@3.1178.0)(@aws-sdk/client-sts@3.1178.0)(@bugsnag/node@9.1.0)(@message-queue-toolkit/core@28.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.9.1)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7))(@message-queue-toolkit/schemas@8.1.0(zod@4.6.7))(@message-queue-toolkit/sqs@28.0.0(@aws-sdk/client-sqs@3.1178.0)(@bugsnag/node@9.1.0)(@message-queue-toolkit/core@28.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.9.1)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7))(@opentelemetry/api@1.9.1)(dd-trace@6.13.0)(pino@10.4.0)(supports-color@7.2.0)(zod@4.6.7))(@opentelemetry/api@1.9.1)(dd-trace@6.13.0)(pino@10.4.0)(supports-color@7.2.0)(zod@4.6.7)
       '@message-queue-toolkit/sqs':
-        specifier: ^27.2.2
-        version: 27.2.2(@aws-sdk/client-sqs@3.1178.0)(@message-queue-toolkit/core@27.2.0(zod@4.6.7))(supports-color@7.2.0)(zod@4.6.7)
+        specifier: ^28.0.0
+        version: 28.0.0(@aws-sdk/client-sqs@3.1178.0)(@bugsnag/node@9.1.0)(@message-queue-toolkit/core@28.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.9.1)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7))(@opentelemetry/api@1.9.1)(dd-trace@6.13.0)(pino@10.4.0)(supports-color@7.2.0)(zod@4.6.7)
       '@node-service-template/api-contracts':
         specifier: workspace:*
         version: link:../../packages/api-contracts
+      '@opentelemetry/api':
+        specifier: ^1.9.1
+        version: 1.9.1
       '@opentelemetry/auto-instrumentations-node':
         specifier: 0.83.1
-        version: 0.83.1(supports-color@7.2.0)
+        version: 0.83.1(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
       '@opentelemetry/exporter-trace-otlp-grpc':
         specifier: 0.301.2
-        version: 0.301.2
+        version: 0.301.2(@opentelemetry/api@1.9.1)
       '@opentelemetry/instrumentation':
         specifier: ^0.301.2
-        version: 0.301.2(supports-color@7.2.0)
+        version: 0.301.2(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
       '@prometheus-io/client':
         specifier: ^0.16.1
         version: 0.16.1
@@ -323,7 +332,7 @@ importers:
         version: 1.0.0-rc.5-5935859
       drizzle-orm:
         specifier: 1.0.0-rc.5-5935859
-        version: 1.0.0-rc.5-5935859(@types/pg@8.15.6)(postgres@4.1.1)(valibot@1.5.0(typescript@7.0.2))(zod@4.6.7)
+        version: 1.0.0-rc.5-5935859(@opentelemetry/api@1.9.1)(@types/pg@8.15.6)(postgres@4.1.1)(valibot@1.5.0(typescript@7.0.2))(zod@4.6.7)
       envase:
         specifier: ^2.1.0
         version: 2.1.0
@@ -390,7 +399,7 @@ importers:
         version: 5.0.1(@lokalise/api-contracts@9.0.1(zod@4.6.7))(mockttp@4.6.5(supports-color@7.2.0))(msw@2.15.0(@types/node@26.6.11)(typescript@7.0.2))(zod@4.6.7)
       '@opentelemetry/sdk-trace-base':
         specifier: ^2.12.0
-        version: 2.12.0
+        version: 2.12.0(@opentelemetry/api@1.9.1)
       '@readme/openapi-parser':
         specifier: ^10.0.0
         version: 10.0.0(openapi-types@12.1.3)
@@ -417,7 +426,7 @@ importers:
         version: 7.0.2
       vitest:
         specifier: ^5.1.2
-        version: 5.1.2(@types/node@26.6.11)(@vitest/coverage-v8@5.1.2)(msw@2.15.0(@types/node@26.6.11)(typescript@7.0.2))(vite@8.2.2(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
+        version: 5.1.2(@opentelemetry/api@1.9.1)(@types/node@26.6.11)(@vitest/coverage-v8@5.1.2)(msw@2.15.0(@types/node@26.6.11)(typescript@7.0.2))(vite@8.2.2(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
       yaml:
         specifier: ^2.9.1
         version: 2.9.1
@@ -705,11 +714,17 @@ packages:
   '@bugsnag/core@8.9.0':
     resolution: {integrity: sha512-SrXO0isIZfrCem06/WDvC5MSd1Tj6Yjm4Wqdlv6jyjTvsow+cppvt7rS9Bps3qOeXfYCqWHN4ev02OdwnfZ1PQ==}
 
+  '@bugsnag/core@9.1.0':
+    resolution: {integrity: sha512-AxuzyLoZgTbEYZybQ0hsbIlQl6uFuFhh+AIbwBX6mTLDwbLriPbtzbzeF1KQce8WuJFp6iESPXHBYUbUxIvcsw==}
+
   '@bugsnag/cuid@3.2.2':
     resolution: {integrity: sha512-7onuYLTMqMmHE9BBPG0YER4nFsU1rB+me1/YIeMusqcLbVbKKuG9u9+BDVDpje5e0llkkrVNOKYwmzM9DRIo7A==}
 
   '@bugsnag/node@8.10.0':
     resolution: {integrity: sha512-xLDSk3EBUDIAwYyECxzdEpsgZv6Mwn/WAV57vQBiKsTgia7cnjE83VeR9O6uu4oAUhye160LAVzRCvmJNac+nw==}
+
+  '@bugsnag/node@9.1.0':
+    resolution: {integrity: sha512-U3StZegse1RtmdOBZ4JH8UXNLQBwJ5uG1vjlVUiLY2SWBaBiodvhUtb7k0STHkMt8RqR32HN6i7XzEtTk87Apw==}
 
   '@bugsnag/safe-json-stringify@6.1.0':
     resolution: {integrity: sha512-ImA35rnM7bGr+J30R979FQ95BhRB4UO1KfJA0J2sVqc8nwnrS9hhE5mkTmQWMs8Vh1Da+hkLKs5jJB4JjNZp4A==}
@@ -1117,19 +1132,18 @@ packages:
     peerDependencies:
       zod: '>=3.25.56'
 
-  '@lokalise/aws-config@10.0.0':
-    resolution: {integrity: sha512-6hQcL/4eSZgv8uW71vsTl8GlBiqRJK/WNzM1H1TeRfmhNxJbr+jMysOLPVBJEMw29MwuipJCxo3U1/nRZKHylA==}
+  '@lokalise/aws-config@12.0.0':
+    resolution: {integrity: sha512-hrDogR3YRUXUbV72+aJRH+yqb/xA8+ZTLryl2xCVXAIDItF04D0SW+v6HaUxRXq+Bo7QhBho6KKOlIVYSrhExQ==}
     peerDependencies:
-      '@aws-sdk/client-sns': ^3.1143.0
-      '@aws-sdk/client-sqs': ^3.1143.0
-      '@aws-sdk/credential-providers': ^3.1143.0
-      '@lokalise/fastify-extras': '>=30.0.0'
-      '@lokalise/node-core': '>=14.0.0'
+      '@aws-sdk/client-sns': ^3.1177.0
+      '@aws-sdk/client-sqs': ^3.1177.0
+      '@aws-sdk/credential-providers': ^3.1177.0
+      '@lokalise/fastify-extras': '>=37.0.0'
       '@lokalise/universal-ts-utils': '>=4.0.0'
       '@message-queue-toolkit/core': '>=27.0.0'
       '@message-queue-toolkit/sns': '>=27.2.0'
       '@message-queue-toolkit/sqs': '>=27.1.0'
-      envase: '>=1.3.0'
+      envase: '>=2.0.0'
       zod: '>=4.0.0'
 
   '@lokalise/backend-http-client@13.0.1':
@@ -1139,12 +1153,12 @@ packages:
       '@lokalise/node-core': '>=13.1.0'
       zod: '>=3.25.56'
 
-  '@lokalise/background-jobs-common@17.0.2':
-    resolution: {integrity: sha512-3aLnidEuKLVYTpCEHNOqOno9+N1lU9eVKvdXXZpSMO6tBpU1+GRWWtktrcMpBkOSgplnRoQNNlGfIeJSuPYaPA==}
+  '@lokalise/background-jobs-common@18.0.0':
+    resolution: {integrity: sha512-sh4UJk1lvpHG/xUk4xc5oqjfgt++00RVzpDld2/Zi+vu9h7LnME0s2x8mWDIYWai/WNebJRfa2LRiSyXw3VK1w==}
     peerDependencies:
       bullmq: ^5.28.2 || ^6.0.0
       ioredis: 6.0.0
-      pino: '>=9.7.0'
+      pino: '>=9.14.0'
       toad-scheduler: ^4.2.0
       zod: '>=4.5.0 <5.0.0'
 
@@ -1181,9 +1195,9 @@ packages:
       '@fastify/sse':
         optional: true
 
-  '@lokalise/fastify-extras@36.0.2':
-    resolution: {integrity: sha512-xMI6k4e6HCt71urwO9C7pwEDXz9rGKEp4o/ARODvVMMxeMjAamkYsKEIhDMWddIHuy3+2VYq9WpzK1H5Eur93g==}
-    engines: {node: '>=24.3.0'}
+  '@lokalise/fastify-extras@37.1.0':
+    resolution: {integrity: sha512-1WvN15f91/kpXumutNw8T2ixkNXu/m+Ou7S8Wism1QPUHnz4yWZV4ahMAz+c+D9Gpws1e95ddHJboqdOqt7ERw==}
+    engines: {node: '>=24.13.1'}
     peerDependencies:
       '@fastify/jwt': '>=9.1.0'
       '@fastify/swagger': '>=9.5.1'
@@ -1192,22 +1206,23 @@ packages:
       '@lokalise/errors': '>=2.0.0'
       '@lokalise/fastify-api-contracts': '>=7.0.0'
       '@lokalise/node-core': '>=14.0.0'
+      '@lokalise/observability': ^1.0.0
       '@opentelemetry/api': '>=1.9.0'
       bullmq: ^5.19.0 || ^6.0.0
       dd-trace: '>=5.0.0'
       fastify: ^5.10.0
       fastify-type-provider-zod: '>=7.0.0'
       ioredis: 6.0.0
-      pino: '>=9.9.0'
+      pino: '>=9.14.0'
       zod: '>=4.1.5'
 
-  '@lokalise/healthcheck-utils@8.0.0':
-    resolution: {integrity: sha512-FWEYzTfI4EnR/2/sYdsvSxZ+ayGe6sbdOMUdobPaatCk0QU0QiCZlN1Ari4i7s7ingtWwb/HBjEa+IXrfgFqSA==}
+  '@lokalise/healthcheck-utils@8.0.2':
+    resolution: {integrity: sha512-DUdqttpRklzOejP32YuW8JsZpf5+P2WtSf6uLXQYuTtT2+QS/7NcbUGASfeXn1eC0a671EoqvU0swrxlwCuXfA==}
     peerDependencies:
       '@lokalise/background-jobs-common': '>=12.0.0'
       '@prometheus-io/client': ^0.16.1
       ioredis: 6.0.0
-      toad-scheduler: ^4.0.1
+      toad-scheduler: ^4.2.0
 
   '@lokalise/id-utils@3.0.1':
     resolution: {integrity: sha512-XgqjroAQi1RAEi2bRvC/7Fc/jM9UpFL1i+Wi1dJLJ0RwwJU/5lNtqv6XnkcHEWIwMTwbGulqvp0yHaZ8biEsaA==}
@@ -1224,6 +1239,22 @@ packages:
     resolution: {integrity: sha512-4lEfc4m1OtzzEJ3FIEEGiWk4ZTMk6nEMkxD3eAONP1IiU/djHlr0PQiQBIzW9+1dExu2MTotbqS3DN7ZsMStYQ==}
     peerDependencies:
       zod: '>=3.25.76 <5.0.0'
+
+  '@lokalise/observability@1.0.0':
+    resolution: {integrity: sha512-OcK1PURtz7Xw4wBAzzAandTjqHQ8k+aSIoHyRSJoDudqhCAMM7fHy4AwTstS+qq6Jj4UiQJRQeK1Sec3O2TXIg==}
+    engines: {node: '>=24.13.1'}
+    peerDependencies:
+      '@bugsnag/node': ^9.1.0
+      '@opentelemetry/api': '>=1.9.0'
+      dd-trace: '>=5.0.0'
+      pino: '>=9.14.0'
+    peerDependenciesMeta:
+      '@bugsnag/node':
+        optional: true
+      '@opentelemetry/api':
+        optional: true
+      dd-trace:
+        optional: true
 
   '@lokalise/opentelemetry-fastify-bootstrap@4.1.2':
     resolution: {integrity: sha512-6C7LTl1PLWKnNyJOT21p2ZKTtrRSxZ6xmcN9q+XGSzrjPbq5ojhmB1aC9NxBzswhV6Evc+IvNOnHTTk8946BvA==}
@@ -1264,17 +1295,18 @@ packages:
     resolution: {integrity: sha512-9I2Zn6+NJLfaGoz9jN3lpwDgAYvfGeNYdbAIjJOqzs4Tpc+VU3Jqq4IofSUBKajiDS8k9fZIg18/z13mpk1bsA==}
     engines: {node: '>=8'}
 
-  '@message-queue-toolkit/amqp@25.0.2':
-    resolution: {integrity: sha512-7SsBfxMdfLHlwcI9c1BoZxqGs2PUPoAi+7qL+vc3q6FJnltiCmabhlktnKYnRjfdLHq63FcdDF9t2V2unQnZfg==}
-    engines: {node: '>=22.0.0'}
+  '@message-queue-toolkit/amqp@26.0.0':
+    resolution: {integrity: sha512-+h4u3rvFsX0ixloLzhXWD5upkMKn7Z4pw6S77M2gIiIatQfTFKVmf1JKuZ6dhYxRYvCkB1JjhLQnNAaiDUWlWQ==}
+    engines: {node: '>=24.13.1'}
     peerDependencies:
-      '@message-queue-toolkit/core': '>=25.0.0'
+      '@message-queue-toolkit/core': '>=28.0.0'
       '@message-queue-toolkit/schemas': '>=7.0.0'
-      amqplib: ^2.2.0
+      amqplib: ^2.3.1
       zod: ^4.5.0
 
-  '@message-queue-toolkit/core@27.2.0':
-    resolution: {integrity: sha512-WWRIVf/ORX606i8jrjxWRrq0GRa8okbN10p7qWTbRRkhFvnWjNg19rzngGafwT6Ai37RGXsjyPkg75twg/dGeA==}
+  '@message-queue-toolkit/core@28.0.0':
+    resolution: {integrity: sha512-6awqPdFZbdMr+mA7hDVyoxVTO212EPJ85qmlnWHtZWJpjjnxdcc69SCw+af1zmo0n6xmduPm6O2YBJQkwVddQg==}
+    engines: {node: '>=24.13.1'}
     peerDependencies:
       zod: ^4.5.0
 
@@ -1289,24 +1321,24 @@ packages:
     peerDependencies:
       zod: '>=3.25.67'
 
-  '@message-queue-toolkit/sns@27.2.2':
-    resolution: {integrity: sha512-4ITMeYaSjmBhyJ8J8C4QvhEELHy3AoXRAe9qFzZctOAE/rTEXx+ytxce6vPUbNCZEDF9HBKt0GGUD6OC4ANOvg==}
-    engines: {node: '>=22.0.0'}
+  '@message-queue-toolkit/sns@28.0.0':
+    resolution: {integrity: sha512-eKcxQDqZlN2og2U9oUpp7w+ZKmjPXM3ttpJVTsuiXF6FXfotlGpKoQd7EH8qok3//0wKFa+jMgn9vntiq441Kg==}
+    engines: {node: '>=24.13.1'}
     peerDependencies:
       '@aws-sdk/client-sns': ^3.632.0
       '@aws-sdk/client-sqs': ^3.1093.0
       '@aws-sdk/client-sts': ^3.632.0
-      '@message-queue-toolkit/core': '>=26.0.0'
+      '@message-queue-toolkit/core': '>=28.0.0'
       '@message-queue-toolkit/schemas': '>=7.0.0'
       '@message-queue-toolkit/sqs': '>=26.0.0'
       zod: ^4.5.0
 
-  '@message-queue-toolkit/sqs@27.2.2':
-    resolution: {integrity: sha512-ZDQwm45Ez3XeHHzM5M1Wvav2cuy46yJXQc2/CS8s33hXXZO0dOsVojtFMs05eVrabmdlUD/XJYytbETnJTYYLw==}
-    engines: {node: '>=22.0.0'}
+  '@message-queue-toolkit/sqs@28.0.0':
+    resolution: {integrity: sha512-+2TZH2uOmZ0RjQn5p+hrvVAChiKeaeRfyYV6j+tVI+4vkVpIrmEd4S1deR4gqX58f886r2pEJhUWSWwfXlFHuw==}
+    engines: {node: '>=24.13.1'}
     peerDependencies:
       '@aws-sdk/client-sqs': ^3.1093.0
-      '@message-queue-toolkit/core': '>=26.0.0'
+      '@message-queue-toolkit/core': '>=28.0.0'
       zod: ^4.5.0
 
   '@msgpackr-extract/msgpackr-extract-darwin-arm64@3.0.7':
@@ -3624,8 +3656,8 @@ packages:
   fast-deep-equal@3.1.3:
     resolution: {integrity: sha512-f3qQ9oQy9j2AhBe/H9VC91wLmKBCCU/gDOnKNAYG5hswO7BLKj09Hc5HYNz9cGI++xlpDCIgDaitVs03ATR84Q==}
 
-  fast-equals@6.1.1:
-    resolution: {integrity: sha512-VA9UvhVec1yj1UqkCLBCXgFBLbd6Pww2RGLa9biAHfl+/aOU9jTeP3idEtLLFouJIGDeugAxD/GhzHpjOSq4oA==}
+  fast-equals@6.4.3:
+    resolution: {integrity: sha512-dn8YBkGiKgFpSyBywebzp7gOG/gTOTTxuFVTyaTM8QtDwUimT/vB5CIOhXYO7abvEXQ5yUAInd79VT7XFNcpcw==}
     engines: {node: '>=6.0.0'}
 
   fast-glob@3.3.3:
@@ -3670,16 +3702,6 @@ packages:
   fastify-graceful-shutdown@5.0.0:
     resolution: {integrity: sha512-s6yP6ZUwkGFhKwIdKzMaWgQeAneQHn3qizbfjSubF234xS0RZPMASCF1S9OU9OQqfAH3ebaewbADYPQrpso25A==}
     engines: {node: '>=20.0.0'}
-
-  fastify-metrics@14.1.1:
-    resolution: {integrity: sha512-QFEq+b0c6CsjpSEM+kJlBu4ASaTjlH6LifY/+6Y2sX0aDIfRIkuQ/4d4EjAmZJFTQk0p9jPowr6t80E1XxtH0g==}
-    engines: {node: '>=22.19.0', pnpm: '>=12'}
-    peerDependencies:
-      '@platformatic/prom-client': ^1.0.0
-      fastify: '>=5'
-    peerDependenciesMeta:
-      '@platformatic/prom-client':
-        optional: true
 
   fastify-metrics@15.0.1:
     resolution: {integrity: sha512-qPqvuF5DyKVz8JgDujZDAjiNDk8ZgDXK8xFtcbg+wDqpmMbWPDo8OwRAgtAhN8/XLuVMLdakP8Ru36IHM0eWOQ==}
@@ -4519,15 +4541,6 @@ packages:
     resolution: {integrity: sha512-1qny3OExCf0UvUV/5wpYKf2YwPcOqXzkwKKSmKHiE6ZMQs5heeE/c8eXK+PNllPvmjgAbfnsbpkGZWy8cBpn9w==}
     engines: {node: '>=4'}
 
-  redis-semaphore@5.8.0:
-    resolution: {integrity: sha512-I8Y6MexOHOOO1iHQfAgRELH5RExgRX6igevq0qLtLqKHLhycXwoJCaYZE1unLx4fTJXBACkcDkfNoLCsSB9pqg==}
-    engines: {node: '>= 14.17.0'}
-    peerDependencies:
-      ioredis: 6.0.0
-    peerDependenciesMeta:
-      ioredis:
-        optional: true
-
   redis-semaphore@6.0.0:
     resolution: {integrity: sha512-Ko1uzsjGWKkj8tlIGAGeJ5+DcOsTNh2PfXJj11PsB13Hb+5P9r3I3YAfC8qQMHJK4Z4b9AopXV6utKo5z/uzQw==}
     engines: {node: '>=22.12.0'}
@@ -4610,6 +4623,10 @@ packages:
   safe-stable-stringify@2.5.0:
     resolution: {integrity: sha512-b3rppTKm9T+PsVCBEOUR46GWI7fdOs00VKZ1+9c1EWDaDMvjQc6tUwuFyIprgGgTcWoVHSKrU8H31ZHA2e0RHA==}
     engines: {node: '>=10'}
+
+  safe-stable-stringify@3.0.1:
+    resolution: {integrity: sha512-tQUOE7EhXynTVsedprW7zvmY7sCETpwRRywh0XiF9Ml+yRAfaP6/UnZ+eDhhrX/tkQZeKBb2AZ1c1L8XCmEyzg==}
+    engines: {node: '>=18'}
 
   safer-buffer@2.1.2:
     resolution: {integrity: sha512-YZo3K82SD7Riyi0E1EQPojLz7kpepnSQI9IyPbHHg1XXXevb5dJI7tpyN2ADxGcQbHG7vcyRHk0cbwqcQriUtg==}
@@ -5112,13 +5129,13 @@ snapshots:
       '@amplitude/analytics-connector': 1.6.8
       '@types/zen-observable': 0.8.3
       safe-json-stringify: 1.2.0
-      tslib: 2.8.1
+      tslib: 2.9.1
       zen-observable: 0.10.0
 
   '@amplitude/analytics-node@1.5.79':
     dependencies:
       '@amplitude/analytics-core': 2.60.2
-      tslib: 2.8.1
+      tslib: 2.9.1
 
   '@amplitude/analytics-types@2.11.1': {}
 
@@ -5543,11 +5560,28 @@ snapshots:
       iserror: 0.0.2
       stack-generator: 2.0.10
 
+  '@bugsnag/core@9.1.0':
+    dependencies:
+      '@bugsnag/cuid': 3.2.2
+      '@bugsnag/safe-json-stringify': 6.1.0
+      error-stack-parser: 2.1.4
+      iserror: 0.0.2
+      stack-generator: 2.0.10
+
   '@bugsnag/cuid@3.2.2': {}
 
   '@bugsnag/node@8.10.0':
     dependencies:
       '@bugsnag/core': 8.9.0
+      byline: 5.0.0
+      error-stack-parser: 2.1.4
+      iserror: 0.0.2
+      pump: 3.0.4
+      stack-generator: 2.0.10
+
+  '@bugsnag/node@9.1.0':
+    dependencies:
+      '@bugsnag/core': 9.1.0
       byline: 5.0.0
       error-stack-parser: 2.1.4
       iserror: 0.0.2
@@ -5756,19 +5790,21 @@ snapshots:
     dependencies:
       dequal: 2.0.3
 
-  '@fastify/otel@0.20.1(supports-color@7.2.0)':
+  '@fastify/otel@0.20.1(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/core': 2.12.0
-      '@opentelemetry/instrumentation': 0.219.0(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/core': 2.12.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/instrumentation': 0.219.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
       '@opentelemetry/semantic-conventions': 1.43.0
       minimatch: 10.2.6
     transitivePeerDependencies:
       - supports-color
 
-  '@fastify/otel@1.0.2(supports-color@7.2.0)':
+  '@fastify/otel@1.0.2(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/core': 3.1.1
-      '@opentelemetry/instrumentation': 0.301.2(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/core': 3.1.1(@opentelemetry/api@1.9.1)
+      '@opentelemetry/instrumentation': 0.301.2(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
       '@opentelemetry/semantic-conventions': 1.43.0
       minimatch: 11.0.8
     transitivePeerDependencies:
@@ -5930,19 +5966,24 @@ snapshots:
     dependencies:
       zod: 4.6.7
 
-  '@lokalise/aws-config@10.0.0(b629d54d33e0d3a9e2dd55e73693e453)':
+  '@lokalise/aws-config@12.0.0(b2c0c6391ad57af85bfa60aed6348bea)':
     dependencies:
       '@aws-sdk/client-sns': 3.1178.0
       '@aws-sdk/client-sqs': 3.1178.0
       '@aws-sdk/credential-providers': 3.1178.0
-      '@lokalise/fastify-extras': 36.0.2(@fastify/jwt@10.2.9)(@fastify/swagger@9.9.5(supports-color@7.2.0))(@lokalise/api-contracts@9.0.1(zod@4.6.7))(@lokalise/background-jobs-common@17.0.2(bullmq@6.7.10(ioredis@6.0.0(supports-color@7.2.0)))(ioredis@6.0.0(supports-color@7.2.0))(pino@10.4.0)(supports-color@7.2.0)(toad-scheduler@4.2.0)(zod@4.6.7))(@lokalise/errors@2.2.0(zod@4.6.7))(@lokalise/fastify-api-contracts@8.0.1(@fastify/sse@0.6.2(fastify@5.12.8))(@lokalise/api-contracts@9.0.1(zod@4.6.7))(@lokalise/node-core@14.12.0(zod@4.6.7))(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.9.5(supports-color@7.2.0))(fastify@5.12.8)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.8)(zod@4.6.7))(@lokalise/node-core@14.12.0(zod@4.6.7))(bullmq@6.7.10(ioredis@6.0.0(supports-color@7.2.0)))(dd-trace@6.13.0)(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.9.5(supports-color@7.2.0))(fastify@5.12.8)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.8)(ioredis@6.0.0(supports-color@7.2.0))(pino@10.4.0)(supports-color@7.2.0)(zod@4.6.7)
-      '@lokalise/node-core': 14.12.0(zod@4.6.7)
+      '@lokalise/fastify-extras': 37.1.0(b58f84caa7c6cf42b448a0ae20cc64e5)
+      '@lokalise/observability': 1.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.9.1)(dd-trace@6.13.0)(pino@10.4.0)
       '@lokalise/universal-ts-utils': 4.12.0
-      '@message-queue-toolkit/core': 27.2.0(zod@4.6.7)
-      '@message-queue-toolkit/sns': 27.2.2(@aws-sdk/client-sns@3.1178.0)(@aws-sdk/client-sqs@3.1178.0)(@aws-sdk/client-sts@3.1178.0)(@message-queue-toolkit/core@27.2.0(zod@4.6.7))(@message-queue-toolkit/schemas@8.1.0(zod@4.6.7))(@message-queue-toolkit/sqs@27.2.2(@aws-sdk/client-sqs@3.1178.0)(@message-queue-toolkit/core@27.2.0(zod@4.6.7))(supports-color@7.2.0)(zod@4.6.7))(supports-color@7.2.0)(zod@4.6.7)
-      '@message-queue-toolkit/sqs': 27.2.2(@aws-sdk/client-sqs@3.1178.0)(@message-queue-toolkit/core@27.2.0(zod@4.6.7))(supports-color@7.2.0)(zod@4.6.7)
+      '@message-queue-toolkit/core': 28.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.9.1)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7)
+      '@message-queue-toolkit/sns': 28.0.0(@aws-sdk/client-sns@3.1178.0)(@aws-sdk/client-sqs@3.1178.0)(@aws-sdk/client-sts@3.1178.0)(@bugsnag/node@9.1.0)(@message-queue-toolkit/core@28.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.9.1)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7))(@message-queue-toolkit/schemas@8.1.0(zod@4.6.7))(@message-queue-toolkit/sqs@28.0.0(@aws-sdk/client-sqs@3.1178.0)(@bugsnag/node@9.1.0)(@message-queue-toolkit/core@28.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.9.1)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7))(@opentelemetry/api@1.9.1)(dd-trace@6.13.0)(pino@10.4.0)(supports-color@7.2.0)(zod@4.6.7))(@opentelemetry/api@1.9.1)(dd-trace@6.13.0)(pino@10.4.0)(supports-color@7.2.0)(zod@4.6.7)
+      '@message-queue-toolkit/sqs': 28.0.0(@aws-sdk/client-sqs@3.1178.0)(@bugsnag/node@9.1.0)(@message-queue-toolkit/core@28.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.9.1)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7))(@opentelemetry/api@1.9.1)(dd-trace@6.13.0)(pino@10.4.0)(supports-color@7.2.0)(zod@4.6.7)
       envase: 2.1.0
       zod: 4.6.7
+    transitivePeerDependencies:
+      - '@bugsnag/node'
+      - '@opentelemetry/api'
+      - dd-trace
+      - pino
 
   '@lokalise/backend-http-client@13.0.1(@lokalise/api-contracts@9.0.1(zod@4.6.7))(@lokalise/node-core@14.12.0(zod@4.6.7))(zod@4.6.7)':
     dependencies:
@@ -5952,10 +5993,12 @@ snapshots:
       undici: 8.13.1
       zod: 4.6.7
 
-  '@lokalise/background-jobs-common@17.0.2(bullmq@6.7.10(ioredis@6.0.0(supports-color@7.2.0)))(ioredis@6.0.0(supports-color@7.2.0))(pino@10.4.0)(supports-color@7.2.0)(toad-scheduler@4.2.0)(zod@4.6.7)':
+  '@lokalise/background-jobs-common@18.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.9.1)(bullmq@6.7.10(ioredis@6.0.0(supports-color@7.2.0)))(dd-trace@6.13.0)(ioredis@6.0.0(supports-color@7.2.0))(pino@10.4.0)(supports-color@7.2.0)(toad-scheduler@4.2.0)(zod@4.6.7)':
     dependencies:
       '@lokalise/id-utils': 3.0.1
       '@lokalise/node-core': 14.12.0(zod@4.6.7)
+      '@lokalise/observability': 1.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.9.1)(dd-trace@6.13.0)(pino@10.4.0)
+      '@lokalise/universal-ts-utils': 4.12.0
       bullmq: 6.7.10(ioredis@6.0.0(supports-color@7.2.0))
       ioredis: 6.0.0(supports-color@7.2.0)
       pino: 10.4.0
@@ -5964,6 +6007,9 @@ snapshots:
       ts-deepmerge: 8.0.0
       zod: 4.6.7
     transitivePeerDependencies:
+      - '@bugsnag/node'
+      - '@opentelemetry/api'
+      - dd-trace
       - supports-color
 
   '@lokalise/biome-config@4.0.0': {}
@@ -5995,18 +6041,20 @@ snapshots:
     optionalDependencies:
       '@fastify/sse': 0.6.2(fastify@5.12.8)
 
-  '@lokalise/fastify-extras@36.0.2(@fastify/jwt@10.2.9)(@fastify/swagger@9.9.5(supports-color@7.2.0))(@lokalise/api-contracts@9.0.1(zod@4.6.7))(@lokalise/background-jobs-common@17.0.2(bullmq@6.7.10(ioredis@6.0.0(supports-color@7.2.0)))(ioredis@6.0.0(supports-color@7.2.0))(pino@10.4.0)(supports-color@7.2.0)(toad-scheduler@4.2.0)(zod@4.6.7))(@lokalise/errors@2.2.0(zod@4.6.7))(@lokalise/fastify-api-contracts@8.0.1(@fastify/sse@0.6.2(fastify@5.12.8))(@lokalise/api-contracts@9.0.1(zod@4.6.7))(@lokalise/node-core@14.12.0(zod@4.6.7))(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.9.5(supports-color@7.2.0))(fastify@5.12.8)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.8)(zod@4.6.7))(@lokalise/node-core@14.12.0(zod@4.6.7))(bullmq@6.7.10(ioredis@6.0.0(supports-color@7.2.0)))(dd-trace@6.13.0)(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.9.5(supports-color@7.2.0))(fastify@5.12.8)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.8)(ioredis@6.0.0(supports-color@7.2.0))(pino@10.4.0)(supports-color@7.2.0)(zod@4.6.7)':
+  '@lokalise/fastify-extras@37.1.0(b58f84caa7c6cf42b448a0ae20cc64e5)':
     dependencies:
       '@amplitude/analytics-node': 1.5.79
       '@fastify/error': 4.2.1
       '@fastify/jwt': 10.2.9
       '@fastify/swagger': 9.9.5(supports-color@7.2.0)
       '@lokalise/api-contracts': 9.0.1(zod@4.6.7)
-      '@lokalise/background-jobs-common': 17.0.2(bullmq@6.7.10(ioredis@6.0.0(supports-color@7.2.0)))(ioredis@6.0.0(supports-color@7.2.0))(pino@10.4.0)(supports-color@7.2.0)(toad-scheduler@4.2.0)(zod@4.6.7)
+      '@lokalise/background-jobs-common': 18.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.9.1)(bullmq@6.7.10(ioredis@6.0.0(supports-color@7.2.0)))(dd-trace@6.13.0)(ioredis@6.0.0(supports-color@7.2.0))(pino@10.4.0)(supports-color@7.2.0)(toad-scheduler@4.2.0)(zod@4.6.7)
       '@lokalise/error-utils': 4.0.0(@lokalise/node-core@14.12.0(zod@4.6.7))
       '@lokalise/errors': 2.2.0(zod@4.6.7)
       '@lokalise/fastify-api-contracts': 8.0.1(@fastify/sse@0.6.2(fastify@5.12.8))(@lokalise/api-contracts@9.0.1(zod@4.6.7))(@lokalise/node-core@14.12.0(zod@4.6.7))(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.9.5(supports-color@7.2.0))(fastify@5.12.8)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.8)(zod@4.6.7)
       '@lokalise/node-core': 14.12.0(zod@4.6.7)
+      '@lokalise/observability': 1.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.9.1)(dd-trace@6.13.0)(pino@10.4.0)
+      '@opentelemetry/api': 1.9.1
       '@prometheus-io/client': 0.16.1
       '@scalar/fastify-api-reference': 1.74.0
       '@splitsoftware/splitio': 11.12.1(supports-color@7.2.0)
@@ -6014,7 +6062,7 @@ snapshots:
       bullmq: 6.7.10(ioredis@6.0.0(supports-color@7.2.0))
       dd-trace: 6.13.0
       fastify: 5.12.8
-      fastify-metrics: 14.1.1(fastify@5.12.8)
+      fastify-metrics: 15.0.1(fastify@5.12.8)
       fastify-plugin: 6.0.1
       fastify-type-provider-zod: 7.0.0(@fastify/swagger@9.9.5(supports-color@7.2.0))(fastify@5.12.8)(openapi-types@12.1.3)(zod@4.6.7)
       ioredis: 6.0.0(supports-color@7.2.0)
@@ -6026,19 +6074,18 @@ snapshots:
       - encoding
       - supports-color
 
-  '@lokalise/healthcheck-utils@8.0.0(@lokalise/background-jobs-common@17.0.2(bullmq@6.7.10(ioredis@6.0.0(supports-color@7.2.0)))(ioredis@6.0.0(supports-color@7.2.0))(pino@10.4.0)(supports-color@7.2.0)(toad-scheduler@4.2.0)(zod@4.6.7))(@prometheus-io/client@0.16.1)(ioredis@6.0.0(supports-color@7.2.0))(supports-color@7.2.0)(toad-scheduler@4.2.0)(zod@4.6.7)':
+  '@lokalise/healthcheck-utils@8.0.2(@lokalise/background-jobs-common@18.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.9.1)(bullmq@6.7.10(ioredis@6.0.0(supports-color@7.2.0)))(dd-trace@6.13.0)(ioredis@6.0.0(supports-color@7.2.0))(pino@10.4.0)(supports-color@7.2.0)(toad-scheduler@4.2.0)(zod@4.6.7))(@prometheus-io/client@0.16.1)(ioredis@6.0.0(supports-color@7.2.0))(supports-color@7.2.0)(toad-scheduler@4.2.0)':
     dependencies:
-      '@lokalise/background-jobs-common': 17.0.2(bullmq@6.7.10(ioredis@6.0.0(supports-color@7.2.0)))(ioredis@6.0.0(supports-color@7.2.0))(pino@10.4.0)(supports-color@7.2.0)(toad-scheduler@4.2.0)(zod@4.6.7)
-      '@lokalise/node-core': 14.12.0(zod@4.6.7)
+      '@lokalise/background-jobs-common': 18.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.9.1)(bullmq@6.7.10(ioredis@6.0.0(supports-color@7.2.0)))(dd-trace@6.13.0)(ioredis@6.0.0(supports-color@7.2.0))(pino@10.4.0)(supports-color@7.2.0)(toad-scheduler@4.2.0)(zod@4.6.7)
+      '@lokalise/universal-ts-utils': 4.12.0
       '@prometheus-io/client': 0.16.1
       '@supercharge/promise-pool': 3.3.0
       ioredis: 6.0.0(supports-color@7.2.0)
-      redis-semaphore: 5.8.0(ioredis@6.0.0(supports-color@7.2.0))(supports-color@7.2.0)
+      redis-semaphore: 6.0.0(ioredis@6.0.0(supports-color@7.2.0))(supports-color@7.2.0)
       toad-cache: 3.7.4
       toad-scheduler: 4.2.0
     transitivePeerDependencies:
       - supports-color
-      - zod
 
   '@lokalise/id-utils@3.0.1':
     dependencies:
@@ -6058,24 +6105,36 @@ snapshots:
       tslib: 2.8.1
       zod: 4.6.7
 
-  '@lokalise/opentelemetry-fastify-bootstrap@4.1.2(fastify@5.12.8)(supports-color@7.2.0)':
+  '@lokalise/observability@1.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.9.1)(dd-trace@6.13.0)(pino@10.4.0)':
     dependencies:
-      '@fastify/otel': 0.20.1(supports-color@7.2.0)
-      '@opentelemetry/auto-instrumentations-node': 0.80.0(supports-color@7.2.0)
-      '@opentelemetry/exporter-trace-otlp-grpc': 0.222.0
-      '@opentelemetry/sdk-node': 0.222.0(supports-color@7.2.0)
-      '@opentelemetry/sdk-trace-base': 2.11.0
+      pino: 10.4.0
+      pino-pretty: 13.2.0
+      safe-stable-stringify: 3.0.1
+      toad-cache: 3.7.4
+    optionalDependencies:
+      '@bugsnag/node': 9.1.0
+      '@opentelemetry/api': 1.9.1
+      dd-trace: 6.13.0
+
+  '@lokalise/opentelemetry-fastify-bootstrap@4.1.2(@opentelemetry/api@1.9.1)(fastify@5.12.8)(supports-color@7.2.0)':
+    dependencies:
+      '@fastify/otel': 0.20.1(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/auto-instrumentations-node': 0.80.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/exporter-trace-otlp-grpc': 0.222.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/sdk-node': 0.222.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/sdk-trace-base': 2.11.0(@opentelemetry/api@1.9.1)
       fastify: 5.12.8
     transitivePeerDependencies:
       - '@opentelemetry/core'
       - supports-color
 
-  '@lokalise/pyroscope-profiling@1.1.1(@opentelemetry/sdk-trace-base@2.12.0)(express@5.3.0(supports-color@7.2.0))(fastify@5.12.8)(supports-color@7.2.0)':
+  '@lokalise/pyroscope-profiling@1.1.1(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(express@5.3.0(supports-color@7.2.0))(fastify@5.12.8)(supports-color@7.2.0)':
     dependencies:
       '@pyroscope/nodejs': 0.6.3(express@5.3.0(supports-color@7.2.0))(fastify@5.12.8)(supports-color@7.2.0)
       fastify-plugin: 6.0.1
     optionalDependencies:
-      '@opentelemetry/sdk-trace-base': 2.12.0
+      '@opentelemetry/sdk-trace-base': 2.12.0(@opentelemetry/api@1.9.1)
       fastify: 5.12.8
     transitivePeerDependencies:
       - express
@@ -6096,31 +6155,43 @@ snapshots:
 
   '@lukeed/ms@2.0.2': {}
 
-  '@message-queue-toolkit/amqp@25.0.2(@message-queue-toolkit/core@27.2.0(zod@4.6.7))(@message-queue-toolkit/schemas@8.1.0(zod@4.6.7))(amqplib@2.2.1)(zod@4.6.7)':
+  '@message-queue-toolkit/amqp@26.0.0(@bugsnag/node@9.1.0)(@message-queue-toolkit/core@28.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.9.1)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7))(@message-queue-toolkit/schemas@8.1.0(zod@4.6.7))(@opentelemetry/api@1.9.1)(amqplib@2.2.1)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7)':
     dependencies:
       '@lokalise/node-core': 14.12.0(zod@4.6.7)
-      '@message-queue-toolkit/core': 27.2.0(zod@4.6.7)
+      '@lokalise/observability': 1.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.9.1)(dd-trace@6.13.0)(pino@10.4.0)
+      '@message-queue-toolkit/core': 28.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.9.1)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7)
       '@message-queue-toolkit/schemas': 8.1.0(zod@4.6.7)
       amqplib: 2.2.1
       zod: 4.6.7
+    transitivePeerDependencies:
+      - '@bugsnag/node'
+      - '@opentelemetry/api'
+      - dd-trace
+      - pino
 
-  '@message-queue-toolkit/core@27.2.0(zod@4.6.7)':
+  '@message-queue-toolkit/core@28.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.9.1)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7)':
     dependencies:
       '@lokalise/node-core': 14.12.0(zod@4.6.7)
+      '@lokalise/observability': 1.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.9.1)(dd-trace@6.13.0)(pino@10.4.0)
       '@lokalise/universal-ts-utils': 4.12.0
       '@message-queue-toolkit/schemas': 8.1.0(zod@4.6.7)
       dot-prop: 10.2.0
-      fast-equals: 6.1.1
+      fast-equals: 6.4.3
       json-stream-stringify: 3.1.7
       tmp: 0.2.7
       toad-cache: 3.7.4
       zod: 4.6.7
+    transitivePeerDependencies:
+      - '@bugsnag/node'
+      - '@opentelemetry/api'
+      - dd-trace
+      - pino
 
-  '@message-queue-toolkit/metrics@6.0.0(@message-queue-toolkit/core@27.2.0(zod@4.6.7))(@prometheus-io/client@0.16.1)(zod@4.6.7)':
+  '@message-queue-toolkit/metrics@6.0.0(@message-queue-toolkit/core@28.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.9.1)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7))(@prometheus-io/client@0.16.1)(zod@4.6.7)':
     dependencies:
       '@lokalise/node-core': 14.12.0(zod@4.6.7)
       '@lokalise/universal-ts-utils': 4.12.0
-      '@message-queue-toolkit/core': 27.2.0(zod@4.6.7)
+      '@message-queue-toolkit/core': 28.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.9.1)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7)
       '@prometheus-io/client': 0.16.1
     transitivePeerDependencies:
       - zod
@@ -6129,28 +6200,38 @@ snapshots:
     dependencies:
       zod: 4.6.7
 
-  '@message-queue-toolkit/sns@27.2.2(@aws-sdk/client-sns@3.1178.0)(@aws-sdk/client-sqs@3.1178.0)(@aws-sdk/client-sts@3.1178.0)(@message-queue-toolkit/core@27.2.0(zod@4.6.7))(@message-queue-toolkit/schemas@8.1.0(zod@4.6.7))(@message-queue-toolkit/sqs@27.2.2(@aws-sdk/client-sqs@3.1178.0)(@message-queue-toolkit/core@27.2.0(zod@4.6.7))(supports-color@7.2.0)(zod@4.6.7))(supports-color@7.2.0)(zod@4.6.7)':
+  '@message-queue-toolkit/sns@28.0.0(@aws-sdk/client-sns@3.1178.0)(@aws-sdk/client-sqs@3.1178.0)(@aws-sdk/client-sts@3.1178.0)(@bugsnag/node@9.1.0)(@message-queue-toolkit/core@28.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.9.1)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7))(@message-queue-toolkit/schemas@8.1.0(zod@4.6.7))(@message-queue-toolkit/sqs@28.0.0(@aws-sdk/client-sqs@3.1178.0)(@bugsnag/node@9.1.0)(@message-queue-toolkit/core@28.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.9.1)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7))(@opentelemetry/api@1.9.1)(dd-trace@6.13.0)(pino@10.4.0)(supports-color@7.2.0)(zod@4.6.7))(@opentelemetry/api@1.9.1)(dd-trace@6.13.0)(pino@10.4.0)(supports-color@7.2.0)(zod@4.6.7)':
     dependencies:
       '@aws-sdk/client-sns': 3.1178.0
       '@aws-sdk/client-sqs': 3.1178.0
       '@aws-sdk/client-sts': 3.1178.0
       '@lokalise/node-core': 14.12.0(zod@4.6.7)
-      '@message-queue-toolkit/core': 27.2.0(zod@4.6.7)
+      '@lokalise/observability': 1.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.9.1)(dd-trace@6.13.0)(pino@10.4.0)
+      '@message-queue-toolkit/core': 28.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.9.1)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7)
       '@message-queue-toolkit/schemas': 8.1.0(zod@4.6.7)
-      '@message-queue-toolkit/sqs': 27.2.2(@aws-sdk/client-sqs@3.1178.0)(@message-queue-toolkit/core@27.2.0(zod@4.6.7))(supports-color@7.2.0)(zod@4.6.7)
+      '@message-queue-toolkit/sqs': 28.0.0(@aws-sdk/client-sqs@3.1178.0)(@bugsnag/node@9.1.0)(@message-queue-toolkit/core@28.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.9.1)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7))(@opentelemetry/api@1.9.1)(dd-trace@6.13.0)(pino@10.4.0)(supports-color@7.2.0)(zod@4.6.7)
       sqs-consumer: 15.0.4(@aws-sdk/client-sqs@3.1178.0)(supports-color@7.2.0)
       zod: 4.6.7
     transitivePeerDependencies:
+      - '@bugsnag/node'
+      - '@opentelemetry/api'
+      - dd-trace
+      - pino
       - supports-color
 
-  '@message-queue-toolkit/sqs@27.2.2(@aws-sdk/client-sqs@3.1178.0)(@message-queue-toolkit/core@27.2.0(zod@4.6.7))(supports-color@7.2.0)(zod@4.6.7)':
+  '@message-queue-toolkit/sqs@28.0.0(@aws-sdk/client-sqs@3.1178.0)(@bugsnag/node@9.1.0)(@message-queue-toolkit/core@28.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.9.1)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7))(@opentelemetry/api@1.9.1)(dd-trace@6.13.0)(pino@10.4.0)(supports-color@7.2.0)(zod@4.6.7)':
     dependencies:
       '@aws-sdk/client-sqs': 3.1178.0
       '@lokalise/node-core': 14.12.0(zod@4.6.7)
-      '@message-queue-toolkit/core': 27.2.0(zod@4.6.7)
+      '@lokalise/observability': 1.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.9.1)(dd-trace@6.13.0)(pino@10.4.0)
+      '@message-queue-toolkit/core': 28.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.9.1)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7)
       sqs-consumer: 15.0.4(@aws-sdk/client-sqs@3.1178.0)(supports-color@7.2.0)
       zod: 4.6.7
     transitivePeerDependencies:
+      - '@bugsnag/node'
+      - '@opentelemetry/api'
+      - dd-trace
+      - pino
       - supports-color
 
   '@msgpackr-extract/msgpackr-extract-darwin-arm64@3.0.7':
@@ -6225,1184 +6306,1342 @@ snapshots:
 
   '@opentelemetry/api@1.9.1': {}
 
-  '@opentelemetry/auto-instrumentations-node@0.80.0(supports-color@7.2.0)':
+  '@opentelemetry/auto-instrumentations-node@0.80.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/instrumentation': 0.222.0(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-amqplib': 0.69.0(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-aws-lambda': 0.74.0(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-aws-sdk': 0.77.0(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-bunyan': 0.67.0(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-cassandra-driver': 0.67.0(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-connect': 0.65.0(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-cucumber': 0.38.0(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-dataloader': 0.39.0(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-dns': 0.65.0(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-express': 0.70.0(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-fs': 0.41.0(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-generic-pool': 0.65.0(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-graphql': 0.70.0(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-grpc': 0.222.0(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-hapi': 0.68.0(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-host-metrics': 0.5.0(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-http': 0.222.0(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-ioredis': 0.70.0(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-kafkajs': 0.31.0(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-knex': 0.66.0(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-koa': 0.70.0(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-lru-memoizer': 0.66.0(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-memcached': 0.65.0(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-mongodb': 0.75.0(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-mongoose': 0.68.0(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-mysql': 0.68.0(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-mysql2': 0.68.0(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-nestjs-core': 0.68.0(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-net': 0.66.0(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-openai': 0.20.0(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-oracledb': 0.47.0(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-pg': 0.74.0(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-pino': 0.68.0(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-redis': 0.70.0(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-restify': 0.67.0(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-router': 0.66.0(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-runtime-node': 0.35.0(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-socket.io': 0.69.0(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-tedious': 0.41.0(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-undici': 0.32.0(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-winston': 0.66.0(supports-color@7.2.0)
-      '@opentelemetry/resource-detector-alibaba-cloud': 0.37.0
-      '@opentelemetry/resource-detector-aws': 2.23.0
-      '@opentelemetry/resource-detector-azure': 0.30.0
-      '@opentelemetry/resource-detector-container': 0.8.14
-      '@opentelemetry/resource-detector-gcp': 0.57.0(supports-color@7.2.0)
-      '@opentelemetry/resources': 2.12.0
-      '@opentelemetry/sdk-node': 0.222.0(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/instrumentation': 0.222.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-amqplib': 0.69.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-aws-lambda': 0.74.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-aws-sdk': 0.77.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-bunyan': 0.67.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-cassandra-driver': 0.67.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-connect': 0.65.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-cucumber': 0.38.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-dataloader': 0.39.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-dns': 0.65.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-express': 0.70.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-fs': 0.41.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-generic-pool': 0.65.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-graphql': 0.70.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-grpc': 0.222.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-hapi': 0.68.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-host-metrics': 0.5.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-http': 0.222.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-ioredis': 0.70.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-kafkajs': 0.31.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-knex': 0.66.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-koa': 0.70.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-lru-memoizer': 0.66.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-memcached': 0.65.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-mongodb': 0.75.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-mongoose': 0.68.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-mysql': 0.68.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-mysql2': 0.68.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-nestjs-core': 0.68.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-net': 0.66.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-openai': 0.20.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-oracledb': 0.47.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-pg': 0.74.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-pino': 0.68.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-redis': 0.70.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-restify': 0.67.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-router': 0.66.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-runtime-node': 0.35.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-socket.io': 0.69.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-tedious': 0.41.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-undici': 0.32.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-winston': 0.66.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/resource-detector-alibaba-cloud': 0.37.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/resource-detector-aws': 2.23.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/resource-detector-azure': 0.30.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/resource-detector-container': 0.8.14(@opentelemetry/api@1.9.1)
+      '@opentelemetry/resource-detector-gcp': 0.57.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/resources': 2.12.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/sdk-node': 0.222.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/auto-instrumentations-node@0.83.1(supports-color@7.2.0)':
+  '@opentelemetry/auto-instrumentations-node@0.83.1(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/instrumentation': 0.301.2(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-amqplib': 0.72.0(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-aws-lambda': 0.77.1(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-aws-sdk': 0.80.0(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-bunyan': 0.70.0(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-cassandra-driver': 0.70.0(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-connect': 0.68.0(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-cucumber': 0.41.0(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-dataloader': 0.42.0(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-dns': 0.68.0(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-express': 0.73.0(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-fs': 0.44.0(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-generic-pool': 0.68.0(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-graphql': 0.73.0(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-grpc': 0.301.2(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-hapi': 0.71.0(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-host-metrics': 0.8.0(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-http': 0.301.2(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-ioredis': 0.73.0(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-kafkajs': 0.34.0(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-knex': 0.69.0(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-koa': 0.73.0(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-lru-memoizer': 0.69.0(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-memcached': 0.68.0(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-mongodb': 0.78.0(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-mongoose': 0.71.0(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-mysql': 0.71.0(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-mysql2': 0.71.0(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-nestjs-core': 0.72.1(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-net': 0.69.0(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-openai': 0.23.0(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-oracledb': 0.50.0(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-pg': 0.78.0(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-pino': 0.71.0(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-redis': 0.73.0(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-restify': 0.70.0(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-router': 0.69.0(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-runtime-node': 0.38.0(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-socket.io': 0.72.0(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-tedious': 0.44.0(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-undici': 0.35.1(supports-color@7.2.0)
-      '@opentelemetry/instrumentation-winston': 0.70.0(supports-color@7.2.0)
-      '@opentelemetry/resource-detector-alibaba-cloud': 0.40.0
-      '@opentelemetry/resource-detector-aws': 3.1.0
-      '@opentelemetry/resource-detector-azure': 0.33.0
-      '@opentelemetry/resource-detector-container': 0.9.1
-      '@opentelemetry/resource-detector-gcp': 0.60.0(supports-color@7.2.0)
-      '@opentelemetry/resources': 3.1.1
-      '@opentelemetry/sdk-node': 0.301.2(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/instrumentation': 0.301.2(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-amqplib': 0.72.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-aws-lambda': 0.77.1(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-aws-sdk': 0.80.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-bunyan': 0.70.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-cassandra-driver': 0.70.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-connect': 0.68.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-cucumber': 0.41.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-dataloader': 0.42.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-dns': 0.68.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-express': 0.73.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-fs': 0.44.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-generic-pool': 0.68.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-graphql': 0.73.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-grpc': 0.301.2(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-hapi': 0.71.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-host-metrics': 0.8.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-http': 0.301.2(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-ioredis': 0.73.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-kafkajs': 0.34.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-knex': 0.69.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-koa': 0.73.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-lru-memoizer': 0.69.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-memcached': 0.68.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-mongodb': 0.78.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-mongoose': 0.71.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-mysql': 0.71.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-mysql2': 0.71.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-nestjs-core': 0.72.1(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-net': 0.69.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-openai': 0.23.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-oracledb': 0.50.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-pg': 0.78.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-pino': 0.71.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-redis': 0.73.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-restify': 0.70.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-router': 0.69.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-runtime-node': 0.38.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-socket.io': 0.72.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-tedious': 0.44.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-undici': 0.35.1(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/instrumentation-winston': 0.70.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/resource-detector-alibaba-cloud': 0.40.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/resource-detector-aws': 3.1.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/resource-detector-azure': 0.33.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/resource-detector-container': 0.9.1(@opentelemetry/api@1.9.1)
+      '@opentelemetry/resource-detector-gcp': 0.60.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/resources': 3.1.1(@opentelemetry/api@1.9.1)
+      '@opentelemetry/sdk-node': 0.301.2(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/configuration@0.222.0':
+  '@opentelemetry/configuration@0.222.0(@opentelemetry/api@1.9.1)':
     dependencies:
-      '@opentelemetry/core': 2.11.0
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/core': 2.11.0(@opentelemetry/api@1.9.1)
       yaml: 2.9.1
 
-  '@opentelemetry/configuration@0.301.2':
+  '@opentelemetry/configuration@0.301.2(@opentelemetry/api@1.9.1)':
     dependencies:
-      '@opentelemetry/core': 3.1.1
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/core': 3.1.1(@opentelemetry/api@1.9.1)
       yaml: 2.9.1
 
-  '@opentelemetry/context-async-hooks@2.11.0': {}
-
-  '@opentelemetry/context-async-hooks@3.1.1': {}
-
-  '@opentelemetry/core@2.11.0':
+  '@opentelemetry/context-async-hooks@2.11.0(@opentelemetry/api@1.9.1)':
     dependencies:
+      '@opentelemetry/api': 1.9.1
+
+  '@opentelemetry/context-async-hooks@3.1.1(@opentelemetry/api@1.9.1)':
+    dependencies:
+      '@opentelemetry/api': 1.9.1
+
+  '@opentelemetry/core@2.11.0(@opentelemetry/api@1.9.1)':
+    dependencies:
+      '@opentelemetry/api': 1.9.1
       '@opentelemetry/semantic-conventions': 1.43.0
 
-  '@opentelemetry/core@2.12.0':
+  '@opentelemetry/core@2.12.0(@opentelemetry/api@1.9.1)':
     dependencies:
+      '@opentelemetry/api': 1.9.1
       '@opentelemetry/semantic-conventions': 1.43.0
 
-  '@opentelemetry/core@3.1.1':
+  '@opentelemetry/core@3.1.1(@opentelemetry/api@1.9.1)':
     dependencies:
+      '@opentelemetry/api': 1.9.1
       '@opentelemetry/semantic-conventions': 1.43.0
 
-  '@opentelemetry/exporter-logs-otlp-grpc@0.222.0':
+  '@opentelemetry/exporter-logs-otlp-grpc@0.222.0(@opentelemetry/api@1.9.1)':
     dependencies:
-      '@opentelemetry/otlp-exporter-base': 0.222.0
-      '@opentelemetry/otlp-grpc-exporter-base': 0.222.0
-      '@opentelemetry/otlp-transformer': 0.222.0
-      '@opentelemetry/sdk-logs': 0.222.0
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/otlp-exporter-base': 0.222.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/otlp-grpc-exporter-base': 0.222.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/otlp-transformer': 0.222.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/sdk-logs': 0.222.0(@opentelemetry/api@1.9.1)
 
-  '@opentelemetry/exporter-logs-otlp-grpc@0.301.2':
+  '@opentelemetry/exporter-logs-otlp-grpc@0.301.2(@opentelemetry/api@1.9.1)':
     dependencies:
-      '@opentelemetry/otlp-exporter-base': 0.301.2
-      '@opentelemetry/otlp-grpc-exporter-base': 0.301.2
-      '@opentelemetry/otlp-transformer': 0.301.2
-      '@opentelemetry/sdk-logs': 3.1.1
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/otlp-exporter-base': 0.301.2(@opentelemetry/api@1.9.1)
+      '@opentelemetry/otlp-grpc-exporter-base': 0.301.2(@opentelemetry/api@1.9.1)
+      '@opentelemetry/otlp-transformer': 0.301.2(@opentelemetry/api@1.9.1)
+      '@opentelemetry/sdk-logs': 3.1.1(@opentelemetry/api@1.9.1)
 
-  '@opentelemetry/exporter-logs-otlp-http@0.222.0':
+  '@opentelemetry/exporter-logs-otlp-http@0.222.0(@opentelemetry/api@1.9.1)':
     dependencies:
-      '@opentelemetry/otlp-exporter-base': 0.222.0
-      '@opentelemetry/otlp-transformer': 0.222.0
-      '@opentelemetry/sdk-logs': 0.222.0
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/otlp-exporter-base': 0.222.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/otlp-transformer': 0.222.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/sdk-logs': 0.222.0(@opentelemetry/api@1.9.1)
 
-  '@opentelemetry/exporter-logs-otlp-http@0.301.2':
+  '@opentelemetry/exporter-logs-otlp-http@0.301.2(@opentelemetry/api@1.9.1)':
     dependencies:
-      '@opentelemetry/otlp-exporter-base': 0.301.2
-      '@opentelemetry/otlp-transformer': 0.301.2
-      '@opentelemetry/sdk-logs': 3.1.1
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/otlp-exporter-base': 0.301.2(@opentelemetry/api@1.9.1)
+      '@opentelemetry/otlp-transformer': 0.301.2(@opentelemetry/api@1.9.1)
+      '@opentelemetry/sdk-logs': 3.1.1(@opentelemetry/api@1.9.1)
 
-  '@opentelemetry/exporter-logs-otlp-proto@0.222.0':
+  '@opentelemetry/exporter-logs-otlp-proto@0.222.0(@opentelemetry/api@1.9.1)':
     dependencies:
-      '@opentelemetry/otlp-exporter-base': 0.222.0
-      '@opentelemetry/otlp-transformer': 0.222.0
-      '@opentelemetry/sdk-logs': 0.222.0
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/otlp-exporter-base': 0.222.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/otlp-transformer': 0.222.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/sdk-logs': 0.222.0(@opentelemetry/api@1.9.1)
 
-  '@opentelemetry/exporter-logs-otlp-proto@0.301.2':
+  '@opentelemetry/exporter-logs-otlp-proto@0.301.2(@opentelemetry/api@1.9.1)':
     dependencies:
-      '@opentelemetry/otlp-exporter-base': 0.301.2
-      '@opentelemetry/otlp-transformer': 0.301.2
-      '@opentelemetry/sdk-logs': 3.1.1
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/otlp-exporter-base': 0.301.2(@opentelemetry/api@1.9.1)
+      '@opentelemetry/otlp-transformer': 0.301.2(@opentelemetry/api@1.9.1)
+      '@opentelemetry/sdk-logs': 3.1.1(@opentelemetry/api@1.9.1)
 
-  '@opentelemetry/exporter-metrics-otlp-grpc@0.222.0':
+  '@opentelemetry/exporter-metrics-otlp-grpc@0.222.0(@opentelemetry/api@1.9.1)':
     dependencies:
-      '@opentelemetry/exporter-metrics-otlp-http': 0.222.0
-      '@opentelemetry/otlp-grpc-exporter-base': 0.222.0
-      '@opentelemetry/otlp-transformer': 0.222.0
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/exporter-metrics-otlp-http': 0.222.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/otlp-grpc-exporter-base': 0.222.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/otlp-transformer': 0.222.0(@opentelemetry/api@1.9.1)
 
-  '@opentelemetry/exporter-metrics-otlp-grpc@0.301.2':
+  '@opentelemetry/exporter-metrics-otlp-grpc@0.301.2(@opentelemetry/api@1.9.1)':
     dependencies:
-      '@opentelemetry/exporter-metrics-otlp-http': 0.301.2
-      '@opentelemetry/otlp-grpc-exporter-base': 0.301.2
-      '@opentelemetry/otlp-transformer': 0.301.2
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/exporter-metrics-otlp-http': 0.301.2(@opentelemetry/api@1.9.1)
+      '@opentelemetry/otlp-grpc-exporter-base': 0.301.2(@opentelemetry/api@1.9.1)
+      '@opentelemetry/otlp-transformer': 0.301.2(@opentelemetry/api@1.9.1)
 
-  '@opentelemetry/exporter-metrics-otlp-http@0.222.0':
+  '@opentelemetry/exporter-metrics-otlp-http@0.222.0(@opentelemetry/api@1.9.1)':
     dependencies:
-      '@opentelemetry/core': 2.11.0
-      '@opentelemetry/otlp-exporter-base': 0.222.0
-      '@opentelemetry/otlp-transformer': 0.222.0
-      '@opentelemetry/resources': 2.11.0
-      '@opentelemetry/sdk-metrics': 2.11.0
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/core': 2.11.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/otlp-exporter-base': 0.222.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/otlp-transformer': 0.222.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/resources': 2.11.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/sdk-metrics': 2.11.0(@opentelemetry/api@1.9.1)
 
-  '@opentelemetry/exporter-metrics-otlp-http@0.301.2':
+  '@opentelemetry/exporter-metrics-otlp-http@0.301.2(@opentelemetry/api@1.9.1)':
     dependencies:
-      '@opentelemetry/core': 3.1.1
-      '@opentelemetry/otlp-exporter-base': 0.301.2
-      '@opentelemetry/otlp-transformer': 0.301.2
-      '@opentelemetry/sdk-metrics': 3.1.1
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/core': 3.1.1(@opentelemetry/api@1.9.1)
+      '@opentelemetry/otlp-exporter-base': 0.301.2(@opentelemetry/api@1.9.1)
+      '@opentelemetry/otlp-transformer': 0.301.2(@opentelemetry/api@1.9.1)
+      '@opentelemetry/sdk-metrics': 3.1.1(@opentelemetry/api@1.9.1)
 
-  '@opentelemetry/exporter-metrics-otlp-proto@0.222.0':
+  '@opentelemetry/exporter-metrics-otlp-proto@0.222.0(@opentelemetry/api@1.9.1)':
     dependencies:
-      '@opentelemetry/exporter-metrics-otlp-http': 0.222.0
-      '@opentelemetry/otlp-exporter-base': 0.222.0
-      '@opentelemetry/otlp-transformer': 0.222.0
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/exporter-metrics-otlp-http': 0.222.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/otlp-exporter-base': 0.222.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/otlp-transformer': 0.222.0(@opentelemetry/api@1.9.1)
 
-  '@opentelemetry/exporter-metrics-otlp-proto@0.301.2':
+  '@opentelemetry/exporter-metrics-otlp-proto@0.301.2(@opentelemetry/api@1.9.1)':
     dependencies:
-      '@opentelemetry/exporter-metrics-otlp-http': 0.301.2
-      '@opentelemetry/otlp-exporter-base': 0.301.2
-      '@opentelemetry/otlp-transformer': 0.301.2
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/exporter-metrics-otlp-http': 0.301.2(@opentelemetry/api@1.9.1)
+      '@opentelemetry/otlp-exporter-base': 0.301.2(@opentelemetry/api@1.9.1)
+      '@opentelemetry/otlp-transformer': 0.301.2(@opentelemetry/api@1.9.1)
 
-  '@opentelemetry/exporter-prometheus@0.222.0':
+  '@opentelemetry/exporter-prometheus@0.222.0(@opentelemetry/api@1.9.1)':
     dependencies:
-      '@opentelemetry/core': 2.11.0
-      '@opentelemetry/resources': 2.11.0
-      '@opentelemetry/sdk-metrics': 2.11.0
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/core': 2.11.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/resources': 2.11.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/sdk-metrics': 2.11.0(@opentelemetry/api@1.9.1)
       '@opentelemetry/semantic-conventions': 1.43.0
 
-  '@opentelemetry/exporter-prometheus@0.301.2':
+  '@opentelemetry/exporter-prometheus@0.301.2(@opentelemetry/api@1.9.1)':
     dependencies:
-      '@opentelemetry/core': 3.1.1
-      '@opentelemetry/resources': 3.1.1
-      '@opentelemetry/sdk-metrics': 3.1.1
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/core': 3.1.1(@opentelemetry/api@1.9.1)
+      '@opentelemetry/resources': 3.1.1(@opentelemetry/api@1.9.1)
+      '@opentelemetry/sdk-metrics': 3.1.1(@opentelemetry/api@1.9.1)
       '@opentelemetry/semantic-conventions': 1.43.0
 
-  '@opentelemetry/exporter-trace-otlp-grpc@0.222.0':
+  '@opentelemetry/exporter-trace-otlp-grpc@0.222.0(@opentelemetry/api@1.9.1)':
     dependencies:
-      '@opentelemetry/otlp-exporter-base': 0.222.0
-      '@opentelemetry/otlp-grpc-exporter-base': 0.222.0
-      '@opentelemetry/otlp-transformer': 0.222.0
-      '@opentelemetry/sdk-trace': 2.11.0
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/otlp-exporter-base': 0.222.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/otlp-grpc-exporter-base': 0.222.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/otlp-transformer': 0.222.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/sdk-trace': 2.11.0(@opentelemetry/api@1.9.1)
 
-  '@opentelemetry/exporter-trace-otlp-grpc@0.301.2':
+  '@opentelemetry/exporter-trace-otlp-grpc@0.301.2(@opentelemetry/api@1.9.1)':
     dependencies:
-      '@opentelemetry/otlp-exporter-base': 0.301.2
-      '@opentelemetry/otlp-grpc-exporter-base': 0.301.2
-      '@opentelemetry/otlp-transformer': 0.301.2
-      '@opentelemetry/sdk-trace': 3.1.1
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/otlp-exporter-base': 0.301.2(@opentelemetry/api@1.9.1)
+      '@opentelemetry/otlp-grpc-exporter-base': 0.301.2(@opentelemetry/api@1.9.1)
+      '@opentelemetry/otlp-transformer': 0.301.2(@opentelemetry/api@1.9.1)
+      '@opentelemetry/sdk-trace': 3.1.1(@opentelemetry/api@1.9.1)
 
-  '@opentelemetry/exporter-trace-otlp-http@0.222.0':
+  '@opentelemetry/exporter-trace-otlp-http@0.222.0(@opentelemetry/api@1.9.1)':
     dependencies:
-      '@opentelemetry/otlp-exporter-base': 0.222.0
-      '@opentelemetry/otlp-transformer': 0.222.0
-      '@opentelemetry/sdk-trace': 2.11.0
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/otlp-exporter-base': 0.222.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/otlp-transformer': 0.222.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/sdk-trace': 2.11.0(@opentelemetry/api@1.9.1)
 
-  '@opentelemetry/exporter-trace-otlp-http@0.301.2':
+  '@opentelemetry/exporter-trace-otlp-http@0.301.2(@opentelemetry/api@1.9.1)':
     dependencies:
-      '@opentelemetry/otlp-exporter-base': 0.301.2
-      '@opentelemetry/otlp-transformer': 0.301.2
-      '@opentelemetry/sdk-trace': 3.1.1
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/otlp-exporter-base': 0.301.2(@opentelemetry/api@1.9.1)
+      '@opentelemetry/otlp-transformer': 0.301.2(@opentelemetry/api@1.9.1)
+      '@opentelemetry/sdk-trace': 3.1.1(@opentelemetry/api@1.9.1)
 
-  '@opentelemetry/exporter-trace-otlp-proto@0.222.0':
+  '@opentelemetry/exporter-trace-otlp-proto@0.222.0(@opentelemetry/api@1.9.1)':
     dependencies:
-      '@opentelemetry/otlp-exporter-base': 0.222.0
-      '@opentelemetry/otlp-transformer': 0.222.0
-      '@opentelemetry/sdk-trace': 2.11.0
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/otlp-exporter-base': 0.222.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/otlp-transformer': 0.222.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/sdk-trace': 2.11.0(@opentelemetry/api@1.9.1)
 
-  '@opentelemetry/exporter-trace-otlp-proto@0.301.2':
+  '@opentelemetry/exporter-trace-otlp-proto@0.301.2(@opentelemetry/api@1.9.1)':
     dependencies:
-      '@opentelemetry/otlp-exporter-base': 0.301.2
-      '@opentelemetry/otlp-transformer': 0.301.2
-      '@opentelemetry/sdk-trace': 3.1.1
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/otlp-exporter-base': 0.301.2(@opentelemetry/api@1.9.1)
+      '@opentelemetry/otlp-transformer': 0.301.2(@opentelemetry/api@1.9.1)
+      '@opentelemetry/sdk-trace': 3.1.1(@opentelemetry/api@1.9.1)
 
-  '@opentelemetry/exporter-zipkin@2.11.0':
+  '@opentelemetry/exporter-zipkin@2.11.0(@opentelemetry/api@1.9.1)':
     dependencies:
-      '@opentelemetry/core': 2.11.0
-      '@opentelemetry/resources': 2.11.0
-      '@opentelemetry/sdk-trace': 2.11.0
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/core': 2.11.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/resources': 2.11.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/sdk-trace': 2.11.0(@opentelemetry/api@1.9.1)
       '@opentelemetry/semantic-conventions': 1.43.0
 
-  '@opentelemetry/exporter-zipkin@3.1.1':
+  '@opentelemetry/exporter-zipkin@3.1.1(@opentelemetry/api@1.9.1)':
     dependencies:
-      '@opentelemetry/core': 3.1.1
-      '@opentelemetry/sdk-trace': 3.1.1
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/core': 3.1.1(@opentelemetry/api@1.9.1)
+      '@opentelemetry/sdk-trace': 3.1.1(@opentelemetry/api@1.9.1)
       '@opentelemetry/semantic-conventions': 1.43.0
 
-  '@opentelemetry/instrumentation-amqplib@0.69.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-amqplib@0.69.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/core': 2.12.0
-      '@opentelemetry/instrumentation': 0.222.0(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/core': 2.12.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/instrumentation': 0.222.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
       '@opentelemetry/semantic-conventions': 1.43.0
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-amqplib@0.72.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-amqplib@0.72.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/core': 3.1.1
-      '@opentelemetry/instrumentation': 0.301.2(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/core': 3.1.1(@opentelemetry/api@1.9.1)
+      '@opentelemetry/instrumentation': 0.301.2(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
       '@opentelemetry/semantic-conventions': 1.43.0
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-aws-lambda@0.74.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-aws-lambda@0.74.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/instrumentation': 0.222.0(supports-color@7.2.0)
-      '@opentelemetry/propagator-aws-xray': 2.2.0
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/instrumentation': 0.222.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/propagator-aws-xray': 2.2.0(@opentelemetry/api@1.9.1)
       '@opentelemetry/semantic-conventions': 1.43.0
       '@types/aws-lambda': 8.10.164
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-aws-lambda@0.77.1(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-aws-lambda@0.77.1(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/instrumentation': 0.301.2(supports-color@7.2.0)
-      '@opentelemetry/propagator-aws-xray': 3.0.0
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/instrumentation': 0.301.2(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/propagator-aws-xray': 3.0.0(@opentelemetry/api@1.9.1)
       '@opentelemetry/semantic-conventions': 1.43.0
       '@types/aws-lambda': 8.10.164
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-aws-sdk@0.77.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-aws-sdk@0.77.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/core': 2.12.0
-      '@opentelemetry/instrumentation': 0.222.0(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/core': 2.12.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/instrumentation': 0.222.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
       '@opentelemetry/semantic-conventions': 1.43.0
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-aws-sdk@0.80.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-aws-sdk@0.80.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/core': 3.1.1
-      '@opentelemetry/instrumentation': 0.301.2(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/core': 3.1.1(@opentelemetry/api@1.9.1)
+      '@opentelemetry/instrumentation': 0.301.2(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
       '@opentelemetry/semantic-conventions': 1.43.0
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-bunyan@0.67.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-bunyan@0.67.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
+      '@opentelemetry/api': 1.9.1
       '@opentelemetry/api-logs': 0.222.0
-      '@opentelemetry/instrumentation': 0.222.0(supports-color@7.2.0)
+      '@opentelemetry/instrumentation': 0.222.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
       '@opentelemetry/semantic-conventions': 1.43.0
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-bunyan@0.70.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-bunyan@0.70.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/instrumentation': 0.301.2(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/instrumentation': 0.301.2(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
       '@opentelemetry/semantic-conventions': 1.43.0
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-cassandra-driver@0.67.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-cassandra-driver@0.67.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/instrumentation': 0.222.0(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/instrumentation': 0.222.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
       '@opentelemetry/semantic-conventions': 1.43.0
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-cassandra-driver@0.70.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-cassandra-driver@0.70.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/instrumentation': 0.301.2(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/instrumentation': 0.301.2(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
       '@opentelemetry/semantic-conventions': 1.43.0
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-connect@0.65.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-connect@0.65.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/core': 2.12.0
-      '@opentelemetry/instrumentation': 0.222.0(supports-color@7.2.0)
-      '@opentelemetry/semantic-conventions': 1.43.0
-      '@types/connect': 3.4.38
-    transitivePeerDependencies:
-      - supports-color
-
-  '@opentelemetry/instrumentation-connect@0.68.0(supports-color@7.2.0)':
-    dependencies:
-      '@opentelemetry/core': 3.1.1
-      '@opentelemetry/instrumentation': 0.301.2(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/core': 2.12.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/instrumentation': 0.222.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
       '@opentelemetry/semantic-conventions': 1.43.0
       '@types/connect': 3.4.38
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-cucumber@0.38.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-connect@0.68.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/instrumentation': 0.222.0(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/core': 3.1.1(@opentelemetry/api@1.9.1)
+      '@opentelemetry/instrumentation': 0.301.2(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/semantic-conventions': 1.43.0
+      '@types/connect': 3.4.38
+    transitivePeerDependencies:
+      - supports-color
+
+  '@opentelemetry/instrumentation-cucumber@0.38.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
+    dependencies:
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/instrumentation': 0.222.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
       '@opentelemetry/semantic-conventions': 1.43.0
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-cucumber@0.41.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-cucumber@0.41.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/instrumentation': 0.301.2(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/instrumentation': 0.301.2(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
       '@opentelemetry/semantic-conventions': 1.43.0
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-dataloader@0.39.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-dataloader@0.39.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/instrumentation': 0.222.0(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/instrumentation': 0.222.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-dataloader@0.42.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-dataloader@0.42.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/instrumentation': 0.301.2(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/instrumentation': 0.301.2(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-dns@0.65.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-dns@0.65.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/instrumentation': 0.222.0(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/instrumentation': 0.222.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-dns@0.68.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-dns@0.68.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/instrumentation': 0.301.2(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/instrumentation': 0.301.2(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-express@0.70.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-express@0.70.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/core': 2.12.0
-      '@opentelemetry/instrumentation': 0.222.0(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/core': 2.12.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/instrumentation': 0.222.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
       '@opentelemetry/semantic-conventions': 1.43.0
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-express@0.73.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-express@0.73.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/core': 3.1.1
-      '@opentelemetry/instrumentation': 0.301.2(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/core': 3.1.1(@opentelemetry/api@1.9.1)
+      '@opentelemetry/instrumentation': 0.301.2(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
       '@opentelemetry/semantic-conventions': 1.43.0
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-fs@0.41.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-fs@0.41.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/core': 2.12.0
-      '@opentelemetry/instrumentation': 0.222.0(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/core': 2.12.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/instrumentation': 0.222.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-fs@0.44.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-fs@0.44.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/core': 3.1.1
-      '@opentelemetry/instrumentation': 0.301.2(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/core': 3.1.1(@opentelemetry/api@1.9.1)
+      '@opentelemetry/instrumentation': 0.301.2(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-generic-pool@0.65.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-generic-pool@0.65.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/instrumentation': 0.222.0(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/instrumentation': 0.222.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-generic-pool@0.68.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-generic-pool@0.68.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/instrumentation': 0.301.2(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/instrumentation': 0.301.2(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-graphql@0.70.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-graphql@0.70.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/instrumentation': 0.222.0(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/instrumentation': 0.222.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-graphql@0.73.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-graphql@0.73.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/instrumentation': 0.301.2(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/instrumentation': 0.301.2(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-grpc@0.222.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-grpc@0.222.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/instrumentation': 0.222.0(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/instrumentation': 0.222.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
       '@opentelemetry/semantic-conventions': 1.43.0
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-grpc@0.301.2(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-grpc@0.301.2(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/instrumentation': 0.301.2(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/instrumentation': 0.301.2(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
       '@opentelemetry/semantic-conventions': 1.43.0
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-hapi@0.68.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-hapi@0.68.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/core': 2.12.0
-      '@opentelemetry/instrumentation': 0.222.0(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/core': 2.12.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/instrumentation': 0.222.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
       '@opentelemetry/semantic-conventions': 1.43.0
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-hapi@0.71.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-hapi@0.71.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/core': 3.1.1
-      '@opentelemetry/instrumentation': 0.301.2(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/core': 3.1.1(@opentelemetry/api@1.9.1)
+      '@opentelemetry/instrumentation': 0.301.2(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
       '@opentelemetry/semantic-conventions': 1.43.0
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-host-metrics@0.5.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-host-metrics@0.5.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/instrumentation': 0.222.0(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/instrumentation': 0.222.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
       systeminformation: 5.33.15
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-host-metrics@0.8.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-host-metrics@0.8.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/instrumentation': 0.301.2(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/instrumentation': 0.301.2(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
       systeminformation: 5.33.15
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-http@0.222.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-http@0.222.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/core': 2.11.0
-      '@opentelemetry/instrumentation': 0.222.0(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/core': 2.11.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/instrumentation': 0.222.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
       '@opentelemetry/semantic-conventions': 1.43.0
       forwarded-parse: 2.1.2
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-http@0.301.2(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-http@0.301.2(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/core': 3.1.1
-      '@opentelemetry/instrumentation': 0.301.2(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/core': 3.1.1(@opentelemetry/api@1.9.1)
+      '@opentelemetry/instrumentation': 0.301.2(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
       '@opentelemetry/semantic-conventions': 1.43.0
       forwarded-parse: 2.2.0
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-ioredis@0.70.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-ioredis@0.70.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/instrumentation': 0.222.0(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/instrumentation': 0.222.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
       '@opentelemetry/redis-common': 0.38.3
       '@opentelemetry/semantic-conventions': 1.43.0
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-ioredis@0.73.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-ioredis@0.73.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/instrumentation': 0.301.2(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/instrumentation': 0.301.2(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
       '@opentelemetry/redis-common': 0.39.0
       '@opentelemetry/semantic-conventions': 1.43.0
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-kafkajs@0.31.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-kafkajs@0.31.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/instrumentation': 0.222.0(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/instrumentation': 0.222.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
       '@opentelemetry/semantic-conventions': 1.43.0
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-kafkajs@0.34.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-kafkajs@0.34.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/instrumentation': 0.301.2(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/instrumentation': 0.301.2(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
       '@opentelemetry/semantic-conventions': 1.43.0
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-knex@0.66.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-knex@0.66.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/instrumentation': 0.222.0(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/instrumentation': 0.222.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
       '@opentelemetry/semantic-conventions': 1.43.0
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-knex@0.69.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-knex@0.69.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/instrumentation': 0.301.2(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/instrumentation': 0.301.2(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
       '@opentelemetry/semantic-conventions': 1.43.0
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-koa@0.70.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-koa@0.70.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/core': 2.12.0
-      '@opentelemetry/instrumentation': 0.222.0(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/core': 2.12.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/instrumentation': 0.222.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
       '@opentelemetry/semantic-conventions': 1.43.0
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-koa@0.73.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-koa@0.73.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/core': 3.1.1
-      '@opentelemetry/instrumentation': 0.301.2(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/core': 3.1.1(@opentelemetry/api@1.9.1)
+      '@opentelemetry/instrumentation': 0.301.2(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
       '@opentelemetry/semantic-conventions': 1.43.0
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-lru-memoizer@0.66.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-lru-memoizer@0.66.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/instrumentation': 0.222.0(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/instrumentation': 0.222.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-lru-memoizer@0.69.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-lru-memoizer@0.69.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/instrumentation': 0.301.2(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/instrumentation': 0.301.2(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-memcached@0.65.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-memcached@0.65.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/instrumentation': 0.222.0(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/instrumentation': 0.222.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
       '@opentelemetry/semantic-conventions': 1.43.0
       '@types/memcached': 2.2.10
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-memcached@0.68.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-memcached@0.68.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/instrumentation': 0.301.2(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/instrumentation': 0.301.2(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
       '@opentelemetry/semantic-conventions': 1.43.0
       '@types/memcached': 2.2.10
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-mongodb@0.75.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-mongodb@0.75.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/instrumentation': 0.222.0(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/instrumentation': 0.222.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
       '@opentelemetry/semantic-conventions': 1.43.0
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-mongodb@0.78.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-mongodb@0.78.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/instrumentation': 0.301.2(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/instrumentation': 0.301.2(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
       '@opentelemetry/semantic-conventions': 1.43.0
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-mongoose@0.68.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-mongoose@0.68.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/core': 2.12.0
-      '@opentelemetry/instrumentation': 0.222.0(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/core': 2.12.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/instrumentation': 0.222.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
       '@opentelemetry/semantic-conventions': 1.43.0
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-mongoose@0.71.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-mongoose@0.71.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/core': 3.1.1
-      '@opentelemetry/instrumentation': 0.301.2(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/core': 3.1.1(@opentelemetry/api@1.9.1)
+      '@opentelemetry/instrumentation': 0.301.2(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
       '@opentelemetry/semantic-conventions': 1.43.0
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-mysql2@0.68.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-mysql2@0.68.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/instrumentation': 0.222.0(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/instrumentation': 0.222.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
       '@opentelemetry/semantic-conventions': 1.43.0
-      '@opentelemetry/sql-common': 0.42.0
+      '@opentelemetry/sql-common': 0.42.0(@opentelemetry/api@1.9.1)
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-mysql2@0.71.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-mysql2@0.71.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/instrumentation': 0.301.2(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/instrumentation': 0.301.2(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
       '@opentelemetry/semantic-conventions': 1.43.0
-      '@opentelemetry/sql-common': 0.43.1
+      '@opentelemetry/sql-common': 0.43.1(@opentelemetry/api@1.9.1)
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-mysql@0.68.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-mysql@0.68.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/instrumentation': 0.222.0(supports-color@7.2.0)
-      '@opentelemetry/semantic-conventions': 1.43.0
-    transitivePeerDependencies:
-      - supports-color
-
-  '@opentelemetry/instrumentation-mysql@0.71.0(supports-color@7.2.0)':
-    dependencies:
-      '@opentelemetry/instrumentation': 0.301.2(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/instrumentation': 0.222.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
       '@opentelemetry/semantic-conventions': 1.43.0
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-nestjs-core@0.68.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-mysql@0.71.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/instrumentation': 0.222.0(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/instrumentation': 0.301.2(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
       '@opentelemetry/semantic-conventions': 1.43.0
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-nestjs-core@0.72.1(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-nestjs-core@0.68.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/instrumentation': 0.301.2(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/instrumentation': 0.222.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
       '@opentelemetry/semantic-conventions': 1.43.0
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-net@0.66.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-nestjs-core@0.72.1(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/instrumentation': 0.222.0(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/instrumentation': 0.301.2(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
       '@opentelemetry/semantic-conventions': 1.43.0
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-net@0.69.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-net@0.66.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/instrumentation': 0.301.2(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/instrumentation': 0.222.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
       '@opentelemetry/semantic-conventions': 1.43.0
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-openai@0.20.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-net@0.69.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/instrumentation': 0.301.2(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/semantic-conventions': 1.43.0
+    transitivePeerDependencies:
+      - supports-color
+
+  '@opentelemetry/instrumentation-openai@0.20.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
+    dependencies:
+      '@opentelemetry/api': 1.9.1
       '@opentelemetry/api-logs': 0.222.0
-      '@opentelemetry/instrumentation': 0.222.0(supports-color@7.2.0)
+      '@opentelemetry/instrumentation': 0.222.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
       '@opentelemetry/semantic-conventions': 1.43.0
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-openai@0.23.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-openai@0.23.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/instrumentation': 0.301.2(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/instrumentation': 0.301.2(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
       '@opentelemetry/semantic-conventions': 1.43.0
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-oracledb@0.47.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-oracledb@0.47.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/core': 2.12.0
-      '@opentelemetry/instrumentation': 0.222.0(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/core': 2.12.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/instrumentation': 0.222.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
       '@opentelemetry/semantic-conventions': 1.43.0
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-oracledb@0.50.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-oracledb@0.50.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/core': 3.1.1
-      '@opentelemetry/instrumentation': 0.301.2(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/core': 3.1.1(@opentelemetry/api@1.9.1)
+      '@opentelemetry/instrumentation': 0.301.2(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
       '@opentelemetry/semantic-conventions': 1.43.0
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-pg@0.74.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-pg@0.74.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/core': 2.12.0
-      '@opentelemetry/instrumentation': 0.222.0(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/core': 2.12.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/instrumentation': 0.222.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
       '@opentelemetry/semantic-conventions': 1.43.0
-      '@opentelemetry/sql-common': 0.42.0
+      '@opentelemetry/sql-common': 0.42.0(@opentelemetry/api@1.9.1)
       '@types/pg': 8.15.6
       '@types/pg-pool': 2.0.7
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-pg@0.78.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-pg@0.78.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/core': 3.1.1
-      '@opentelemetry/instrumentation': 0.301.2(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/core': 3.1.1(@opentelemetry/api@1.9.1)
+      '@opentelemetry/instrumentation': 0.301.2(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
       '@opentelemetry/semantic-conventions': 1.43.0
-      '@opentelemetry/sql-common': 0.43.1
+      '@opentelemetry/sql-common': 0.43.1(@opentelemetry/api@1.9.1)
       '@types/pg': 8.15.6
       '@types/pg-pool': 2.0.7
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-pino@0.68.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-pino@0.68.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
+      '@opentelemetry/api': 1.9.1
       '@opentelemetry/api-logs': 0.222.0
-      '@opentelemetry/core': 2.12.0
-      '@opentelemetry/instrumentation': 0.222.0(supports-color@7.2.0)
+      '@opentelemetry/core': 2.12.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/instrumentation': 0.222.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
       '@opentelemetry/semantic-conventions': 1.43.0
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-pino@0.71.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-pino@0.71.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/core': 3.1.1
-      '@opentelemetry/instrumentation': 0.301.2(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/core': 3.1.1(@opentelemetry/api@1.9.1)
+      '@opentelemetry/instrumentation': 0.301.2(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
       '@opentelemetry/semantic-conventions': 1.43.0
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-redis@0.70.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-redis@0.70.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/instrumentation': 0.222.0(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/instrumentation': 0.222.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
       '@opentelemetry/redis-common': 0.38.3
       '@opentelemetry/semantic-conventions': 1.43.0
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-redis@0.73.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-redis@0.73.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/instrumentation': 0.301.2(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/instrumentation': 0.301.2(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
       '@opentelemetry/redis-common': 0.39.0
       '@opentelemetry/semantic-conventions': 1.43.0
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-restify@0.67.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-restify@0.67.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/core': 2.12.0
-      '@opentelemetry/instrumentation': 0.222.0(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/core': 2.12.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/instrumentation': 0.222.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
       '@opentelemetry/semantic-conventions': 1.43.0
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-restify@0.70.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-restify@0.70.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/core': 3.1.1
-      '@opentelemetry/instrumentation': 0.301.2(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/core': 3.1.1(@opentelemetry/api@1.9.1)
+      '@opentelemetry/instrumentation': 0.301.2(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
       '@opentelemetry/semantic-conventions': 1.43.0
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-router@0.66.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-router@0.66.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/instrumentation': 0.222.0(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/instrumentation': 0.222.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
       '@opentelemetry/semantic-conventions': 1.43.0
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-router@0.69.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-router@0.69.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/instrumentation': 0.301.2(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/instrumentation': 0.301.2(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
       '@opentelemetry/semantic-conventions': 1.43.0
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-runtime-node@0.35.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-runtime-node@0.35.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
+      '@opentelemetry/api': 1.9.1
       '@opentelemetry/api-logs': 0.222.0
-      '@opentelemetry/core': 2.12.0
-      '@opentelemetry/instrumentation': 0.222.0(supports-color@7.2.0)
+      '@opentelemetry/core': 2.12.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/instrumentation': 0.222.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-runtime-node@0.38.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-runtime-node@0.38.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/core': 3.1.1
-      '@opentelemetry/instrumentation': 0.301.2(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/core': 3.1.1(@opentelemetry/api@1.9.1)
+      '@opentelemetry/instrumentation': 0.301.2(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-socket.io@0.69.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-socket.io@0.69.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/instrumentation': 0.222.0(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/instrumentation': 0.222.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-socket.io@0.72.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-socket.io@0.72.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/instrumentation': 0.301.2(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/instrumentation': 0.301.2(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-tedious@0.41.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-tedious@0.41.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/instrumentation': 0.222.0(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/instrumentation': 0.222.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
       '@opentelemetry/semantic-conventions': 1.43.0
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-tedious@0.44.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-tedious@0.44.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/instrumentation': 0.301.2(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/instrumentation': 0.301.2(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
       '@opentelemetry/semantic-conventions': 1.43.0
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-undici@0.32.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-undici@0.32.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/core': 2.12.0
-      '@opentelemetry/instrumentation': 0.222.0(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/core': 2.12.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/instrumentation': 0.222.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
       '@opentelemetry/semantic-conventions': 1.43.0
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-undici@0.35.1(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-undici@0.35.1(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/core': 3.1.1
-      '@opentelemetry/instrumentation': 0.301.2(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/core': 3.1.1(@opentelemetry/api@1.9.1)
+      '@opentelemetry/instrumentation': 0.301.2(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
       '@opentelemetry/semantic-conventions': 1.43.0
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-winston@0.66.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-winston@0.66.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
+      '@opentelemetry/api': 1.9.1
       '@opentelemetry/api-logs': 0.222.0
-      '@opentelemetry/instrumentation': 0.222.0(supports-color@7.2.0)
+      '@opentelemetry/instrumentation': 0.222.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation-winston@0.70.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation-winston@0.70.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/instrumentation': 0.301.2(supports-color@7.2.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/instrumentation': 0.301.2(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation@0.219.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation@0.219.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
+      '@opentelemetry/api': 1.9.1
       '@opentelemetry/api-logs': 0.219.0
       import-in-the-middle: 3.5.2
       require-in-the-middle: 8.0.1(supports-color@7.2.0)
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation@0.222.0(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation@0.222.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
+      '@opentelemetry/api': 1.9.1
       '@opentelemetry/api-logs': 0.222.0
       import-in-the-middle: 3.5.2
       require-in-the-middle: 8.0.1(supports-color@7.2.0)
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/instrumentation@0.301.2(supports-color@7.2.0)':
+  '@opentelemetry/instrumentation@0.301.2(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
+      '@opentelemetry/api': 1.9.1
       import-in-the-middle: 3.5.2
       require-in-the-middle: 8.0.1(supports-color@7.2.0)
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/otlp-exporter-base@0.222.0':
+  '@opentelemetry/otlp-exporter-base@0.222.0(@opentelemetry/api@1.9.1)':
     dependencies:
-      '@opentelemetry/core': 2.11.0
-      '@opentelemetry/otlp-transformer': 0.222.0
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/core': 2.11.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/otlp-transformer': 0.222.0(@opentelemetry/api@1.9.1)
 
-  '@opentelemetry/otlp-exporter-base@0.301.2':
+  '@opentelemetry/otlp-exporter-base@0.301.2(@opentelemetry/api@1.9.1)':
     dependencies:
-      '@opentelemetry/core': 3.1.1
-      '@opentelemetry/otlp-transformer': 0.301.2
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/core': 3.1.1(@opentelemetry/api@1.9.1)
+      '@opentelemetry/otlp-transformer': 0.301.2(@opentelemetry/api@1.9.1)
 
-  '@opentelemetry/otlp-grpc-exporter-base@0.222.0':
+  '@opentelemetry/otlp-grpc-exporter-base@0.222.0(@opentelemetry/api@1.9.1)':
     dependencies:
       '@grpc/grpc-js': 1.14.6
-      '@opentelemetry/core': 2.11.0
-      '@opentelemetry/otlp-exporter-base': 0.222.0
-      '@opentelemetry/otlp-transformer': 0.222.0
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/core': 2.11.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/otlp-exporter-base': 0.222.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/otlp-transformer': 0.222.0(@opentelemetry/api@1.9.1)
 
-  '@opentelemetry/otlp-grpc-exporter-base@0.301.2':
+  '@opentelemetry/otlp-grpc-exporter-base@0.301.2(@opentelemetry/api@1.9.1)':
     dependencies:
       '@grpc/grpc-js': 1.14.6
-      '@opentelemetry/core': 3.1.1
-      '@opentelemetry/otlp-exporter-base': 0.301.2
-      '@opentelemetry/otlp-transformer': 0.301.2
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/core': 3.1.1(@opentelemetry/api@1.9.1)
+      '@opentelemetry/otlp-exporter-base': 0.301.2(@opentelemetry/api@1.9.1)
+      '@opentelemetry/otlp-transformer': 0.301.2(@opentelemetry/api@1.9.1)
 
-  '@opentelemetry/otlp-transformer@0.222.0':
+  '@opentelemetry/otlp-transformer@0.222.0(@opentelemetry/api@1.9.1)':
     dependencies:
+      '@opentelemetry/api': 1.9.1
       '@opentelemetry/api-logs': 0.222.0
-      '@opentelemetry/core': 2.11.0
-      '@opentelemetry/resources': 2.11.0
-      '@opentelemetry/sdk-logs': 0.222.0
-      '@opentelemetry/sdk-metrics': 2.11.0
-      '@opentelemetry/sdk-trace': 2.11.0
+      '@opentelemetry/core': 2.11.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/resources': 2.11.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/sdk-logs': 0.222.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/sdk-metrics': 2.11.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/sdk-trace': 2.11.0(@opentelemetry/api@1.9.1)
 
-  '@opentelemetry/otlp-transformer@0.301.2':
+  '@opentelemetry/otlp-transformer@0.301.2(@opentelemetry/api@1.9.1)':
     dependencies:
-      '@opentelemetry/core': 3.1.1
-      '@opentelemetry/resources': 3.1.1
-      '@opentelemetry/sdk-logs': 3.1.1
-      '@opentelemetry/sdk-metrics': 3.1.1
-      '@opentelemetry/sdk-trace': 3.1.1
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/core': 3.1.1(@opentelemetry/api@1.9.1)
+      '@opentelemetry/resources': 3.1.1(@opentelemetry/api@1.9.1)
+      '@opentelemetry/sdk-logs': 3.1.1(@opentelemetry/api@1.9.1)
+      '@opentelemetry/sdk-metrics': 3.1.1(@opentelemetry/api@1.9.1)
+      '@opentelemetry/sdk-trace': 3.1.1(@opentelemetry/api@1.9.1)
 
-  '@opentelemetry/propagator-aws-xray@2.2.0': {}
-
-  '@opentelemetry/propagator-aws-xray@3.0.0': {}
-
-  '@opentelemetry/propagator-b3@2.11.0':
+  '@opentelemetry/propagator-aws-xray@2.2.0(@opentelemetry/api@1.9.1)':
     dependencies:
-      '@opentelemetry/core': 2.11.0
+      '@opentelemetry/api': 1.9.1
 
-  '@opentelemetry/propagator-b3@3.1.1':
+  '@opentelemetry/propagator-aws-xray@3.0.0(@opentelemetry/api@1.9.1)':
     dependencies:
-      '@opentelemetry/core': 3.1.1
+      '@opentelemetry/api': 1.9.1
 
-  '@opentelemetry/propagator-jaeger@2.11.0':
+  '@opentelemetry/propagator-b3@2.11.0(@opentelemetry/api@1.9.1)':
     dependencies:
-      '@opentelemetry/core': 2.11.0
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/core': 2.11.0(@opentelemetry/api@1.9.1)
+
+  '@opentelemetry/propagator-b3@3.1.1(@opentelemetry/api@1.9.1)':
+    dependencies:
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/core': 3.1.1(@opentelemetry/api@1.9.1)
+
+  '@opentelemetry/propagator-jaeger@2.11.0(@opentelemetry/api@1.9.1)':
+    dependencies:
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/core': 2.11.0(@opentelemetry/api@1.9.1)
 
   '@opentelemetry/redis-common@0.38.3': {}
 
   '@opentelemetry/redis-common@0.39.0': {}
 
-  '@opentelemetry/resource-detector-alibaba-cloud@0.37.0':
+  '@opentelemetry/resource-detector-alibaba-cloud@0.37.0(@opentelemetry/api@1.9.1)':
     dependencies:
-      '@opentelemetry/core': 2.12.0
-      '@opentelemetry/resources': 2.12.0
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/core': 2.12.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/resources': 2.12.0(@opentelemetry/api@1.9.1)
 
-  '@opentelemetry/resource-detector-alibaba-cloud@0.40.0':
+  '@opentelemetry/resource-detector-alibaba-cloud@0.40.0(@opentelemetry/api@1.9.1)':
     dependencies:
-      '@opentelemetry/core': 3.1.1
-      '@opentelemetry/resources': 3.1.1
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/core': 3.1.1(@opentelemetry/api@1.9.1)
+      '@opentelemetry/resources': 3.1.1(@opentelemetry/api@1.9.1)
 
-  '@opentelemetry/resource-detector-aws@2.23.0':
+  '@opentelemetry/resource-detector-aws@2.23.0(@opentelemetry/api@1.9.1)':
     dependencies:
-      '@opentelemetry/core': 2.12.0
-      '@opentelemetry/resources': 2.12.0
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/core': 2.12.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/resources': 2.12.0(@opentelemetry/api@1.9.1)
       '@opentelemetry/semantic-conventions': 1.43.0
 
-  '@opentelemetry/resource-detector-aws@3.1.0':
+  '@opentelemetry/resource-detector-aws@3.1.0(@opentelemetry/api@1.9.1)':
     dependencies:
-      '@opentelemetry/core': 3.1.1
-      '@opentelemetry/resources': 3.1.1
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/core': 3.1.1(@opentelemetry/api@1.9.1)
+      '@opentelemetry/resources': 3.1.1(@opentelemetry/api@1.9.1)
       '@opentelemetry/semantic-conventions': 1.43.0
 
-  '@opentelemetry/resource-detector-azure@0.30.0':
+  '@opentelemetry/resource-detector-azure@0.30.0(@opentelemetry/api@1.9.1)':
     dependencies:
-      '@opentelemetry/core': 2.12.0
-      '@opentelemetry/resources': 2.12.0
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/core': 2.12.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/resources': 2.12.0(@opentelemetry/api@1.9.1)
       '@opentelemetry/semantic-conventions': 1.43.0
 
-  '@opentelemetry/resource-detector-azure@0.33.0':
+  '@opentelemetry/resource-detector-azure@0.33.0(@opentelemetry/api@1.9.1)':
     dependencies:
-      '@opentelemetry/core': 3.1.1
-      '@opentelemetry/resources': 3.1.1
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/core': 3.1.1(@opentelemetry/api@1.9.1)
+      '@opentelemetry/resources': 3.1.1(@opentelemetry/api@1.9.1)
       '@opentelemetry/semantic-conventions': 1.43.0
 
-  '@opentelemetry/resource-detector-container@0.8.14':
+  '@opentelemetry/resource-detector-container@0.8.14(@opentelemetry/api@1.9.1)':
     dependencies:
-      '@opentelemetry/core': 2.12.0
-      '@opentelemetry/resources': 2.12.0
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/core': 2.12.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/resources': 2.12.0(@opentelemetry/api@1.9.1)
 
-  '@opentelemetry/resource-detector-container@0.9.1':
+  '@opentelemetry/resource-detector-container@0.9.1(@opentelemetry/api@1.9.1)':
     dependencies:
-      '@opentelemetry/core': 3.1.1
-      '@opentelemetry/resources': 3.1.1
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/core': 3.1.1(@opentelemetry/api@1.9.1)
+      '@opentelemetry/resources': 3.1.1(@opentelemetry/api@1.9.1)
 
-  '@opentelemetry/resource-detector-gcp@0.57.0(supports-color@7.2.0)':
+  '@opentelemetry/resource-detector-gcp@0.57.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/core': 2.12.0
-      '@opentelemetry/resources': 2.12.0
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/core': 2.12.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/resources': 2.12.0(@opentelemetry/api@1.9.1)
       gcp-metadata: 8.1.4(supports-color@7.2.0)
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/resource-detector-gcp@0.60.0(supports-color@7.2.0)':
+  '@opentelemetry/resource-detector-gcp@0.60.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/core': 3.1.1
-      '@opentelemetry/resources': 3.1.1
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/core': 3.1.1(@opentelemetry/api@1.9.1)
+      '@opentelemetry/resources': 3.1.1(@opentelemetry/api@1.9.1)
       gcp-metadata: 8.1.4(supports-color@7.2.0)
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/resources@2.11.0':
+  '@opentelemetry/resources@2.11.0(@opentelemetry/api@1.9.1)':
     dependencies:
-      '@opentelemetry/core': 2.11.0
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/core': 2.11.0(@opentelemetry/api@1.9.1)
       '@opentelemetry/semantic-conventions': 1.43.0
 
-  '@opentelemetry/resources@2.12.0':
+  '@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1)':
     dependencies:
-      '@opentelemetry/core': 2.12.0
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/core': 2.12.0(@opentelemetry/api@1.9.1)
       '@opentelemetry/semantic-conventions': 1.43.0
 
-  '@opentelemetry/resources@3.1.1':
+  '@opentelemetry/resources@3.1.1(@opentelemetry/api@1.9.1)':
     dependencies:
-      '@opentelemetry/core': 3.1.1
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/core': 3.1.1(@opentelemetry/api@1.9.1)
       '@opentelemetry/semantic-conventions': 1.43.0
 
-  '@opentelemetry/sdk-logs@0.222.0':
+  '@opentelemetry/sdk-logs@0.222.0(@opentelemetry/api@1.9.1)':
     dependencies:
+      '@opentelemetry/api': 1.9.1
       '@opentelemetry/api-logs': 0.222.0
-      '@opentelemetry/core': 2.11.0
-      '@opentelemetry/resources': 2.11.0
+      '@opentelemetry/core': 2.11.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/resources': 2.11.0(@opentelemetry/api@1.9.1)
       '@opentelemetry/semantic-conventions': 1.43.0
 
-  '@opentelemetry/sdk-logs@3.1.1':
+  '@opentelemetry/sdk-logs@3.1.1(@opentelemetry/api@1.9.1)':
     dependencies:
-      '@opentelemetry/core': 3.1.1
-      '@opentelemetry/resources': 3.1.1
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/core': 3.1.1(@opentelemetry/api@1.9.1)
+      '@opentelemetry/resources': 3.1.1(@opentelemetry/api@1.9.1)
       '@opentelemetry/semantic-conventions': 1.43.0
 
-  '@opentelemetry/sdk-metrics@2.11.0':
+  '@opentelemetry/sdk-metrics@2.11.0(@opentelemetry/api@1.9.1)':
     dependencies:
-      '@opentelemetry/core': 2.11.0
-      '@opentelemetry/resources': 2.11.0
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/core': 2.11.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/resources': 2.11.0(@opentelemetry/api@1.9.1)
 
-  '@opentelemetry/sdk-metrics@3.1.1':
+  '@opentelemetry/sdk-metrics@3.1.1(@opentelemetry/api@1.9.1)':
     dependencies:
-      '@opentelemetry/core': 3.1.1
-      '@opentelemetry/resources': 3.1.1
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/core': 3.1.1(@opentelemetry/api@1.9.1)
+      '@opentelemetry/resources': 3.1.1(@opentelemetry/api@1.9.1)
 
-  '@opentelemetry/sdk-node@0.222.0(supports-color@7.2.0)':
+  '@opentelemetry/sdk-node@0.222.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
+      '@opentelemetry/api': 1.9.1
       '@opentelemetry/api-logs': 0.222.0
-      '@opentelemetry/configuration': 0.222.0
-      '@opentelemetry/context-async-hooks': 2.11.0
-      '@opentelemetry/core': 2.11.0
-      '@opentelemetry/exporter-logs-otlp-grpc': 0.222.0
-      '@opentelemetry/exporter-logs-otlp-http': 0.222.0
-      '@opentelemetry/exporter-logs-otlp-proto': 0.222.0
-      '@opentelemetry/exporter-metrics-otlp-grpc': 0.222.0
-      '@opentelemetry/exporter-metrics-otlp-http': 0.222.0
-      '@opentelemetry/exporter-metrics-otlp-proto': 0.222.0
-      '@opentelemetry/exporter-prometheus': 0.222.0
-      '@opentelemetry/exporter-trace-otlp-grpc': 0.222.0
-      '@opentelemetry/exporter-trace-otlp-http': 0.222.0
-      '@opentelemetry/exporter-trace-otlp-proto': 0.222.0
-      '@opentelemetry/exporter-zipkin': 2.11.0
-      '@opentelemetry/instrumentation': 0.222.0(supports-color@7.2.0)
-      '@opentelemetry/otlp-exporter-base': 0.222.0
-      '@opentelemetry/otlp-grpc-exporter-base': 0.222.0
-      '@opentelemetry/propagator-b3': 2.11.0
-      '@opentelemetry/propagator-jaeger': 2.11.0
-      '@opentelemetry/resources': 2.11.0
-      '@opentelemetry/sdk-logs': 0.222.0
-      '@opentelemetry/sdk-metrics': 2.11.0
-      '@opentelemetry/sdk-trace': 2.11.0
-      '@opentelemetry/sdk-trace-base': 2.11.0
-      '@opentelemetry/sdk-trace-node': 2.11.0
+      '@opentelemetry/configuration': 0.222.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/context-async-hooks': 2.11.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/core': 2.11.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/exporter-logs-otlp-grpc': 0.222.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/exporter-logs-otlp-http': 0.222.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/exporter-logs-otlp-proto': 0.222.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/exporter-metrics-otlp-grpc': 0.222.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/exporter-metrics-otlp-http': 0.222.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/exporter-metrics-otlp-proto': 0.222.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/exporter-prometheus': 0.222.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/exporter-trace-otlp-grpc': 0.222.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/exporter-trace-otlp-http': 0.222.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/exporter-trace-otlp-proto': 0.222.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/exporter-zipkin': 2.11.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/instrumentation': 0.222.0(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/otlp-exporter-base': 0.222.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/otlp-grpc-exporter-base': 0.222.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/propagator-b3': 2.11.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/propagator-jaeger': 2.11.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/resources': 2.11.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/sdk-logs': 0.222.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/sdk-metrics': 2.11.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/sdk-trace': 2.11.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/sdk-trace-base': 2.11.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/sdk-trace-node': 2.11.0(@opentelemetry/api@1.9.1)
       '@opentelemetry/semantic-conventions': 1.43.0
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/sdk-node@0.301.2(supports-color@7.2.0)':
+  '@opentelemetry/sdk-node@0.301.2(@opentelemetry/api@1.9.1)(supports-color@7.2.0)':
     dependencies:
-      '@opentelemetry/configuration': 0.301.2
-      '@opentelemetry/context-async-hooks': 3.1.1
-      '@opentelemetry/core': 3.1.1
-      '@opentelemetry/exporter-logs-otlp-grpc': 0.301.2
-      '@opentelemetry/exporter-logs-otlp-http': 0.301.2
-      '@opentelemetry/exporter-logs-otlp-proto': 0.301.2
-      '@opentelemetry/exporter-metrics-otlp-grpc': 0.301.2
-      '@opentelemetry/exporter-metrics-otlp-http': 0.301.2
-      '@opentelemetry/exporter-metrics-otlp-proto': 0.301.2
-      '@opentelemetry/exporter-prometheus': 0.301.2
-      '@opentelemetry/exporter-trace-otlp-grpc': 0.301.2
-      '@opentelemetry/exporter-trace-otlp-http': 0.301.2
-      '@opentelemetry/exporter-trace-otlp-proto': 0.301.2
-      '@opentelemetry/exporter-zipkin': 3.1.1
-      '@opentelemetry/instrumentation': 0.301.2(supports-color@7.2.0)
-      '@opentelemetry/otlp-exporter-base': 0.301.2
-      '@opentelemetry/otlp-grpc-exporter-base': 0.301.2
-      '@opentelemetry/propagator-b3': 3.1.1
-      '@opentelemetry/resources': 3.1.1
-      '@opentelemetry/sdk-logs': 3.1.1
-      '@opentelemetry/sdk-metrics': 3.1.1
-      '@opentelemetry/sdk-trace': 3.1.1
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/configuration': 0.301.2(@opentelemetry/api@1.9.1)
+      '@opentelemetry/context-async-hooks': 3.1.1(@opentelemetry/api@1.9.1)
+      '@opentelemetry/core': 3.1.1(@opentelemetry/api@1.9.1)
+      '@opentelemetry/exporter-logs-otlp-grpc': 0.301.2(@opentelemetry/api@1.9.1)
+      '@opentelemetry/exporter-logs-otlp-http': 0.301.2(@opentelemetry/api@1.9.1)
+      '@opentelemetry/exporter-logs-otlp-proto': 0.301.2(@opentelemetry/api@1.9.1)
+      '@opentelemetry/exporter-metrics-otlp-grpc': 0.301.2(@opentelemetry/api@1.9.1)
+      '@opentelemetry/exporter-metrics-otlp-http': 0.301.2(@opentelemetry/api@1.9.1)
+      '@opentelemetry/exporter-metrics-otlp-proto': 0.301.2(@opentelemetry/api@1.9.1)
+      '@opentelemetry/exporter-prometheus': 0.301.2(@opentelemetry/api@1.9.1)
+      '@opentelemetry/exporter-trace-otlp-grpc': 0.301.2(@opentelemetry/api@1.9.1)
+      '@opentelemetry/exporter-trace-otlp-http': 0.301.2(@opentelemetry/api@1.9.1)
+      '@opentelemetry/exporter-trace-otlp-proto': 0.301.2(@opentelemetry/api@1.9.1)
+      '@opentelemetry/exporter-zipkin': 3.1.1(@opentelemetry/api@1.9.1)
+      '@opentelemetry/instrumentation': 0.301.2(@opentelemetry/api@1.9.1)(supports-color@7.2.0)
+      '@opentelemetry/otlp-exporter-base': 0.301.2(@opentelemetry/api@1.9.1)
+      '@opentelemetry/otlp-grpc-exporter-base': 0.301.2(@opentelemetry/api@1.9.1)
+      '@opentelemetry/propagator-b3': 3.1.1(@opentelemetry/api@1.9.1)
+      '@opentelemetry/resources': 3.1.1(@opentelemetry/api@1.9.1)
+      '@opentelemetry/sdk-logs': 3.1.1(@opentelemetry/api@1.9.1)
+      '@opentelemetry/sdk-metrics': 3.1.1(@opentelemetry/api@1.9.1)
+      '@opentelemetry/sdk-trace': 3.1.1(@opentelemetry/api@1.9.1)
       '@opentelemetry/semantic-conventions': 1.43.0
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/sdk-trace-base@2.11.0':
+  '@opentelemetry/sdk-trace-base@2.11.0(@opentelemetry/api@1.9.1)':
     dependencies:
-      '@opentelemetry/core': 2.11.0
-      '@opentelemetry/resources': 2.11.0
-      '@opentelemetry/sdk-trace': 2.11.0
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/core': 2.11.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/resources': 2.11.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/sdk-trace': 2.11.0(@opentelemetry/api@1.9.1)
       '@opentelemetry/semantic-conventions': 1.43.0
 
-  '@opentelemetry/sdk-trace-base@2.12.0':
+  '@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1)':
     dependencies:
-      '@opentelemetry/core': 2.12.0
-      '@opentelemetry/resources': 2.12.0
-      '@opentelemetry/sdk-trace': 2.12.0
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/core': 2.12.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/resources': 2.12.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/sdk-trace': 2.12.0(@opentelemetry/api@1.9.1)
       '@opentelemetry/semantic-conventions': 1.43.0
 
-  '@opentelemetry/sdk-trace-node@2.11.0':
+  '@opentelemetry/sdk-trace-node@2.11.0(@opentelemetry/api@1.9.1)':
     dependencies:
-      '@opentelemetry/context-async-hooks': 2.11.0
-      '@opentelemetry/core': 2.11.0
-      '@opentelemetry/sdk-trace-base': 2.11.0
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/context-async-hooks': 2.11.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/core': 2.11.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/sdk-trace-base': 2.11.0(@opentelemetry/api@1.9.1)
 
-  '@opentelemetry/sdk-trace@2.11.0':
+  '@opentelemetry/sdk-trace@2.11.0(@opentelemetry/api@1.9.1)':
     dependencies:
-      '@opentelemetry/core': 2.11.0
-      '@opentelemetry/resources': 2.11.0
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/core': 2.11.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/resources': 2.11.0(@opentelemetry/api@1.9.1)
       '@opentelemetry/semantic-conventions': 1.43.0
 
-  '@opentelemetry/sdk-trace@2.12.0':
+  '@opentelemetry/sdk-trace@2.12.0(@opentelemetry/api@1.9.1)':
     dependencies:
-      '@opentelemetry/core': 2.12.0
-      '@opentelemetry/resources': 2.12.0
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/core': 2.12.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/resources': 2.12.0(@opentelemetry/api@1.9.1)
       '@opentelemetry/semantic-conventions': 1.43.0
 
-  '@opentelemetry/sdk-trace@3.1.1':
+  '@opentelemetry/sdk-trace@3.1.1(@opentelemetry/api@1.9.1)':
     dependencies:
-      '@opentelemetry/core': 3.1.1
-      '@opentelemetry/resources': 3.1.1
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/core': 3.1.1(@opentelemetry/api@1.9.1)
+      '@opentelemetry/resources': 3.1.1(@opentelemetry/api@1.9.1)
       '@opentelemetry/semantic-conventions': 1.43.0
 
   '@opentelemetry/semantic-conventions@1.43.0': {}
 
-  '@opentelemetry/sql-common@0.42.0':
+  '@opentelemetry/sql-common@0.42.0(@opentelemetry/api@1.9.1)':
     dependencies:
-      '@opentelemetry/core': 2.12.0
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/core': 2.12.0(@opentelemetry/api@1.9.1)
 
-  '@opentelemetry/sql-common@0.43.1':
+  '@opentelemetry/sql-common@0.43.1(@opentelemetry/api@1.9.1)':
     dependencies:
-      '@opentelemetry/core': 3.1.1
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/core': 3.1.1(@opentelemetry/api@1.9.1)
 
   '@opinionated-machine/sse-parser@0.1.0': {}
 
@@ -7777,7 +8016,7 @@ snapshots:
   '@splitsoftware/splitio-commons@2.13.1(ioredis@6.0.0(supports-color@7.2.0))':
     dependencies:
       '@types/node': 26.6.11
-      tslib: 2.8.1
+      tslib: 2.9.1
     optionalDependencies:
       ioredis: 6.0.0(supports-color@7.2.0)
 
@@ -7788,7 +8027,7 @@ snapshots:
       ioredis: 6.0.0(supports-color@7.2.0)
       js-yaml: 4.3.2
       node-fetch: 2.7.0
-      tslib: 2.8.1
+      tslib: 2.9.1
       unfetch: 4.2.0
     transitivePeerDependencies:
       - encoding
@@ -7944,7 +8183,7 @@ snapshots:
       obug: 3.0.0
       std-env: 4.3.0
       tinyrainbow: 3.2.0
-      vitest: 5.1.2(@types/node@26.6.11)(@vitest/coverage-v8@5.1.2)(msw@2.15.0(@types/node@26.6.11)(typescript@7.0.2))(vite@8.2.2(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
+      vitest: 5.1.2(@opentelemetry/api@1.9.1)(@types/node@26.6.11)(@vitest/coverage-v8@5.1.2)(msw@2.15.0(@types/node@26.6.11)(typescript@7.0.2))(vite@8.2.2(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
 
   '@vitest/istanbul-lib-coverage@2.1.1': {}
 
@@ -8282,8 +8521,9 @@ snapshots:
       get-tsconfig: 4.14.3
       jiti: 2.7.0
 
-  drizzle-orm@1.0.0-rc.5-5935859(@types/pg@8.15.6)(postgres@4.1.1)(valibot@1.5.0(typescript@7.0.2))(zod@4.6.7):
+  drizzle-orm@1.0.0-rc.5-5935859(@opentelemetry/api@1.9.1)(@types/pg@8.15.6)(postgres@4.1.1)(valibot@1.5.0(typescript@7.0.2))(zod@4.6.7):
     optionalDependencies:
+      '@opentelemetry/api': 1.9.1
       '@types/pg': 8.15.6
       postgres: 4.1.1
       valibot: 1.5.0(typescript@7.0.2)
@@ -8442,7 +8682,7 @@ snapshots:
 
   fast-deep-equal@3.1.3: {}
 
-  fast-equals@6.1.1: {}
+  fast-equals@6.4.3: {}
 
   fast-glob@3.3.3:
     dependencies:
@@ -8498,12 +8738,6 @@ snapshots:
   fastify-graceful-shutdown@5.0.0:
     dependencies:
       fastify-plugin: 5.1.0
-
-  fastify-metrics@14.1.1(fastify@5.12.8):
-    dependencies:
-      '@prometheus-io/client': 0.16.1
-      fastify: 5.12.8
-      fastify-plugin: 6.0.1
 
   fastify-metrics@15.0.1(fastify@5.12.8):
     dependencies:
@@ -9412,14 +9646,6 @@ snapshots:
 
   redis-errors@1.2.0: {}
 
-  redis-semaphore@5.8.0(ioredis@6.0.0(supports-color@7.2.0))(supports-color@7.2.0):
-    dependencies:
-      debug: 4.4.3(supports-color@7.2.0)
-    optionalDependencies:
-      ioredis: 6.0.0(supports-color@7.2.0)
-    transitivePeerDependencies:
-      - supports-color
-
   redis-semaphore@6.0.0(ioredis@6.0.0(supports-color@7.2.0))(supports-color@7.2.0):
     dependencies:
       debug: 4.4.3(supports-color@7.2.0)
@@ -9507,6 +9733,8 @@ snapshots:
       ret: 0.5.0
 
   safe-stable-stringify@2.5.0: {}
+
+  safe-stable-stringify@3.0.1: {}
 
   safer-buffer@2.1.2: {}
 
@@ -9839,7 +10067,7 @@ snapshots:
       jiti: 2.7.0
       yaml: 2.9.1
 
-  vitest@5.1.2(@types/node@26.6.11)(@vitest/coverage-v8@5.1.2)(msw@2.15.0(@types/node@26.6.11)(typescript@7.0.2))(vite@8.2.2(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)):
+  vitest@5.1.2(@opentelemetry/api@1.9.1)(@types/node@26.6.11)(@vitest/coverage-v8@5.1.2)(msw@2.15.0(@types/node@26.6.11)(typescript@7.0.2))(vite@8.2.2(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)):
     dependencies:
       '@types/chai': 5.2.3
       '@vitest/mocker': 5.1.2(msw@2.15.0(@types/node@26.6.11)(typescript@7.0.2))(vite@8.2.2(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
@@ -9856,6 +10084,7 @@ snapshots:
       vite: 8.2.2(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)
       why-is-node-running: 3.2.1
     optionalDependencies:
+      '@opentelemetry/api': 1.9.1
       '@types/node': 26.6.11
       '@vitest/coverage-v8': 5.1.2(vitest@5.1.2)
     transitivePeerDependencies:

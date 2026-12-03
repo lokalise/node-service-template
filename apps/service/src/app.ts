@@ -12,24 +12,15 @@ import {
   amplitudePlugin,
   apiDocumentationPlugin,
   apiVisibilityPlugin,
-  bugsnagErrorReporter,
-  bugsnagPlugin,
   commonSyncHealthcheckPlugin,
   createErrorHandler,
   getFastifyAppLoggingConfig,
   getRequestIdFastifyAppConfig,
   metricsPlugin,
-  openTelemetryTransactionManagerPlugin,
   requestContextProviderPlugin,
   unhandledExceptionPlugin,
 } from '@lokalise/fastify-extras'
-import {
-  type CommonLogger,
-  isError,
-  resolveGlobalErrorLogObject,
-  resolveLogger,
-  stringValueSerializer,
-} from '@lokalise/node-core'
+import { type CommonLogger, resolveLogger } from '@lokalise/observability'
 import { gracefulOtelShutdown } from '@lokalise/opentelemetry-fastify-bootstrap'
 import { isProfilingRunning } from '@lokalise/pyroscope-profiling'
 import { pyroscopeProfilingPlugin } from '@lokalise/pyroscope-profiling/fastify'
@@ -49,7 +40,6 @@ import {
   DIContext,
   type NestedPartial,
 } from 'opinionated-machine'
-import { stdSerializers } from 'pino'
 import type {
   Dependencies,
   DependencyOverrides,
@@ -233,11 +223,6 @@ export async function getApp(
     },
   })
 
-  // Since DI config relies on having app-scoped OTel instance to be set by the plugin, we instantiate it earlier than we run the DI initialization.
-  await app.register(openTelemetryTransactionManagerPlugin, {
-    isEnabled: config.vendors.opentelemetry.isEnabled,
-  })
-
   await app.register(fastifyAwilixPlugin, {
     container: diContainer,
     disposeOnClose: true,
@@ -275,8 +260,6 @@ export async function getApp(
     ]),
   })
 
-  app.setErrorHandler(createErrorHandler({ errorReporter: bugsnagErrorReporter }))
-
   const diContext = new DIContext<Dependencies, Config, ExternalDependencies>(
     diContainer,
     /**
@@ -306,17 +289,20 @@ export async function getApp(
     externalDependencies,
   )
 
+  const { errorReporter } = diContainer.cradle
+  app.setErrorHandler(createErrorHandler({ errorReporter }))
+
   await app.register(requestContextProviderPlugin)
   await app.register(unhandledExceptionPlugin, {
     shutdownAfterHandling: false,
-    errorObjectResolver: resolveGlobalErrorLogObject,
-    errorReporter: bugsnagErrorReporter,
+    errorObjectResolver: (err, correlationId) => ({ err, 'x-request-id': correlationId }),
+    errorReporter,
   })
 
   if (configOverrides.monitoringEnabled) {
     await app.register(metricsPlugin, {
       bindAddress: appConfig.bindAddress,
-      errorObjectResolver: resolveGlobalErrorLogObject,
+      errorObjectResolver: (err, correlationId) => ({ err, 'x-request-id': correlationId }),
       logger,
       disablePrometheusRequestLogging: true,
     })
@@ -358,16 +344,6 @@ export async function getApp(
   }
 
   // Vendor-specific plugins
-  await app.register(bugsnagPlugin, {
-    isEnabled: config.vendors.bugsnag.isEnabled,
-    bugsnag: {
-      apiKey: config.vendors.bugsnag.apiKey ?? '',
-      releaseStage: appConfig.appEnv,
-      appVersion: appConfig.appVersion,
-      ...(config.vendors.bugsnag.appType && { appType: config.vendors.bugsnag.appType }),
-    },
-  })
-
   await app.register(amplitudePlugin, {
     isEnabled: config.vendors.amplitude.isEnabled,
     apiKey: config.vendors.amplitude.apiKey,
@@ -400,10 +376,7 @@ export async function getApp(
   try {
     await app.ready()
   } catch (err) {
-    app.log.error(
-      { error: isError(err) ? stdSerializers.err(err) : stringValueSerializer(err) },
-      'Error while initializing app: ',
-    )
+    app.log.error({ err }, 'Error while initializing app')
     throw err
   }
 

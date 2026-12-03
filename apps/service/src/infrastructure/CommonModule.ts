@@ -6,13 +6,14 @@ import {
   type ModuleAwareQueueConfiguration,
   ModuleAwareQueueManager,
 } from '@lokalise/background-jobs-common'
-import { reportErrorToBugsnag } from '@lokalise/fastify-extras'
 import {
   type Healthcheck,
   HealthcheckRefreshJob,
   HealthcheckResultsStore,
 } from '@lokalise/healthcheck-utils'
-import type { CommonLogger, ErrorReporter } from '@lokalise/node-core'
+import { type CommonLogger, type ErrorReporter, NoopErrorReporter } from '@lokalise/observability'
+import { BugsnagErrorReporter } from '@lokalise/observability/bugsnag'
+import { OpenTelemetryTransactionManager } from '@lokalise/observability/opentelemetry'
 import {
   type AmqpAwareEventDefinition,
   AmqpConnectionManager,
@@ -287,13 +288,8 @@ export class CommonModule extends AbstractModule<unknown, ExternalDependencies> 
 
       // vendor-specific dependencies
       transactionObservabilityManager: asSingletonFunction(
-        () => {
-          if (!externalDependencies.app?.openTelemetryTransactionManager) {
-            throw new Error('Observability manager is not set')
-          }
-
-          return externalDependencies.app?.openTelemetryTransactionManager
-        },
+        ({ config }: { config: Config }) =>
+          new OpenTelemetryTransactionManager(config.vendors.opentelemetry.isEnabled),
         { public: true },
       ),
 
@@ -305,11 +301,15 @@ export class CommonModule extends AbstractModule<unknown, ExternalDependencies> 
       ),
 
       errorReporter: asSingletonFunction(
-        () => {
-          return {
-            report: (report) => reportErrorToBugsnag(report),
-          } satisfies ErrorReporter
-        },
+        ({ config }: { config: Config }): ErrorReporter =>
+          config.vendors.bugsnag.isEnabled
+            ? new BugsnagErrorReporter({
+                apiKey: config.vendors.bugsnag.apiKey ?? '',
+                releaseStage: config.app.appEnv,
+                appVersion: config.app.appVersion,
+                ...(config.vendors.bugsnag.appType && { appType: config.vendors.bugsnag.appType }),
+              })
+            : new NoopErrorReporter(),
         { public: true },
       ),
 

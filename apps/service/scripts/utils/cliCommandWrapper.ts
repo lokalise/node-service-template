@@ -1,14 +1,8 @@
 import { randomUUIDv7 } from 'node:crypto'
 import { type ParseArgsOptionsConfig, parseArgs } from 'node:util'
 import type { RequestContext } from '@lokalise/fastify-extras'
-import {
-  globalLogger,
-  isError,
-  resolveGlobalErrorLogObject,
-  stringValueSerializer,
-} from '@lokalise/node-core'
+import { globalLogger } from '@lokalise/observability'
 import { ENABLE_ALL } from 'opinionated-machine'
-import pino from 'pino'
 import z from 'zod/v4'
 import { getApp } from '../../src/app.ts'
 import type { Dependencies } from '../../src/infrastructure/CommonModule.ts'
@@ -89,7 +83,7 @@ export const cliCommandWrapper = async <ArgsSchema extends z.Schema | undefined>
       jobQueuesEnabled: ENABLE_ALL,
     })
   } catch (err) {
-    globalLogger.error(resolveGlobalErrorLogObject(err), `Failed to start ${cliCommandName}`)
+    globalLogger.error({ err }, `Failed to start ${cliCommandName}`)
     return process.exit(1)
   }
 
@@ -145,12 +139,7 @@ export const cliCommandWrapper = async <ArgsSchema extends z.Schema | undefined>
     await command(app.diContainer.cradle, reqContext, args, lifecycle)
   } catch (err) {
     isSuccess = false
-    reqContext.logger.error(
-      {
-        error: isError(err) ? pino.stdSerializers.err(err) : stringValueSerializer(err),
-      },
-      'Error running command',
-    )
+    reqContext.logger.error({ err }, 'Error running command')
   } finally {
     resolveCommandDone()
   }

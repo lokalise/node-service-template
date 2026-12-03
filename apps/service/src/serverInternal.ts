@@ -1,8 +1,4 @@
-import {
-  executeAndHandleGlobalErrors,
-  globalLogger,
-  resolveGlobalErrorLogObject,
-} from '@lokalise/node-core'
+import { globalLogger, runOrExit } from '@lokalise/observability'
 import { startProfiling } from '@lokalise/pyroscope-profiling'
 import { ENABLE_ALL } from 'opinionated-machine'
 import { getApp } from './app.ts'
@@ -10,7 +6,7 @@ import { getConfig, getProfilingConfig } from './infrastructure/config.ts'
 
 export async function startServer() {
   globalLogger.info('Starting application...')
-  const config = executeAndHandleGlobalErrors(getConfig)
+  const config = runOrExit(() => getConfig())
 
   // Before the app is built, so the first profile window covers startup and the DI wiring
   // too. A plugin cannot run earlier than the app it is registered on, which is why the one
@@ -43,7 +39,7 @@ export async function startServer() {
       },
     })
   } catch (err) {
-    app.log.error(resolveGlobalErrorLogObject(err))
+    app.log.error({ err })
     process.exit(1)
   }
 }
