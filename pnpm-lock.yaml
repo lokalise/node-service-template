@@ -301,8 +301,8 @@ importers:
         specifier: 0.301.2
         version: 0.301.2
       '@opentelemetry/instrumentation':
-        specifier: ^0.300.0
-        version: 0.300.0(supports-color@7.2.0)
+        specifier: ^0.301.2
+        version: 0.301.2(supports-color@7.2.0)
       '@prometheus-io/client':
         specifier: ^0.16.1
         version: 0.16.1
