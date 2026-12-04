@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.1.1] - 2026-12-04
+
+- Import `Either` from `@lokalise/universal-ts-utils/either` instead of `@lokalise/node-core`, which is deprecated. The type is the same, so `success()` and `failure()` results don't change
+- [FakeConsumerErrorResolver.ts](apps/service/test/fakes/FakeConsumerErrorResolver.ts) takes the return type of `processError` from `AmqpConsumerErrorResolver` instead of importing `InternalError` from node-core. The Message Queue Toolkit still types it with node-core's `InternalError`, so it can't use `@lokalise/errors` yet
+- Remove `@lokalise/node-core` from [apps/service/package.json](apps/service/package.json). The service no longer imports it. It is still installed, since `@lokalise/backend-http-client`, `@lokalise/background-jobs-common`, `@lokalise/error-utils` and the Message Queue Toolkit depend on it
+
 ## [2.1.0] - 2026-12-03
 
 - Take logging, error reporting and tracing from [`@lokalise/observability`](https://www.npmjs.com/package/@lokalise/observability) instead of `@lokalise/node-core`. node-core stays for `Either` and `InternalError`. `@bugsnag/node` and `@opentelemetry/api` are now direct dependencies, since observability has them as optional peers

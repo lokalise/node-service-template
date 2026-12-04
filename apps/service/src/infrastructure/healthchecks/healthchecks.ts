@@ -1,6 +1,6 @@
 import { types } from 'node:util'
 import { AbstractHealthcheck, type Healthcheck } from '@lokalise/healthcheck-utils'
-import type { Either } from '@lokalise/node-core'
+import type { Either } from '@lokalise/universal-ts-utils/either'
 import { sql } from 'drizzle-orm'
 import type { PostgresJsDatabase } from 'drizzle-orm/postgres-js'
 import type { Redis } from 'ioredis'
