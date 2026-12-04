@@ -261,9 +261,6 @@ importers:
       '@lokalise/healthcheck-utils':
         specifier: ^8.0.2
         version: 8.0.2(@lokalise/background-jobs-common@18.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.9.1)(bullmq@6.7.10(ioredis@6.0.0(supports-color@7.2.0)))(dd-trace@6.13.0)(ioredis@6.0.0(supports-color@7.2.0))(pino@10.4.0)(supports-color@7.2.0)(toad-scheduler@4.2.0)(zod@4.6.7))(@prometheus-io/client@0.16.1)(ioredis@6.0.0(supports-color@7.2.0))(supports-color@7.2.0)(toad-scheduler@4.2.0)
-      '@lokalise/node-core':
-        specifier: ^14.12.0
-        version: 14.12.0(zod@4.6.7)
       '@lokalise/observability':
         specifier: ^1.0.0
         version: 1.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.9.1)(dd-trace@6.13.0)(pino@10.4.0)
