@@ -235,14 +235,14 @@ importers:
         specifier: ^9.9.5
         version: 9.9.5(supports-color@7.2.0)
       '@lokalise/api-contracts':
-        specifier: ^9.0.1
-        version: 9.0.1(zod@4.6.7)
+        specifier: ^9.0.2
+        version: 9.0.2(zod@4.6.7)
       '@lokalise/aws-config':
         specifier: ^12.0.0
-        version: 12.0.0(b2c0c6391ad57af85bfa60aed6348bea)
+        version: 12.0.0(08c06485ef6f6022fac3e3d9986c387a)
       '@lokalise/backend-http-client':
         specifier: ^13.0.1
-        version: 13.0.1(@lokalise/api-contracts@9.0.1(zod@4.6.7))(@lokalise/node-core@14.12.0(zod@4.6.7))(zod@4.6.7)
+        version: 13.0.1(@lokalise/api-contracts@9.0.2(zod@4.6.7))(@lokalise/node-core@14.12.0(zod@4.6.7))(zod@4.6.7)
       '@lokalise/background-jobs-common':
         specifier: ^18.0.0
         version: 18.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.9.1)(bullmq@6.7.10(ioredis@6.0.0(supports-color@7.2.0)))(dd-trace@6.13.0)(ioredis@6.0.0(supports-color@7.2.0))(pino@10.4.0)(supports-color@7.2.0)(toad-scheduler@4.2.0)(zod@4.6.7)
@@ -254,10 +254,10 @@ importers:
         version: 2.2.0(zod@4.6.7)
       '@lokalise/fastify-api-contracts':
         specifier: ^8.0.1
-        version: 8.0.1(@fastify/sse@0.6.2(fastify@5.12.8))(@lokalise/api-contracts@9.0.1(zod@4.6.7))(@lokalise/node-core@14.12.0(zod@4.6.7))(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.9.5(supports-color@7.2.0))(fastify@5.12.8)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.8)(zod@4.6.7)
+        version: 8.0.1(@fastify/sse@0.6.2(fastify@5.12.8))(@lokalise/api-contracts@9.0.2(zod@4.6.7))(@lokalise/node-core@14.12.0(zod@4.6.7))(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.9.5(supports-color@7.2.0))(fastify@5.12.8)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.8)(zod@4.6.7)
       '@lokalise/fastify-extras':
         specifier: ^37.1.0
-        version: 37.1.0(b58f84caa7c6cf42b448a0ae20cc64e5)
+        version: 37.1.0(4f63be0a28641793b649c4aa3a39f630)
       '@lokalise/healthcheck-utils':
         specifier: ^8.0.2
         version: 8.0.2(@lokalise/background-jobs-common@18.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.9.1)(bullmq@6.7.10(ioredis@6.0.0(supports-color@7.2.0)))(dd-trace@6.13.0)(ioredis@6.0.0(supports-color@7.2.0))(pino@10.4.0)(supports-color@7.2.0)(toad-scheduler@4.2.0)(zod@4.6.7))(@prometheus-io/client@0.16.1)(ioredis@6.0.0(supports-color@7.2.0))(supports-color@7.2.0)(toad-scheduler@4.2.0)
@@ -359,7 +359,7 @@ importers:
         version: 17.0.0(ioredis@6.0.0(supports-color@7.2.0))
       opinionated-machine:
         specifier: ^14.0.0
-        version: 14.0.0(@lokalise/api-contracts@9.0.1(zod@4.6.7))(@lokalise/fastify-api-contracts@8.0.1(@fastify/sse@0.6.2(fastify@5.12.8))(@lokalise/api-contracts@9.0.1(zod@4.6.7))(@lokalise/node-core@14.12.0(zod@4.6.7))(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.9.5(supports-color@7.2.0))(fastify@5.12.8)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.8)(zod@4.6.7))(@lokalise/node-core@14.12.0(zod@4.6.7))(awilix-manager@7.2.0(awilix@14.0.1))(awilix@14.0.1)(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.9.5(supports-color@7.2.0))(fastify@5.12.8)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.8)(zod@4.6.7)
+        version: 14.0.0(@lokalise/api-contracts@9.0.2(zod@4.6.7))(@lokalise/fastify-api-contracts@8.0.1(@fastify/sse@0.6.2(fastify@5.12.8))(@lokalise/api-contracts@9.0.2(zod@4.6.7))(@lokalise/node-core@14.12.0(zod@4.6.7))(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.9.5(supports-color@7.2.0))(fastify@5.12.8)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.8)(zod@4.6.7))(@lokalise/node-core@14.12.0(zod@4.6.7))(awilix-manager@7.2.0(awilix@14.0.1))(awilix@14.0.1)(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.9.5(supports-color@7.2.0))(fastify@5.12.8)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.8)(zod@4.6.7)
       pino:
         specifier: ^10.4.0
         version: 10.4.0
@@ -393,7 +393,7 @@ importers:
         version: 5.0.0
       '@lokalise/universal-testing-utils':
         specifier: ^5.0.1
-        version: 5.0.1(@lokalise/api-contracts@9.0.1(zod@4.6.7))(mockttp@4.6.5(supports-color@7.2.0))(msw@2.15.0(@types/node@26.6.11)(typescript@7.0.2))(zod@4.6.7)
+        version: 5.0.1(@lokalise/api-contracts@9.0.2(zod@4.6.7))(mockttp@4.6.5(supports-color@7.2.0))(msw@2.15.0(@types/node@26.6.11)(typescript@7.0.2))(zod@4.6.7)
       '@opentelemetry/sdk-trace-base':
         specifier: ^2.12.0
         version: 2.12.0(@opentelemetry/api@1.9.1)
@@ -444,8 +444,8 @@ importers:
   packages/api-contracts:
     devDependencies:
       '@lokalise/api-contracts':
-        specifier: ^9.0.1
-        version: 9.0.1(zod@4.6.7)
+        specifier: ^9.0.2
+        version: 9.0.2(zod@4.6.7)
       '@lokalise/errors':
         specifier: ^2.2.0
         version: 2.2.0(zod@4.6.7)
@@ -1124,8 +1124,8 @@ packages:
     resolution: {integrity: sha512-hloP58zRVCRSpgDxmqCWJNlizAlUgJFqG2ypq79DCvyv9tHjRYMDOcPFjzfl/A1/YxDvRCZz8wvZvmapQnKwFQ==}
     engines: {node: '>=12'}
 
-  '@lokalise/api-contracts@9.0.1':
-    resolution: {integrity: sha512-5ikp5hpdq9d+T6XePIrJ7TgkbEVvNFLTvF3gHPV2hOCpC3AQnCNlMxkqBazNv9AgLvm2Io+uaRtaTRYVDxVJ8g==}
+  '@lokalise/api-contracts@9.0.2':
+    resolution: {integrity: sha512-5WKVLgVoiZnv2L5SKpdExMH5IBdNJvWsz7ptsa3/NxweTgqEjzXoS198G7MespovFtCv4FLx9huKcr08SF05dQ==}
     peerDependencies:
       zod: '>=3.25.56'
 
@@ -5959,16 +5959,16 @@ snapshots:
     dependencies:
       jsbi: 4.3.2
 
-  '@lokalise/api-contracts@9.0.1(zod@4.6.7)':
+  '@lokalise/api-contracts@9.0.2(zod@4.6.7)':
     dependencies:
       zod: 4.6.7
 
-  '@lokalise/aws-config@12.0.0(b2c0c6391ad57af85bfa60aed6348bea)':
+  '@lokalise/aws-config@12.0.0(08c06485ef6f6022fac3e3d9986c387a)':
     dependencies:
       '@aws-sdk/client-sns': 3.1178.0
       '@aws-sdk/client-sqs': 3.1178.0
       '@aws-sdk/credential-providers': 3.1178.0
-      '@lokalise/fastify-extras': 37.1.0(b58f84caa7c6cf42b448a0ae20cc64e5)
+      '@lokalise/fastify-extras': 37.1.0(4f63be0a28641793b649c4aa3a39f630)
       '@lokalise/observability': 1.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.9.1)(dd-trace@6.13.0)(pino@10.4.0)
       '@lokalise/universal-ts-utils': 4.12.0
       '@message-queue-toolkit/core': 28.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.9.1)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7)
@@ -5982,9 +5982,9 @@ snapshots:
       - dd-trace
       - pino
 
-  '@lokalise/backend-http-client@13.0.1(@lokalise/api-contracts@9.0.1(zod@4.6.7))(@lokalise/node-core@14.12.0(zod@4.6.7))(zod@4.6.7)':
+  '@lokalise/backend-http-client@13.0.1(@lokalise/api-contracts@9.0.2(zod@4.6.7))(@lokalise/node-core@14.12.0(zod@4.6.7))(zod@4.6.7)':
     dependencies:
-      '@lokalise/api-contracts': 9.0.1(zod@4.6.7)
+      '@lokalise/api-contracts': 9.0.2(zod@4.6.7)
       '@lokalise/node-core': 14.12.0(zod@4.6.7)
       parse-sse: 0.1.0
       undici: 8.13.1
@@ -6026,9 +6026,9 @@ snapshots:
     dependencies:
       zod: 4.6.7
 
-  '@lokalise/fastify-api-contracts@8.0.1(@fastify/sse@0.6.2(fastify@5.12.8))(@lokalise/api-contracts@9.0.1(zod@4.6.7))(@lokalise/node-core@14.12.0(zod@4.6.7))(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.9.5(supports-color@7.2.0))(fastify@5.12.8)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.8)(zod@4.6.7)':
+  '@lokalise/fastify-api-contracts@8.0.1(@fastify/sse@0.6.2(fastify@5.12.8))(@lokalise/api-contracts@9.0.2(zod@4.6.7))(@lokalise/node-core@14.12.0(zod@4.6.7))(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.9.5(supports-color@7.2.0))(fastify@5.12.8)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.8)(zod@4.6.7)':
     dependencies:
-      '@lokalise/api-contracts': 9.0.1(zod@4.6.7)
+      '@lokalise/api-contracts': 9.0.2(zod@4.6.7)
       '@lokalise/node-core': 14.12.0(zod@4.6.7)
       fastify: 5.12.8
       fastify-type-provider-zod: 7.0.0(@fastify/swagger@9.9.5(supports-color@7.2.0))(fastify@5.12.8)(openapi-types@12.1.3)(zod@4.6.7)
@@ -6038,17 +6038,17 @@ snapshots:
     optionalDependencies:
       '@fastify/sse': 0.6.2(fastify@5.12.8)
 
-  '@lokalise/fastify-extras@37.1.0(b58f84caa7c6cf42b448a0ae20cc64e5)':
+  '@lokalise/fastify-extras@37.1.0(4f63be0a28641793b649c4aa3a39f630)':
     dependencies:
       '@amplitude/analytics-node': 1.5.79
       '@fastify/error': 4.2.1
       '@fastify/jwt': 10.2.9
       '@fastify/swagger': 9.9.5(supports-color@7.2.0)
-      '@lokalise/api-contracts': 9.0.1(zod@4.6.7)
+      '@lokalise/api-contracts': 9.0.2(zod@4.6.7)
       '@lokalise/background-jobs-common': 18.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.9.1)(bullmq@6.7.10(ioredis@6.0.0(supports-color@7.2.0)))(dd-trace@6.13.0)(ioredis@6.0.0(supports-color@7.2.0))(pino@10.4.0)(supports-color@7.2.0)(toad-scheduler@4.2.0)(zod@4.6.7)
       '@lokalise/error-utils': 4.0.0(@lokalise/node-core@14.12.0(zod@4.6.7))
       '@lokalise/errors': 2.2.0(zod@4.6.7)
-      '@lokalise/fastify-api-contracts': 8.0.1(@fastify/sse@0.6.2(fastify@5.12.8))(@lokalise/api-contracts@9.0.1(zod@4.6.7))(@lokalise/node-core@14.12.0(zod@4.6.7))(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.9.5(supports-color@7.2.0))(fastify@5.12.8)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.8)(zod@4.6.7)
+      '@lokalise/fastify-api-contracts': 8.0.1(@fastify/sse@0.6.2(fastify@5.12.8))(@lokalise/api-contracts@9.0.2(zod@4.6.7))(@lokalise/node-core@14.12.0(zod@4.6.7))(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.9.5(supports-color@7.2.0))(fastify@5.12.8)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.8)(zod@4.6.7)
       '@lokalise/node-core': 14.12.0(zod@4.6.7)
       '@lokalise/observability': 1.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.9.1)(dd-trace@6.13.0)(pino@10.4.0)
       '@opentelemetry/api': 1.9.1
@@ -6139,9 +6139,9 @@ snapshots:
 
   '@lokalise/tsconfig@5.0.0': {}
 
-  '@lokalise/universal-testing-utils@5.0.1(@lokalise/api-contracts@9.0.1(zod@4.6.7))(mockttp@4.6.5(supports-color@7.2.0))(msw@2.15.0(@types/node@26.6.11)(typescript@7.0.2))(zod@4.6.7)':
+  '@lokalise/universal-testing-utils@5.0.1(@lokalise/api-contracts@9.0.2(zod@4.6.7))(mockttp@4.6.5(supports-color@7.2.0))(msw@2.15.0(@types/node@26.6.11)(typescript@7.0.2))(zod@4.6.7)':
     dependencies:
-      '@lokalise/api-contracts': 9.0.1(zod@4.6.7)
+      '@lokalise/api-contracts': 9.0.2(zod@4.6.7)
       mockttp: 4.6.5(supports-color@7.2.0)
       msw: 2.15.0(@types/node@26.6.11)(typescript@7.0.2)
       zod: 4.6.7
@@ -9408,11 +9408,11 @@ snapshots:
 
   opentracing@0.14.7: {}
 
-  opinionated-machine@14.0.0(@lokalise/api-contracts@9.0.1(zod@4.6.7))(@lokalise/fastify-api-contracts@8.0.1(@fastify/sse@0.6.2(fastify@5.12.8))(@lokalise/api-contracts@9.0.1(zod@4.6.7))(@lokalise/node-core@14.12.0(zod@4.6.7))(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.9.5(supports-color@7.2.0))(fastify@5.12.8)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.8)(zod@4.6.7))(@lokalise/node-core@14.12.0(zod@4.6.7))(awilix-manager@7.2.0(awilix@14.0.1))(awilix@14.0.1)(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.9.5(supports-color@7.2.0))(fastify@5.12.8)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.8)(zod@4.6.7):
+  opinionated-machine@14.0.0(@lokalise/api-contracts@9.0.2(zod@4.6.7))(@lokalise/fastify-api-contracts@8.0.1(@fastify/sse@0.6.2(fastify@5.12.8))(@lokalise/api-contracts@9.0.2(zod@4.6.7))(@lokalise/node-core@14.12.0(zod@4.6.7))(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.9.5(supports-color@7.2.0))(fastify@5.12.8)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.8)(zod@4.6.7))(@lokalise/node-core@14.12.0(zod@4.6.7))(awilix-manager@7.2.0(awilix@14.0.1))(awilix@14.0.1)(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.9.5(supports-color@7.2.0))(fastify@5.12.8)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.8)(zod@4.6.7):
     dependencies:
       '@fastify/sse': 0.6.2(fastify@5.12.8)
-      '@lokalise/api-contracts': 9.0.1(zod@4.6.7)
-      '@lokalise/fastify-api-contracts': 8.0.1(@fastify/sse@0.6.2(fastify@5.12.8))(@lokalise/api-contracts@9.0.1(zod@4.6.7))(@lokalise/node-core@14.12.0(zod@4.6.7))(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.9.5(supports-color@7.2.0))(fastify@5.12.8)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.8)(zod@4.6.7)
+      '@lokalise/api-contracts': 9.0.2(zod@4.6.7)
+      '@lokalise/fastify-api-contracts': 8.0.1(@fastify/sse@0.6.2(fastify@5.12.8))(@lokalise/api-contracts@9.0.2(zod@4.6.7))(@lokalise/node-core@14.12.0(zod@4.6.7))(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.9.5(supports-color@7.2.0))(fastify@5.12.8)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.8)(zod@4.6.7)
       '@lokalise/node-core': 14.12.0(zod@4.6.7)
       '@opinionated-machine/sse-parser': 0.1.0
       awilix: 14.0.1
