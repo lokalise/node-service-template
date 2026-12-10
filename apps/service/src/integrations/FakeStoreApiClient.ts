@@ -1,6 +1,5 @@
 import { defineApiContract } from '@lokalise/api-contracts'
-import { buildClient, sendByApiContract } from '@lokalise/backend-http-client'
-import type { Client } from 'undici'
+import { buildPool, type HttpDispatcher, sendByApiContract } from '@lokalise/backend-http-client'
 import z from 'zod/v4'
 import type { CommonDependencies } from '../infrastructure/CommonModule.ts'
 import { commonRetryConfig } from './commonRetryConfig.ts'
@@ -30,10 +29,10 @@ export const GET_PRODUCT_CONTRACT = defineApiContract({
 })
 
 export class FakeStoreApiClient {
-  private readonly client: Client
+  private readonly client: HttpDispatcher
 
   constructor({ config }: CommonDependencies) {
-    this.client = buildClient(config.integrations.fakeStore.baseUrl)
+    this.client = buildPool(config.integrations.fakeStore.baseUrl, { connections: 1 })
   }
 
   async getProduct(productId: number) {
