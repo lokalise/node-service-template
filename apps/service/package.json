@@ -73,7 +73,7 @@
     "@node-service-template/api-contracts": "workspace:*",
     "@opentelemetry/api": "^1.9.1",
     "@opentelemetry/auto-instrumentations-node": "0.83.1",
-    "@opentelemetry/exporter-trace-otlp-grpc": "0.301.2",
+    "@opentelemetry/exporter-trace-otlp-grpc": "0.302.0",
     "@opentelemetry/instrumentation": "^0.301.2",
     "@prometheus-io/client": "^0.16.1",
     "amqplib": "^2.2.1",
