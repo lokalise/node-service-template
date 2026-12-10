@@ -50,7 +50,7 @@
     "@fastify/otel": "1.0.2",
     "@fastify/schedule": "^7.0.2",
     "@fastify/swagger": "^9.9.5",
-    "@lokalise/api-contracts": "^9.0.1",
+    "@lokalise/api-contracts": "^9.0.2",
     "@lokalise/aws-config": "^12.0.0",
     "@lokalise/backend-http-client": "^13.0.1",
     "@lokalise/background-jobs-common": "^18.0.0",
