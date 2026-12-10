@@ -239,13 +239,13 @@ importers:
         version: 9.0.2(zod@4.6.7)
       '@lokalise/aws-config':
         specifier: ^12.0.0
-        version: 12.0.0(62566e0d755ef0d95a1623be861549e0)
+        version: 12.0.0(4871cc059fed73281a8e69988be4e421)
       '@lokalise/backend-http-client':
-        specifier: ^13.0.1
-        version: 13.0.1(@lokalise/api-contracts@9.0.2(zod@4.6.7))(@lokalise/node-core@14.12.0(zod@4.6.7))(zod@4.6.7)
+        specifier: ^14.0.0
+        version: 14.0.0(@lokalise/api-contracts@9.0.2(zod@4.6.7))(zod@4.6.7)
       '@lokalise/background-jobs-common':
-        specifier: ^18.0.0
-        version: 18.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(bullmq@6.7.10(ioredis@6.0.0(supports-color@7.2.0)))(dd-trace@6.13.0)(ioredis@6.0.0(supports-color@7.2.0))(pino@10.4.0)(supports-color@7.2.0)(toad-scheduler@4.2.0)(zod@4.6.7)
+        specifier: ^19.1.0
+        version: 19.1.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(bullmq@6.7.10(ioredis@6.0.0(supports-color@7.2.0)))(dd-trace@6.13.0)(ioredis@6.0.0(supports-color@7.2.0))(pino@10.4.0)(supports-color@7.2.0)(toad-scheduler@4.2.0)(zod@4.6.7)
       '@lokalise/config':
         specifier: ^1.0.3
         version: 1.0.3(envase@2.1.0)(zod@4.6.7)
@@ -253,14 +253,14 @@ importers:
         specifier: ^2.2.0
         version: 2.2.0(zod@4.6.7)
       '@lokalise/fastify-api-contracts':
-        specifier: ^8.0.1
-        version: 8.0.1(@fastify/sse@0.6.2(fastify@5.12.8))(@lokalise/api-contracts@9.0.2(zod@4.6.7))(@lokalise/node-core@14.12.0(zod@4.6.7))(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.9.5(supports-color@7.2.0))(fastify@5.12.8)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.8)(zod@4.6.7)
+        specifier: ^9.0.0
+        version: 9.0.0(@fastify/sse@0.6.2(fastify@5.12.8))(@lokalise/api-contracts@9.0.2(zod@4.6.7))(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.9.5(supports-color@7.2.0))(fastify@5.12.8)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.8)(zod@4.6.7)
       '@lokalise/fastify-extras':
-        specifier: ^37.1.0
-        version: 37.1.0(a3c752ce45de5e919fe0faffe53df282)
+        specifier: ^39.0.0
+        version: 39.0.0(9a3f0ebaa65b96a4bba24398dac951fa)
       '@lokalise/healthcheck-utils':
         specifier: ^8.0.2
-        version: 8.0.2(@lokalise/background-jobs-common@18.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(bullmq@6.7.10(ioredis@6.0.0(supports-color@7.2.0)))(dd-trace@6.13.0)(ioredis@6.0.0(supports-color@7.2.0))(pino@10.4.0)(supports-color@7.2.0)(toad-scheduler@4.2.0)(zod@4.6.7))(@prometheus-io/client@0.16.1)(ioredis@6.0.0(supports-color@7.2.0))(supports-color@7.2.0)(toad-scheduler@4.2.0)
+        version: 8.0.2(@lokalise/background-jobs-common@19.1.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(bullmq@6.7.10(ioredis@6.0.0(supports-color@7.2.0)))(dd-trace@6.13.0)(ioredis@6.0.0(supports-color@7.2.0))(pino@10.4.0)(supports-color@7.2.0)(toad-scheduler@4.2.0)(zod@4.6.7))(@prometheus-io/client@0.16.1)(ioredis@6.0.0(supports-color@7.2.0))(supports-color@7.2.0)(toad-scheduler@4.2.0)
       '@lokalise/observability':
         specifier: ^1.0.0
         version: 1.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)
@@ -277,23 +277,23 @@ importers:
         specifier: ^3.0.2
         version: 3.0.2
       '@message-queue-toolkit/amqp':
-        specifier: ^26.0.0
-        version: 26.0.0(@bugsnag/node@9.1.0)(@message-queue-toolkit/core@28.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7))(@message-queue-toolkit/schemas@8.1.0(zod@4.6.7))(@opentelemetry/api@1.10.0)(amqplib@2.2.1)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7)
+        specifier: ^27.0.0
+        version: 27.0.0(@bugsnag/node@9.1.0)(@message-queue-toolkit/core@29.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7))(@message-queue-toolkit/schemas@8.1.0(zod@4.6.7))(@opentelemetry/api@1.10.0)(amqplib@2.4.3)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7)
       '@message-queue-toolkit/core':
-        specifier: ^28.0.0
-        version: 28.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7)
+        specifier: ^29.0.0
+        version: 29.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7)
       '@message-queue-toolkit/metrics':
-        specifier: ^6.0.0
-        version: 6.0.0(@message-queue-toolkit/core@28.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7))(@prometheus-io/client@0.16.1)(zod@4.6.7)
+        specifier: ^7.0.0
+        version: 7.0.0(@message-queue-toolkit/core@29.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7))(@prometheus-io/client@0.16.1)
       '@message-queue-toolkit/schemas':
         specifier: ^8.1.0
         version: 8.1.0(zod@4.6.7)
       '@message-queue-toolkit/sns':
-        specifier: ^28.0.0
-        version: 28.0.0(@aws-sdk/client-sns@3.1184.0)(@aws-sdk/client-sqs@3.1184.0)(@aws-sdk/client-sts@3.1184.0)(@bugsnag/node@9.1.0)(@message-queue-toolkit/core@28.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7))(@message-queue-toolkit/schemas@8.1.0(zod@4.6.7))(@message-queue-toolkit/sqs@28.0.0(@aws-sdk/client-sqs@3.1184.0)(@bugsnag/node@9.1.0)(@message-queue-toolkit/core@28.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7))(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(supports-color@7.2.0)(zod@4.6.7))(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(supports-color@7.2.0)(zod@4.6.7)
+        specifier: ^29.0.0
+        version: 29.0.0(@aws-sdk/client-sns@3.1184.0)(@aws-sdk/client-sqs@3.1184.0)(@aws-sdk/client-sts@3.1184.0)(@bugsnag/node@9.1.0)(@message-queue-toolkit/core@29.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7))(@message-queue-toolkit/schemas@8.1.0(zod@4.6.7))(@message-queue-toolkit/sqs@29.0.0(@aws-sdk/client-sqs@3.1184.0)(@bugsnag/node@9.1.0)(@message-queue-toolkit/core@29.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7))(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(supports-color@7.2.0)(zod@4.6.7))(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(supports-color@7.2.0)(zod@4.6.7)
       '@message-queue-toolkit/sqs':
-        specifier: ^28.0.0
-        version: 28.0.0(@aws-sdk/client-sqs@3.1184.0)(@bugsnag/node@9.1.0)(@message-queue-toolkit/core@28.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7))(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(supports-color@7.2.0)(zod@4.6.7)
+        specifier: ^29.0.0
+        version: 29.0.0(@aws-sdk/client-sqs@3.1184.0)(@bugsnag/node@9.1.0)(@message-queue-toolkit/core@29.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7))(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(supports-color@7.2.0)(zod@4.6.7)
       '@node-service-template/api-contracts':
         specifier: workspace:*
         version: link:../../packages/api-contracts
@@ -313,8 +313,8 @@ importers:
         specifier: ^0.16.1
         version: 0.16.1
       amqplib:
-        specifier: ^2.2.1
-        version: 2.2.1
+        specifier: ^2.4.3
+        version: 2.4.3
       awilix:
         specifier: ^14.0.1
         version: 14.0.1
@@ -358,8 +358,8 @@ importers:
         specifier: ^17.0.0
         version: 17.0.0(ioredis@6.0.0(supports-color@7.2.0))
       opinionated-machine:
-        specifier: ^14.0.0
-        version: 14.0.0(@lokalise/api-contracts@9.0.2(zod@4.6.7))(@lokalise/fastify-api-contracts@8.0.1(@fastify/sse@0.6.2(fastify@5.12.8))(@lokalise/api-contracts@9.0.2(zod@4.6.7))(@lokalise/node-core@14.12.0(zod@4.6.7))(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.9.5(supports-color@7.2.0))(fastify@5.12.8)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.8)(zod@4.6.7))(@lokalise/node-core@14.12.0(zod@4.6.7))(awilix-manager@7.2.0(awilix@14.0.1))(awilix@14.0.1)(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.9.5(supports-color@7.2.0))(fastify@5.12.8)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.8)(zod@4.6.7)
+        specifier: ^15.0.0
+        version: 15.0.0(@lokalise/api-contracts@9.0.2(zod@4.6.7))(@lokalise/fastify-api-contracts@9.0.0(@fastify/sse@0.6.2(fastify@5.12.8))(@lokalise/api-contracts@9.0.2(zod@4.6.7))(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.9.5(supports-color@7.2.0))(fastify@5.12.8)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.8)(zod@4.6.7))(awilix-manager@7.2.0(awilix@14.0.1))(awilix@14.0.1)(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.9.5(supports-color@7.2.0))(fastify@5.12.8)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.8)(zod@4.6.7)
       pino:
         specifier: ^10.4.0
         version: 10.4.0
@@ -375,9 +375,6 @@ importers:
       toad-scheduler:
         specifier: ^4.2.0
         version: 4.2.0
-      undici:
-        specifier: ^8.13.1
-        version: 8.13.1
       zod:
         specifier: ^4.6.7
         version: 4.6.7
@@ -676,17 +673,11 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@bugsnag/core@8.9.0':
-    resolution: {integrity: sha512-SrXO0isIZfrCem06/WDvC5MSd1Tj6Yjm4Wqdlv6jyjTvsow+cppvt7rS9Bps3qOeXfYCqWHN4ev02OdwnfZ1PQ==}
-
   '@bugsnag/core@9.1.0':
     resolution: {integrity: sha512-AxuzyLoZgTbEYZybQ0hsbIlQl6uFuFhh+AIbwBX6mTLDwbLriPbtzbzeF1KQce8WuJFp6iESPXHBYUbUxIvcsw==}
 
   '@bugsnag/cuid@3.2.2':
     resolution: {integrity: sha512-7onuYLTMqMmHE9BBPG0YER4nFsU1rB+me1/YIeMusqcLbVbKKuG9u9+BDVDpje5e0llkkrVNOKYwmzM9DRIo7A==}
-
-  '@bugsnag/node@8.10.0':
-    resolution: {integrity: sha512-xLDSk3EBUDIAwYyECxzdEpsgZv6Mwn/WAV57vQBiKsTgia7cnjE83VeR9O6uu4oAUhye160LAVzRCvmJNac+nw==}
 
   '@bugsnag/node@9.1.0':
     resolution: {integrity: sha512-U3StZegse1RtmdOBZ4JH8UXNLQBwJ5uG1vjlVUiLY2SWBaBiodvhUtb7k0STHkMt8RqR32HN6i7XzEtTk87Apw==}
@@ -1111,15 +1102,15 @@ packages:
       envase: '>=2.0.0'
       zod: '>=4.0.0'
 
-  '@lokalise/backend-http-client@13.0.1':
-    resolution: {integrity: sha512-uWfF+GT8shK0pFAwLCdcXLcztJFnAcuXc5csg5/3QYe23f5NB1BdVRMFMSvEYXAMqV9B/UDYNcF1e8d3ZqIaVg==}
+  '@lokalise/backend-http-client@14.0.0':
+    resolution: {integrity: sha512-LecyQJfmtaIDmrPtC7XKfyriM0HYMqm0w8LnZDjRL0rxW/VzyETjJW7lKnB+4KCAj4iWqB/4t40ecnjZ1eGLtA==}
     peerDependencies:
       '@lokalise/api-contracts': '>=9.0.0 <10.0.0'
-      '@lokalise/node-core': '>=13.1.0'
-      zod: '>=3.25.56'
+      zod: '>=4.0.0'
 
-  '@lokalise/background-jobs-common@18.0.0':
-    resolution: {integrity: sha512-sh4UJk1lvpHG/xUk4xc5oqjfgt++00RVzpDld2/Zi+vu9h7LnME0s2x8mWDIYWai/WNebJRfa2LRiSyXw3VK1w==}
+  '@lokalise/background-jobs-common@19.1.0':
+    resolution: {integrity: sha512-Kjuih9d8htP2qG7qc/PpXXjIL1Yeo9dMr2eFg6rNVWWqueWu91F45bCcZaRoN2BXrMhUS4C3DAFUVgYywF++FA==}
+    engines: {node: '>=24.13.1'}
     peerDependencies:
       bullmq: ^5.28.2 || ^6.0.0
       ioredis: 6.0.0
@@ -1136,32 +1127,31 @@ packages:
       envase: '>=2.1.0'
       zod: '>=4.2.0'
 
-  '@lokalise/error-utils@4.0.0':
-    resolution: {integrity: sha512-M1onujB0PEgtWarBcpTcjoyiQaIl4WT2nzpm4AwPfHVdJt9/kJyaJETF9j1tUYLNmlJhk5zllmirMamQS3JLZg==}
-    engines: {node: '>=24.3.0'}
-    peerDependencies:
-      '@lokalise/node-core': '>=11.0.0'
-
   '@lokalise/errors@2.2.0':
     resolution: {integrity: sha512-ZLwLeNhKHTgFAvokE10CfxkIIK+iPmU1BBpHU2PsHjSkHGZLtnVmMxAVoinYTLC74Lctj8HsviYIHpkQfkOMXg==}
     peerDependencies:
       zod: ^4.0.0
 
-  '@lokalise/fastify-api-contracts@8.0.1':
-    resolution: {integrity: sha512-HLH51agJIaFww01Cu1YhrizMgATWV+O5U0YSLFARYWxwpki31f194EDidVgksYuRV9Wmp+DArNCZNK7uhPYdcA==}
+  '@lokalise/errors@2.3.0':
+    resolution: {integrity: sha512-lilaHbn7oxcml0aKeJMEVcxNsUntM971hTRZG0zuzDL/Mpwdf/ZkRavyYjVFGgPJ+SJ1RZTspiAIlvyCJoHndA==}
+    engines: {node: '>=24.13.1'}
+    peerDependencies:
+      zod: ^4.0.0
+
+  '@lokalise/fastify-api-contracts@9.0.0':
+    resolution: {integrity: sha512-1iNi4eG/5me/mPGmXi+SecpIfHKlirt5PeugcrRNmYmHlO9Bkx1ZEaqsRgFn1pLhQkQnBd9gHRIVX9qNmXAKWA==}
     peerDependencies:
       '@fastify/sse': '>=0.5.0'
       '@lokalise/api-contracts': '>=9.0.0 <10.0.0'
-      '@lokalise/node-core': '>=13.5.0'
       fastify: '>=5.0.0'
       fastify-type-provider-zod: '>=7.0.0'
-      zod: '>=3.25.56'
+      zod: '>=4.0.0'
     peerDependenciesMeta:
       '@fastify/sse':
         optional: true
 
-  '@lokalise/fastify-extras@37.1.0':
-    resolution: {integrity: sha512-1WvN15f91/kpXumutNw8T2ixkNXu/m+Ou7S8Wism1QPUHnz4yWZV4ahMAz+c+D9Gpws1e95ddHJboqdOqt7ERw==}
+  '@lokalise/fastify-extras@39.0.0':
+    resolution: {integrity: sha512-5qhtngA4deeWbTnMJ8GBdNozMroxem8Xp989WzC2XWIg73rae9rrdKLzNc4DFaVFAl16wD1Fe9DxEt7J1TLwIg==}
     engines: {node: '>=24.13.1'}
     peerDependencies:
       '@fastify/jwt': '>=9.1.0'
@@ -1170,7 +1160,6 @@ packages:
       '@lokalise/background-jobs-common': '>=12.0.0'
       '@lokalise/errors': '>=2.0.0'
       '@lokalise/fastify-api-contracts': '>=7.0.0'
-      '@lokalise/node-core': '>=14.0.0'
       '@lokalise/observability': ^1.0.0
       '@opentelemetry/api': '>=1.9.0'
       bullmq: ^5.19.0 || ^6.0.0
@@ -1200,13 +1189,24 @@ packages:
       postgres:
         optional: true
 
-  '@lokalise/node-core@14.12.0':
-    resolution: {integrity: sha512-4lEfc4m1OtzzEJ3FIEEGiWk4ZTMk6nEMkxD3eAONP1IiU/djHlr0PQiQBIzW9+1dExu2MTotbqS3DN7ZsMStYQ==}
-    peerDependencies:
-      zod: '>=3.25.76 <5.0.0'
-
   '@lokalise/observability@1.0.0':
     resolution: {integrity: sha512-OcK1PURtz7Xw4wBAzzAandTjqHQ8k+aSIoHyRSJoDudqhCAMM7fHy4AwTstS+qq6Jj4UiQJRQeK1Sec3O2TXIg==}
+    engines: {node: '>=24.13.1'}
+    peerDependencies:
+      '@bugsnag/node': ^9.1.0
+      '@opentelemetry/api': '>=1.9.0'
+      dd-trace: '>=5.0.0'
+      pino: '>=9.14.0'
+    peerDependenciesMeta:
+      '@bugsnag/node':
+        optional: true
+      '@opentelemetry/api':
+        optional: true
+      dd-trace:
+        optional: true
+
+  '@lokalise/observability@1.2.0':
+    resolution: {integrity: sha512-IOSr1hru72PbHPiQG+g32dWHmDiVOA8JRtqYP1O/YJ90GF+Ut4/ixn381gc+reg7wfkqlKBrDKxK3HRdWABlGA==}
     engines: {node: '>=24.13.1'}
     peerDependencies:
       '@bugsnag/node': ^9.1.0
@@ -1253,6 +1253,9 @@ packages:
   '@lokalise/universal-ts-utils@4.12.0':
     resolution: {integrity: sha512-i2zyMqcug02iuDtuVeFBokZ6S3nFTjM6Nkuisczaxg/CL/O7c2Nl9kZ23jJOkd5xazcLEr5hpIAo2fbSJZM9ew==}
 
+  '@lokalise/universal-ts-utils@4.13.0':
+    resolution: {integrity: sha512-V/edBj28PZXKBtYR1cUgEItjf32dbHP2gKLk1yhHyWMQ8DAxJDvJbT3CRJf0+UnZlnNlXbiam1lhuwYVMkUQYg==}
+
   '@lokalise/zod-extras@3.0.2':
     resolution: {integrity: sha512-ldy0L9wqzCnIPiM0kwC20wYHxBs0Eyd/2LjpaoLIFUJt14gQRHfJzf7AZxF7KAQGXWibDfwVzxJ01LZegUzdVQ==}
 
@@ -1260,23 +1263,23 @@ packages:
     resolution: {integrity: sha512-9I2Zn6+NJLfaGoz9jN3lpwDgAYvfGeNYdbAIjJOqzs4Tpc+VU3Jqq4IofSUBKajiDS8k9fZIg18/z13mpk1bsA==}
     engines: {node: '>=8'}
 
-  '@message-queue-toolkit/amqp@26.0.0':
-    resolution: {integrity: sha512-+h4u3rvFsX0ixloLzhXWD5upkMKn7Z4pw6S77M2gIiIatQfTFKVmf1JKuZ6dhYxRYvCkB1JjhLQnNAaiDUWlWQ==}
+  '@message-queue-toolkit/amqp@27.0.0':
+    resolution: {integrity: sha512-Eh1FQT9xUROvfLW2+flfmf5VeP5ySPoIhrPJTvGh/lYcf9S6jmYedDRkPAoQMYlZBsxV7JwjfwhtSDZOhlvSlw==}
     engines: {node: '>=24.13.1'}
     peerDependencies:
-      '@message-queue-toolkit/core': '>=28.0.0'
+      '@message-queue-toolkit/core': '>=29.0.0'
       '@message-queue-toolkit/schemas': '>=7.0.0'
       amqplib: ^2.3.1
       zod: ^4.5.0
 
-  '@message-queue-toolkit/core@28.0.0':
-    resolution: {integrity: sha512-6awqPdFZbdMr+mA7hDVyoxVTO212EPJ85qmlnWHtZWJpjjnxdcc69SCw+af1zmo0n6xmduPm6O2YBJQkwVddQg==}
+  '@message-queue-toolkit/core@29.0.0':
+    resolution: {integrity: sha512-mi8bcAIfXHMh+IIScl2/ZGklI49Rak9gCc3wLWoOiVMZsaG4JBG16Cwc9lsBMwlfMoQRYg+aHCq8T98r70pQbg==}
     engines: {node: '>=24.13.1'}
     peerDependencies:
       zod: ^4.5.0
 
-  '@message-queue-toolkit/metrics@6.0.0':
-    resolution: {integrity: sha512-g6E/v8KAQnTxT4r2H+ch/X1n7IdcDcklE2BfF4BGZkoGgsBQuNvJTWfA1a9tL5JcrNPPU/11tM34rNwBs2rWZg==}
+  '@message-queue-toolkit/metrics@7.0.0':
+    resolution: {integrity: sha512-zElEGfQdI7NpxCRv0XdnH4InsiW8e29wKFU/KlaN32n8TxZFc0a4BCBxR146zezk1ZRL/9WNtUHIjQg8MeBr3g==}
     peerDependencies:
       '@message-queue-toolkit/core': '>=21.0.0'
       '@prometheus-io/client': '>=0.16.0 <1'
@@ -1286,24 +1289,24 @@ packages:
     peerDependencies:
       zod: '>=3.25.67'
 
-  '@message-queue-toolkit/sns@28.0.0':
-    resolution: {integrity: sha512-eKcxQDqZlN2og2U9oUpp7w+ZKmjPXM3ttpJVTsuiXF6FXfotlGpKoQd7EH8qok3//0wKFa+jMgn9vntiq441Kg==}
+  '@message-queue-toolkit/sns@29.0.0':
+    resolution: {integrity: sha512-M9vBJSA60K7+A0Bcj08hZj0TUwZ2EBHQbDLg19leMUp8lgB2yyYa2fPzi5CjoHauWQA9ez2Om7cU6BjMTVLDuQ==}
     engines: {node: '>=24.13.1'}
     peerDependencies:
       '@aws-sdk/client-sns': ^3.632.0
       '@aws-sdk/client-sqs': ^3.1093.0
       '@aws-sdk/client-sts': ^3.632.0
-      '@message-queue-toolkit/core': '>=28.0.0'
+      '@message-queue-toolkit/core': '>=29.0.0'
       '@message-queue-toolkit/schemas': '>=7.0.0'
       '@message-queue-toolkit/sqs': '>=26.0.0'
       zod: ^4.5.0
 
-  '@message-queue-toolkit/sqs@28.0.0':
-    resolution: {integrity: sha512-+2TZH2uOmZ0RjQn5p+hrvVAChiKeaeRfyYV6j+tVI+4vkVpIrmEd4S1deR4gqX58f886r2pEJhUWSWwfXlFHuw==}
+  '@message-queue-toolkit/sqs@29.0.0':
+    resolution: {integrity: sha512-WYlZ4J68FhTe08cp3FB9DWOfm7KAn1lulcORRFkNPpgaLLDhsWt/OmRDzqEywSiJjNwOiHEjRWiAw8zJCU0fBw==}
     engines: {node: '>=24.13.1'}
     peerDependencies:
       '@aws-sdk/client-sqs': ^3.1093.0
-      '@message-queue-toolkit/core': '>=28.0.0'
+      '@message-queue-toolkit/core': '>=29.0.0'
       zod: ^4.5.0
 
   '@msgpackr-extract/msgpackr-extract-darwin-arm64@3.0.7':
@@ -3079,8 +3082,8 @@ packages:
   ajv@8.20.0:
     resolution: {integrity: sha512-Thbli+OlOj+iMPYFBVBfJ3OmCAnaSyNn4M1vz9T6Gka5Jt9ba/HIR56joy65tY6kx/FCF5VXNB819Y7/GUrBGA==}
 
-  amqplib@2.2.1:
-    resolution: {integrity: sha512-J3JjAydC2vJ/AgkgVAE0kVH5M4RNfm51zUaspHpwSai3W35lD3hKryvYY/xqMnYcNfR66NYL06Eik+Adn293dQ==}
+  amqplib@2.4.3:
+    resolution: {integrity: sha512-WWdpwphKYa2UxVYXqN1QjBdgs5j7pcGPmmLqz+wcvyRdp7bsM+SWP17wMFvYepziVseGLutYsvlV7tnjg/9W0Q==}
     engines: {node: '>=18'}
 
   ansi-regex@5.0.1:
@@ -3397,10 +3400,6 @@ packages:
   dot-prop@10.2.0:
     resolution: {integrity: sha512-BTJ9aZYL3vCfZlZOBLy9v8TUqWGQ0pzFnygKwFZt5udj6viBoFIBviKPUoZLDCPn1FoXffv6McQFDenrm5Krfw==}
     engines: {node: '>=20'}
-
-  dot-prop@6.0.1:
-    resolution: {integrity: sha512-tE7ztYzXHIeyvc7N+hR3oi7FIbf/NIjVP9hmAt3yMXzrQ072/fpjGLx2GxNxGxUl5V73MEqYzioOMoVhGMJ5cA==}
-    engines: {node: '>=10'}
 
   drizzle-kit@1.0.0-rc.5-5935859:
     resolution: {integrity: sha512-p//MvJbSeDFxa3pODv0ebNVJmk/5aAHHaCyQTtDGFlCYX4e7eY9rrSX/liBJ7098Ei9WUi9VT65JQkSFDuG1ng==}
@@ -3990,10 +3989,6 @@ packages:
     resolution: {integrity: sha512-41Cifkg6e8TylSpdtTpeLVMqvSBEVzTttHvERD741+pnZ8ANv0004MRL43QKPDlK9cGvNp6NZWZUBlbGXYxxng==}
     engines: {node: '>=0.12.0'}
 
-  is-obj@2.0.0:
-    resolution: {integrity: sha512-drqDG3cbczxxEJRoOXcOjtdp1J/lyp1mNn0xaznRs8+muBhgQcrnbspox5X5fOw0HnMnbfDzvnEMEtqDEJEo8w==}
-    engines: {node: '>=8'}
-
   is-promise@4.0.0:
     resolution: {integrity: sha512-hvpoI6korhJMnej285dSg6nu1+e6uxs7zG3BYAm5byqDsgJNWwxzM6z6iZiAgQR4TJ30JmBTOwqZUw3WlyH3AQ==}
 
@@ -4081,6 +4076,9 @@ packages:
 
   light-my-request@6.8.0:
     resolution: {integrity: sha512-5Q8PjoSEdtGIB8fikZsTem5vgRo4F2mR6vUKTDW/H1g6MtAt8e3duQbg/QxL5yzg6BZhor2KOUm3hhWMWLTZwg==}
+
+  light-my-request@6.8.1:
+    resolution: {integrity: sha512-20biUK0HAIPG9BZOK3/4s8uVAkAoi1+qW55lciHZCR0puTWipBgyMPEUjqXDWLjsZeqfO6DGsuwW5eyfsTGtyg==}
 
   lightningcss-android-arm64@1.33.0:
     resolution: {integrity: sha512-gEpRTalKdosp4Bb8qWtc2iOgE5SeIHlpS1up9bFq2wAyYhl1UdTObYiHe98zEM9SQvSoqQZ1IQD0JNpg3Ml5pg==}
@@ -4369,12 +4367,11 @@ packages:
     resolution: {integrity: sha512-vz9iS7MJ5+Bp1URw8Khvdyw1H/hGvzHWlKQ7eRrQojSCDL1/SrWfrY9QebLw97n2deyRtzHRC3MkQfVNUCo91Q==}
     engines: {node: '>=0.10'}
 
-  opinionated-machine@14.0.0:
-    resolution: {integrity: sha512-UUO5vOodRD97aEU6kNeMFVHfRmmGjt8k+Cd2EPHM5gqn6MbS83RHFRAvQWR45q5+Mr0QtPvTEXUI99+Lmva2rg==}
+  opinionated-machine@15.0.0:
+    resolution: {integrity: sha512-m4knOKiBkMHU5u6ml4VnYgL9xof9RohJy0XySnjNTQkjbMH1upggqsVLoqXzrA8FeWWhOVrWxTYam+PE4ZhJpA==}
     peerDependencies:
       '@lokalise/api-contracts': '>=9.0.0'
       '@lokalise/fastify-api-contracts': '>=8.0.0'
-      '@lokalise/node-core': '>=14.7.4'
       awilix: '>=13.0.0'
       awilix-manager: '>=7.2.0'
       fastify: '>=5.0.0'
@@ -4744,11 +4741,11 @@ packages:
     resolution: {integrity: sha512-UcjcJOWknrNkF6PLX83qcHM6KHgVKNkV62Y8a5uYDVv9ydGQVwAHMKqHdJje1VTWpljG0WYpCDhrCdAOYH4TWg==}
     engines: {node: '>= 10.x'}
 
-  sqs-consumer@15.0.4:
-    resolution: {integrity: sha512-uK28jPhcwN4UIDh0u7aNTzFjHirMNibAW0folnkHhL8e3RGAt3j5Mh/0rxqmxinzKCOq5SO4dtNCL/lySDpfbQ==}
+  sqs-consumer@15.0.5:
+    resolution: {integrity: sha512-MHnJejrtbT1MvjGUEcM6ZPlMgJNQrsP64gmsJS2cqEK6J0H8YyDH2rlYHf6KECSKkyKroI4UQSZGCYx7+xhpjQ==}
     engines: {node: '>=22.0.0'}
     peerDependencies:
-      '@aws-sdk/client-sqs': ^3.1136.0
+      '@aws-sdk/client-sqs': ^3.1148.0
 
   stack-generator@2.0.10:
     resolution: {integrity: sha512-mwnua/hkqM6pF4k8SnmZ2zfETsRUpWXREfA/goT8SLCV4iOFa4bzOX2nDipWAZFPTjLvQB82f5yaodMVhK0yJQ==}
@@ -5489,14 +5486,6 @@ snapshots:
   '@biomejs/cli-win32-x64@2.5.15':
     optional: true
 
-  '@bugsnag/core@8.9.0':
-    dependencies:
-      '@bugsnag/cuid': 3.2.2
-      '@bugsnag/safe-json-stringify': 6.1.0
-      error-stack-parser: 2.1.4
-      iserror: 0.0.2
-      stack-generator: 2.0.10
-
   '@bugsnag/core@9.1.0':
     dependencies:
       '@bugsnag/cuid': 3.2.2
@@ -5506,15 +5495,6 @@ snapshots:
       stack-generator: 2.0.10
 
   '@bugsnag/cuid@3.2.2': {}
-
-  '@bugsnag/node@8.10.0':
-    dependencies:
-      '@bugsnag/core': 8.9.0
-      byline: 5.0.0
-      error-stack-parser: 2.1.4
-      iserror: 0.0.2
-      pump: 3.0.4
-      stack-generator: 2.0.10
 
   '@bugsnag/node@9.1.0':
     dependencies:
@@ -5903,17 +5883,17 @@ snapshots:
     dependencies:
       zod: 4.6.7
 
-  '@lokalise/aws-config@12.0.0(62566e0d755ef0d95a1623be861549e0)':
+  '@lokalise/aws-config@12.0.0(4871cc059fed73281a8e69988be4e421)':
     dependencies:
       '@aws-sdk/client-sns': 3.1184.0
       '@aws-sdk/client-sqs': 3.1184.0
       '@aws-sdk/credential-providers': 3.1184.0
-      '@lokalise/fastify-extras': 37.1.0(a3c752ce45de5e919fe0faffe53df282)
+      '@lokalise/fastify-extras': 39.0.0(9a3f0ebaa65b96a4bba24398dac951fa)
       '@lokalise/observability': 1.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)
       '@lokalise/universal-ts-utils': 4.12.0
-      '@message-queue-toolkit/core': 28.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7)
-      '@message-queue-toolkit/sns': 28.0.0(@aws-sdk/client-sns@3.1184.0)(@aws-sdk/client-sqs@3.1184.0)(@aws-sdk/client-sts@3.1184.0)(@bugsnag/node@9.1.0)(@message-queue-toolkit/core@28.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7))(@message-queue-toolkit/schemas@8.1.0(zod@4.6.7))(@message-queue-toolkit/sqs@28.0.0(@aws-sdk/client-sqs@3.1184.0)(@bugsnag/node@9.1.0)(@message-queue-toolkit/core@28.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7))(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(supports-color@7.2.0)(zod@4.6.7))(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(supports-color@7.2.0)(zod@4.6.7)
-      '@message-queue-toolkit/sqs': 28.0.0(@aws-sdk/client-sqs@3.1184.0)(@bugsnag/node@9.1.0)(@message-queue-toolkit/core@28.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7))(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(supports-color@7.2.0)(zod@4.6.7)
+      '@message-queue-toolkit/core': 29.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7)
+      '@message-queue-toolkit/sns': 29.0.0(@aws-sdk/client-sns@3.1184.0)(@aws-sdk/client-sqs@3.1184.0)(@aws-sdk/client-sts@3.1184.0)(@bugsnag/node@9.1.0)(@message-queue-toolkit/core@29.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7))(@message-queue-toolkit/schemas@8.1.0(zod@4.6.7))(@message-queue-toolkit/sqs@29.0.0(@aws-sdk/client-sqs@3.1184.0)(@bugsnag/node@9.1.0)(@message-queue-toolkit/core@29.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7))(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(supports-color@7.2.0)(zod@4.6.7))(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(supports-color@7.2.0)(zod@4.6.7)
+      '@message-queue-toolkit/sqs': 29.0.0(@aws-sdk/client-sqs@3.1184.0)(@bugsnag/node@9.1.0)(@message-queue-toolkit/core@29.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7))(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(supports-color@7.2.0)(zod@4.6.7)
       envase: 2.1.0
       zod: 4.6.7
     transitivePeerDependencies:
@@ -5922,20 +5902,21 @@ snapshots:
       - dd-trace
       - pino
 
-  '@lokalise/backend-http-client@13.0.1(@lokalise/api-contracts@9.0.2(zod@4.6.7))(@lokalise/node-core@14.12.0(zod@4.6.7))(zod@4.6.7)':
+  '@lokalise/backend-http-client@14.0.0(@lokalise/api-contracts@9.0.2(zod@4.6.7))(zod@4.6.7)':
     dependencies:
       '@lokalise/api-contracts': 9.0.2(zod@4.6.7)
-      '@lokalise/node-core': 14.12.0(zod@4.6.7)
+      '@lokalise/errors': 2.2.0(zod@4.6.7)
+      '@lokalise/universal-ts-utils': 4.13.0
       parse-sse: 0.1.0
       undici: 8.13.1
       zod: 4.6.7
 
-  '@lokalise/background-jobs-common@18.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(bullmq@6.7.10(ioredis@6.0.0(supports-color@7.2.0)))(dd-trace@6.13.0)(ioredis@6.0.0(supports-color@7.2.0))(pino@10.4.0)(supports-color@7.2.0)(toad-scheduler@4.2.0)(zod@4.6.7)':
+  '@lokalise/background-jobs-common@19.1.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(bullmq@6.7.10(ioredis@6.0.0(supports-color@7.2.0)))(dd-trace@6.13.0)(ioredis@6.0.0(supports-color@7.2.0))(pino@10.4.0)(supports-color@7.2.0)(toad-scheduler@4.2.0)(zod@4.6.7)':
     dependencies:
+      '@lokalise/errors': 2.3.0(zod@4.6.7)
       '@lokalise/id-utils': 3.0.1
-      '@lokalise/node-core': 14.12.0(zod@4.6.7)
-      '@lokalise/observability': 1.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)
-      '@lokalise/universal-ts-utils': 4.12.0
+      '@lokalise/observability': 1.2.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)
+      '@lokalise/universal-ts-utils': 4.13.0
       bullmq: 6.7.10(ioredis@6.0.0(supports-color@7.2.0))
       ioredis: 6.0.0(supports-color@7.2.0)
       pino: 10.4.0
@@ -5956,41 +5937,39 @@ snapshots:
       envase: 2.1.0
       zod: 4.6.7
 
-  '@lokalise/error-utils@4.0.0(@lokalise/node-core@14.12.0(zod@4.6.7))':
-    dependencies:
-      '@bugsnag/node': 8.10.0
-      '@lokalise/node-core': 14.12.0(zod@4.6.7)
-      pino-std-serializers: 7.1.0
-
   '@lokalise/errors@2.2.0(zod@4.6.7)':
     dependencies:
       zod: 4.6.7
 
-  '@lokalise/fastify-api-contracts@8.0.1(@fastify/sse@0.6.2(fastify@5.12.8))(@lokalise/api-contracts@9.0.2(zod@4.6.7))(@lokalise/node-core@14.12.0(zod@4.6.7))(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.9.5(supports-color@7.2.0))(fastify@5.12.8)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.8)(zod@4.6.7)':
+  '@lokalise/errors@2.3.0(zod@4.6.7)':
+    dependencies:
+      safe-stable-stringify: 3.0.1
+      zod: 4.6.7
+
+  '@lokalise/fastify-api-contracts@9.0.0(@fastify/sse@0.6.2(fastify@5.12.8))(@lokalise/api-contracts@9.0.2(zod@4.6.7))(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.9.5(supports-color@7.2.0))(fastify@5.12.8)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.8)(zod@4.6.7)':
     dependencies:
       '@lokalise/api-contracts': 9.0.2(zod@4.6.7)
-      '@lokalise/node-core': 14.12.0(zod@4.6.7)
+      '@lokalise/errors': 2.2.0(zod@4.6.7)
       fastify: 5.12.8
       fastify-type-provider-zod: 7.0.0(@fastify/swagger@9.9.5(supports-color@7.2.0))(fastify@5.12.8)(openapi-types@12.1.3)(zod@4.6.7)
-      light-my-request: 6.8.0
+      light-my-request: 6.8.1
       negotiator: 1.1.0
       zod: 4.6.7
     optionalDependencies:
       '@fastify/sse': 0.6.2(fastify@5.12.8)
 
-  '@lokalise/fastify-extras@37.1.0(a3c752ce45de5e919fe0faffe53df282)':
+  '@lokalise/fastify-extras@39.0.0(9a3f0ebaa65b96a4bba24398dac951fa)':
     dependencies:
       '@amplitude/analytics-node': 1.5.79
       '@fastify/error': 4.2.1
       '@fastify/jwt': 10.2.9
       '@fastify/swagger': 9.9.5(supports-color@7.2.0)
       '@lokalise/api-contracts': 9.0.2(zod@4.6.7)
-      '@lokalise/background-jobs-common': 18.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(bullmq@6.7.10(ioredis@6.0.0(supports-color@7.2.0)))(dd-trace@6.13.0)(ioredis@6.0.0(supports-color@7.2.0))(pino@10.4.0)(supports-color@7.2.0)(toad-scheduler@4.2.0)(zod@4.6.7)
-      '@lokalise/error-utils': 4.0.0(@lokalise/node-core@14.12.0(zod@4.6.7))
+      '@lokalise/background-jobs-common': 19.1.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(bullmq@6.7.10(ioredis@6.0.0(supports-color@7.2.0)))(dd-trace@6.13.0)(ioredis@6.0.0(supports-color@7.2.0))(pino@10.4.0)(supports-color@7.2.0)(toad-scheduler@4.2.0)(zod@4.6.7)
       '@lokalise/errors': 2.2.0(zod@4.6.7)
-      '@lokalise/fastify-api-contracts': 8.0.1(@fastify/sse@0.6.2(fastify@5.12.8))(@lokalise/api-contracts@9.0.2(zod@4.6.7))(@lokalise/node-core@14.12.0(zod@4.6.7))(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.9.5(supports-color@7.2.0))(fastify@5.12.8)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.8)(zod@4.6.7)
-      '@lokalise/node-core': 14.12.0(zod@4.6.7)
+      '@lokalise/fastify-api-contracts': 9.0.0(@fastify/sse@0.6.2(fastify@5.12.8))(@lokalise/api-contracts@9.0.2(zod@4.6.7))(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.9.5(supports-color@7.2.0))(fastify@5.12.8)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.8)(zod@4.6.7)
       '@lokalise/observability': 1.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)
+      '@lokalise/universal-ts-utils': 4.12.0
       '@opentelemetry/api': 1.10.0
       '@prometheus-io/client': 0.16.1
       '@scalar/fastify-api-reference': 1.74.0
@@ -6011,9 +5990,9 @@ snapshots:
       - encoding
       - supports-color
 
-  '@lokalise/healthcheck-utils@8.0.2(@lokalise/background-jobs-common@18.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(bullmq@6.7.10(ioredis@6.0.0(supports-color@7.2.0)))(dd-trace@6.13.0)(ioredis@6.0.0(supports-color@7.2.0))(pino@10.4.0)(supports-color@7.2.0)(toad-scheduler@4.2.0)(zod@4.6.7))(@prometheus-io/client@0.16.1)(ioredis@6.0.0(supports-color@7.2.0))(supports-color@7.2.0)(toad-scheduler@4.2.0)':
+  '@lokalise/healthcheck-utils@8.0.2(@lokalise/background-jobs-common@19.1.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(bullmq@6.7.10(ioredis@6.0.0(supports-color@7.2.0)))(dd-trace@6.13.0)(ioredis@6.0.0(supports-color@7.2.0))(pino@10.4.0)(supports-color@7.2.0)(toad-scheduler@4.2.0)(zod@4.6.7))(@prometheus-io/client@0.16.1)(ioredis@6.0.0(supports-color@7.2.0))(supports-color@7.2.0)(toad-scheduler@4.2.0)':
     dependencies:
-      '@lokalise/background-jobs-common': 18.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(bullmq@6.7.10(ioredis@6.0.0(supports-color@7.2.0)))(dd-trace@6.13.0)(ioredis@6.0.0(supports-color@7.2.0))(pino@10.4.0)(supports-color@7.2.0)(toad-scheduler@4.2.0)(zod@4.6.7)
+      '@lokalise/background-jobs-common': 19.1.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(bullmq@6.7.10(ioredis@6.0.0(supports-color@7.2.0)))(dd-trace@6.13.0)(ioredis@6.0.0(supports-color@7.2.0))(pino@10.4.0)(supports-color@7.2.0)(toad-scheduler@4.2.0)(zod@4.6.7)
       '@lokalise/universal-ts-utils': 4.12.0
       '@prometheus-io/client': 0.16.1
       '@supercharge/promise-pool': 3.3.0
@@ -6034,15 +6013,18 @@ snapshots:
     optionalDependencies:
       postgres: 4.1.1
 
-  '@lokalise/node-core@14.12.0(zod@4.6.7)':
+  '@lokalise/observability@1.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)':
     dependencies:
-      dot-prop: 6.0.1
       pino: 10.4.0
       pino-pretty: 13.2.0
-      tslib: 2.8.1
-      zod: 4.6.7
+      safe-stable-stringify: 3.0.1
+      toad-cache: 3.7.4
+    optionalDependencies:
+      '@bugsnag/node': 9.1.0
+      '@opentelemetry/api': 1.10.0
+      dd-trace: 6.13.0
 
-  '@lokalise/observability@1.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)':
+  '@lokalise/observability@1.2.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)':
     dependencies:
       pino: 10.4.0
       pino-pretty: 13.2.0
@@ -6088,17 +6070,20 @@ snapshots:
 
   '@lokalise/universal-ts-utils@4.12.0': {}
 
+  '@lokalise/universal-ts-utils@4.13.0': {}
+
   '@lokalise/zod-extras@3.0.2': {}
 
   '@lukeed/ms@2.0.2': {}
 
-  '@message-queue-toolkit/amqp@26.0.0(@bugsnag/node@9.1.0)(@message-queue-toolkit/core@28.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7))(@message-queue-toolkit/schemas@8.1.0(zod@4.6.7))(@opentelemetry/api@1.10.0)(amqplib@2.2.1)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7)':
+  '@message-queue-toolkit/amqp@27.0.0(@bugsnag/node@9.1.0)(@message-queue-toolkit/core@29.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7))(@message-queue-toolkit/schemas@8.1.0(zod@4.6.7))(@opentelemetry/api@1.10.0)(amqplib@2.4.3)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7)':
     dependencies:
-      '@lokalise/node-core': 14.12.0(zod@4.6.7)
+      '@lokalise/errors': 2.2.0(zod@4.6.7)
       '@lokalise/observability': 1.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)
-      '@message-queue-toolkit/core': 28.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7)
+      '@lokalise/universal-ts-utils': 4.12.0
+      '@message-queue-toolkit/core': 29.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7)
       '@message-queue-toolkit/schemas': 8.1.0(zod@4.6.7)
-      amqplib: 2.2.1
+      amqplib: 2.4.3
       zod: 4.6.7
     transitivePeerDependencies:
       - '@bugsnag/node'
@@ -6106,9 +6091,9 @@ snapshots:
       - dd-trace
       - pino
 
-  '@message-queue-toolkit/core@28.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7)':
+  '@message-queue-toolkit/core@29.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7)':
     dependencies:
-      '@lokalise/node-core': 14.12.0(zod@4.6.7)
+      '@lokalise/errors': 2.2.0(zod@4.6.7)
       '@lokalise/observability': 1.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)
       '@lokalise/universal-ts-utils': 4.12.0
       '@message-queue-toolkit/schemas': 8.1.0(zod@4.6.7)
@@ -6124,30 +6109,28 @@ snapshots:
       - dd-trace
       - pino
 
-  '@message-queue-toolkit/metrics@6.0.0(@message-queue-toolkit/core@28.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7))(@prometheus-io/client@0.16.1)(zod@4.6.7)':
+  '@message-queue-toolkit/metrics@7.0.0(@message-queue-toolkit/core@29.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7))(@prometheus-io/client@0.16.1)':
     dependencies:
-      '@lokalise/node-core': 14.12.0(zod@4.6.7)
       '@lokalise/universal-ts-utils': 4.12.0
-      '@message-queue-toolkit/core': 28.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7)
+      '@message-queue-toolkit/core': 29.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7)
       '@prometheus-io/client': 0.16.1
-    transitivePeerDependencies:
-      - zod
 
   '@message-queue-toolkit/schemas@8.1.0(zod@4.6.7)':
     dependencies:
       zod: 4.6.7
 
-  '@message-queue-toolkit/sns@28.0.0(@aws-sdk/client-sns@3.1184.0)(@aws-sdk/client-sqs@3.1184.0)(@aws-sdk/client-sts@3.1184.0)(@bugsnag/node@9.1.0)(@message-queue-toolkit/core@28.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7))(@message-queue-toolkit/schemas@8.1.0(zod@4.6.7))(@message-queue-toolkit/sqs@28.0.0(@aws-sdk/client-sqs@3.1184.0)(@bugsnag/node@9.1.0)(@message-queue-toolkit/core@28.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7))(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(supports-color@7.2.0)(zod@4.6.7))(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(supports-color@7.2.0)(zod@4.6.7)':
+  '@message-queue-toolkit/sns@29.0.0(@aws-sdk/client-sns@3.1184.0)(@aws-sdk/client-sqs@3.1184.0)(@aws-sdk/client-sts@3.1184.0)(@bugsnag/node@9.1.0)(@message-queue-toolkit/core@29.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7))(@message-queue-toolkit/schemas@8.1.0(zod@4.6.7))(@message-queue-toolkit/sqs@29.0.0(@aws-sdk/client-sqs@3.1184.0)(@bugsnag/node@9.1.0)(@message-queue-toolkit/core@29.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7))(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(supports-color@7.2.0)(zod@4.6.7))(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(supports-color@7.2.0)(zod@4.6.7)':
     dependencies:
       '@aws-sdk/client-sns': 3.1184.0
       '@aws-sdk/client-sqs': 3.1184.0
       '@aws-sdk/client-sts': 3.1184.0
-      '@lokalise/node-core': 14.12.0(zod@4.6.7)
+      '@lokalise/errors': 2.2.0(zod@4.6.7)
       '@lokalise/observability': 1.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)
-      '@message-queue-toolkit/core': 28.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7)
+      '@lokalise/universal-ts-utils': 4.12.0
+      '@message-queue-toolkit/core': 29.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7)
       '@message-queue-toolkit/schemas': 8.1.0(zod@4.6.7)
-      '@message-queue-toolkit/sqs': 28.0.0(@aws-sdk/client-sqs@3.1184.0)(@bugsnag/node@9.1.0)(@message-queue-toolkit/core@28.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7))(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(supports-color@7.2.0)(zod@4.6.7)
-      sqs-consumer: 15.0.4(@aws-sdk/client-sqs@3.1184.0)(supports-color@7.2.0)
+      '@message-queue-toolkit/sqs': 29.0.0(@aws-sdk/client-sqs@3.1184.0)(@bugsnag/node@9.1.0)(@message-queue-toolkit/core@29.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7))(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(supports-color@7.2.0)(zod@4.6.7)
+      sqs-consumer: 15.0.5(@aws-sdk/client-sqs@3.1184.0)(supports-color@7.2.0)
       zod: 4.6.7
     transitivePeerDependencies:
       - '@bugsnag/node'
@@ -6156,13 +6139,14 @@ snapshots:
       - pino
       - supports-color
 
-  '@message-queue-toolkit/sqs@28.0.0(@aws-sdk/client-sqs@3.1184.0)(@bugsnag/node@9.1.0)(@message-queue-toolkit/core@28.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7))(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(supports-color@7.2.0)(zod@4.6.7)':
+  '@message-queue-toolkit/sqs@29.0.0(@aws-sdk/client-sqs@3.1184.0)(@bugsnag/node@9.1.0)(@message-queue-toolkit/core@29.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7))(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(supports-color@7.2.0)(zod@4.6.7)':
     dependencies:
       '@aws-sdk/client-sqs': 3.1184.0
-      '@lokalise/node-core': 14.12.0(zod@4.6.7)
+      '@lokalise/errors': 2.2.0(zod@4.6.7)
       '@lokalise/observability': 1.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)
-      '@message-queue-toolkit/core': 28.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7)
-      sqs-consumer: 15.0.4(@aws-sdk/client-sqs@3.1184.0)(supports-color@7.2.0)
+      '@lokalise/universal-ts-utils': 4.12.0
+      '@message-queue-toolkit/core': 29.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7)
+      sqs-consumer: 15.0.5(@aws-sdk/client-sqs@3.1184.0)(supports-color@7.2.0)
       zod: 4.6.7
     transitivePeerDependencies:
       - '@bugsnag/node'
@@ -8221,7 +8205,7 @@ snapshots:
       json-schema-traverse: 1.0.0
       require-from-string: 2.0.2
 
-  amqplib@2.2.1: {}
+  amqplib@2.4.3: {}
 
   ansi-regex@5.0.1: {}
 
@@ -8500,10 +8484,6 @@ snapshots:
   dot-prop@10.2.0:
     dependencies:
       type-fest: 5.10.0
-
-  dot-prop@6.0.1:
-    dependencies:
-      is-obj: 2.0.0
 
   drizzle-kit@1.0.0-rc.5-5935859:
     dependencies:
@@ -9044,8 +9024,6 @@ snapshots:
 
   is-number@7.0.0: {}
 
-  is-obj@2.0.0: {}
-
   is-promise@4.0.0: {}
 
   isarray@1.0.0: {}
@@ -9117,6 +9095,13 @@ snapshots:
   leven@3.1.0: {}
 
   light-my-request@6.8.0:
+    dependencies:
+      '@fastify/deepmerge': 3.2.2
+      cookie: 2.0.1
+      process-warning: 5.1.1
+      set-cookie-parser: 3.1.3
+
+  light-my-request@6.8.1:
     dependencies:
       '@fastify/deepmerge': 3.2.2
       cookie: 2.0.1
@@ -9403,12 +9388,13 @@ snapshots:
 
   opentracing@0.14.7: {}
 
-  opinionated-machine@14.0.0(@lokalise/api-contracts@9.0.2(zod@4.6.7))(@lokalise/fastify-api-contracts@8.0.1(@fastify/sse@0.6.2(fastify@5.12.8))(@lokalise/api-contracts@9.0.2(zod@4.6.7))(@lokalise/node-core@14.12.0(zod@4.6.7))(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.9.5(supports-color@7.2.0))(fastify@5.12.8)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.8)(zod@4.6.7))(@lokalise/node-core@14.12.0(zod@4.6.7))(awilix-manager@7.2.0(awilix@14.0.1))(awilix@14.0.1)(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.9.5(supports-color@7.2.0))(fastify@5.12.8)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.8)(zod@4.6.7):
+  opinionated-machine@15.0.0(@lokalise/api-contracts@9.0.2(zod@4.6.7))(@lokalise/fastify-api-contracts@9.0.0(@fastify/sse@0.6.2(fastify@5.12.8))(@lokalise/api-contracts@9.0.2(zod@4.6.7))(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.9.5(supports-color@7.2.0))(fastify@5.12.8)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.8)(zod@4.6.7))(awilix-manager@7.2.0(awilix@14.0.1))(awilix@14.0.1)(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.9.5(supports-color@7.2.0))(fastify@5.12.8)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.8)(zod@4.6.7):
     dependencies:
       '@fastify/sse': 0.6.2(fastify@5.12.8)
       '@lokalise/api-contracts': 9.0.2(zod@4.6.7)
-      '@lokalise/fastify-api-contracts': 8.0.1(@fastify/sse@0.6.2(fastify@5.12.8))(@lokalise/api-contracts@9.0.2(zod@4.6.7))(@lokalise/node-core@14.12.0(zod@4.6.7))(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.9.5(supports-color@7.2.0))(fastify@5.12.8)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.8)(zod@4.6.7)
-      '@lokalise/node-core': 14.12.0(zod@4.6.7)
+      '@lokalise/errors': 2.2.0(zod@4.6.7)
+      '@lokalise/fastify-api-contracts': 9.0.0(@fastify/sse@0.6.2(fastify@5.12.8))(@lokalise/api-contracts@9.0.2(zod@4.6.7))(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.9.5(supports-color@7.2.0))(fastify@5.12.8)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.8)(zod@4.6.7)
+      '@lokalise/universal-ts-utils': 4.12.0
       '@opinionated-machine/sse-parser': 0.1.0
       awilix: 14.0.1
       awilix-manager: 7.2.0(awilix@14.0.1)
@@ -9838,7 +9824,7 @@ snapshots:
 
   split2@4.2.0: {}
 
-  sqs-consumer@15.0.4(@aws-sdk/client-sqs@3.1184.0)(supports-color@7.2.0):
+  sqs-consumer@15.0.5(@aws-sdk/client-sqs@3.1184.0)(supports-color@7.2.0):
     dependencies:
       '@aws-sdk/client-sqs': 3.1184.0
       debug: 4.4.3(supports-color@7.2.0)
