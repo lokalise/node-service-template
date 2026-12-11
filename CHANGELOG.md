@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.1.2] - 2026-12-10
+
+- Bump `@lokalise/fastify-extras` to 39, `@lokalise/backend-http-client` to 14, `@lokalise/background-jobs-common` to 19.1, `@lokalise/fastify-api-contracts` to 9, `opinionated-machine` to 15, `@message-queue-toolkit/core`, `sns` and `sqs` to 29, `@message-queue-toolkit/amqp` to 27 and `@message-queue-toolkit/metrics` to 7. None of them depends on `@lokalise/node-core` or `@lokalise/error-utils` any more, so neither is installed. The errors these libraries throw are `InternalError` and `PublicError` from `@lokalise/errors`: match them with `InternalError.isInstance` and `PublicError.isInstance` and read `code`, since node-core's `instanceof` checks no longer match. `amqplib` goes to 2.4.3, as `@message-queue-toolkit/amqp` 27 needs 2.3.1 or later
+- fastify-extras 39 removes `bugsnagPlugin` and the `@lokalise/error-utils` re-exports, which the template stopped using in 2.1.0. Its error handler no longer recognizes node-core's `PublicNonRecoverableError`: one thrown from a route is answered with a masked `500` and reported. Throw a `PublicError` from `@lokalise/errors` instead, as [UserNotFoundError.ts](apps/service/src/modules/users/errors/UserNotFoundError.ts) does
+- [FakeStoreApiClient.ts](apps/service/src/integrations/FakeStoreApiClient.ts) builds its client with `buildPool(baseUrl, { connections: 1 })` and types it as `HttpDispatcher`. `buildClient` is deprecated since backend-http-client 13.1 and is to be removed in a later major; a pool of one connection behaves the same. `undici` is no longer a direct dependency, since nothing imports it
+- [FakeConsumerErrorResolver.ts](apps/service/test/fakes/FakeConsumerErrorResolver.ts) is unchanged: the Message Queue Toolkit now types `processError` with `InternalError` from `@lokalise/errors`, and the inferred return type follows it
+
 ## [2.1.1] - 2026-12-04
 
 - Import `Either` from `@lokalise/universal-ts-utils/either` instead of `@lokalise/node-core`, which is deprecated. The type is the same, so `success()` and `failure()` results don't change

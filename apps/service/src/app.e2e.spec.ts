@@ -1,5 +1,5 @@
 import { randomUUID } from 'node:crypto'
-import { buildClient, sendGet, TEST_OPTIONS } from '@lokalise/backend-http-client'
+import { buildPool, sendGet, TEST_OPTIONS } from '@lokalise/backend-http-client'
 import { HealthcheckRefreshJob } from '@lokalise/healthcheck-utils'
 import { validate } from '@readme/openapi-parser'
 import type { AppInstance } from './app.ts'
@@ -62,14 +62,22 @@ describe('app', () => {
 
   describe('metrics', () => {
     it('Returns Prometheus metrics', async () => {
-      const response = await sendGet(buildClient('http://127.0.0.1:9080'), '/metrics', TEST_OPTIONS)
+      const response = await sendGet(
+        buildPool('http://127.0.0.1:9080', { connections: 1 }),
+        '/metrics',
+        TEST_OPTIONS,
+      )
 
       expect(response.result.statusCode).toBe(200)
     })
 
     it('Returns Prometheus healthcheck metrics', async () => {
       await app.diContainer.cradle.healthcheckRefreshJob.process(randomUUID())
-      const response = await sendGet(buildClient('http://127.0.0.1:9080'), '/metrics', TEST_OPTIONS)
+      const response = await sendGet(
+        buildPool('http://127.0.0.1:9080', { connections: 1 }),
+        '/metrics',
+        TEST_OPTIONS,
+      )
 
       expect(response.result.statusCode).toBe(200)
       expect(response.result.body).toContain('redis_availability 1')
