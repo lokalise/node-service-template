@@ -100,9 +100,8 @@ build the contracts first:
 | `pnpm run build` | Builds the contracts, then the service |
 | `pnpm run dev` | Builds the contracts, then starts the service in watch mode |
 | `pnpm run lint` | Builds the contracts, then lints the service and the contracts |
-| `pnpm run test:ci` | Builds the contracts, starts the Docker stack, applies test migrations, runs the tests with coverage and stops the stack |
-
-After changing a contract, run `pnpm run build:contracts` before `pnpm run test`.
+| `pnpm run test` | Builds the contracts, then runs the tests |
+| `pnpm run test:ci` | Starts the Docker stack, applies test migrations, builds the contracts, runs the tests with coverage and stops the stack |
 
 ## Getting Started
 
