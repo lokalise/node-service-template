@@ -3,12 +3,12 @@ name: docker-build-test
 on:
   pull_request:
     paths:
-      - 'apps/service/Dockerfile'
+      - 'Dockerfile'
       - '.dockerignore'
-      - 'apps/service/docker-compose.yml'
-      - 'apps/service/.env.docker-test'
-      - 'apps/service/.env.test'
-      - 'apps/service/scripts/docker-healthcheck-test.sh'
+      - 'docker-compose.yml'
+      - '.env.docker-test'
+      - '.env.test'
+      - 'scripts/docker-healthcheck-test.sh'
       - '.github/workflows/docker-build-test.yml'
 
 jobs:
@@ -19,4 +19,4 @@ jobs:
       - uses: actions/checkout@v7
 
       - name: Run Docker healthcheck test
-        run: ./apps/service/scripts/docker-healthcheck-test.sh
+        run: ./scripts/docker-healthcheck-test.sh

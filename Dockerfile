@@ -1,8 +1,5 @@
 # syntax=docker/dockerfile:1
 
-# Build from the repository root so the whole workspace is in the context:
-#   docker build -f apps/service/Dockerfile .
-
 # ---- Base Node ----
 FROM node:26.13.0-trixie-slim AS base
 
@@ -12,7 +9,7 @@ RUN set -ex && \
     apt-get clean && \
     rm -rf /var/lib/apt/lists/*
 
-# /pnpm hosts the pnpm store via a BuildKit cache mount in the build stage
+# /pnpm hosts the pnpm store via a BuildKit cache mount in the deps stages
 # below; create it as node-owned so non-root installs can write to it.
 ENV PNPM_HOME="/pnpm"
 ENV PATH="$PNPM_HOME:$PATH"
@@ -22,41 +19,38 @@ RUN mkdir -p /pnpm/store /home/node/app && \
 
 WORKDIR /home/node/app
 
-# ---- Prune ----
-# Reduce the workspace to this app and the workspace packages it depends on.
-# out/json holds only their manifests and the pruned lockfile, so the install
-# layer below stays cached until a dependency changes.
-FROM base AS prune
+# ---- Manifests ----
+FROM base AS manifests
 
-COPY --chown=node:node . .
-# Installed from / because npm refuses to run next to a package.json whose
-# devEngines.packageManager names pnpm.
-RUN cd / && \
-    npm install -g --no-fund --no-audit turbo@$(node -p "require('/home/node/app/package.json').devDependencies.turbo") && \
-    npm cache clean --force
-USER node
-RUN turbo prune @node-service-template/service --docker
-
-# ---- Build ----
-FROM base AS build
+# Workspace manifests must all be present so pnpm can resolve `workspace:*` deps.
+COPY --chown=node:node ./package.json ./pnpm-lock.yaml ./pnpm-workspace.yaml ./
+COPY --chown=node:node ./packages/api-contracts/package.json ./packages/api-contracts/package.json
 
 # pnpm is installed directly from npm rather than via corepack (which is no
 # longer bundled with Node 26), pinned to package.json#devEngines.packageManager.
-COPY --chown=node:node --from=prune /home/node/app/out/json/ .
+# Installed from / because npm refuses to run next to a package.json whose
+# devEngines.packageManager names pnpm.
 RUN cd / && \
     npm install -g --no-fund --no-audit pnpm@$(node -p "require('/home/node/app/package.json').devEngines.packageManager.version") && \
     npm cache clean --force
 
 USER node
+
+# ---- Production dependencies ----
+FROM manifests AS production-deps
+
+RUN --mount=type=cache,id=pnpm,target=/pnpm/store,uid=1000,gid=1000 \
+    pnpm install --frozen-lockfile --ignore-scripts --prod
+
+# ---- Build ----
+FROM manifests AS build
+
+# Full install including devDependencies needed to build the service.
 RUN --mount=type=cache,id=pnpm,target=/pnpm/store,uid=1000,gid=1000 \
     pnpm install --frozen-lockfile --ignore-scripts
 
-COPY --chown=node:node --from=prune /home/node/app/out/full/ .
-RUN pnpm exec turbo run build --filter=@node-service-template/service...
-
-# Drop devDependencies now that everything is compiled.
-RUN --mount=type=cache,id=pnpm,target=/pnpm/store,uid=1000,gid=1000 \
-    CI=true pnpm install --frozen-lockfile --ignore-scripts --prod
+COPY --chown=node:node . .
+RUN pnpm run build
 
 # ---- Release ----
 FROM base AS release
@@ -65,9 +59,12 @@ FROM base AS release
 ENV NODE_ENV=production
 ENV APP_PORT=3000
 
-COPY --chown=node:node --from=build /home/node/app .
-
-WORKDIR /home/node/app/apps/service
+# Production node_modules (with pnpm symlinks into workspace packages)
+COPY --chown=node:node --from=production-deps /home/node/app/node_modules ./node_modules
+# Workspace packages referenced via symlinks from node_modules
+COPY --chown=node:node --from=build /home/node/app/packages ./packages
+COPY --chown=node:node --from=build /home/node/app/src/db/migrations ./src/db/migrations
+COPY --chown=node:node --from=build /home/node/app/dist ./
 
 USER node
 
@@ -90,4 +87,4 @@ LABEL org.opencontainers.image.revision=${GIT_COMMIT_SHA} \
       org.opencontainers.image.version=${APP_VERSION} \
       org.opencontainers.image.source="https://github.com/lokalise/node-service-template"
 
-CMD ["dumb-init", "node", "--import=@opentelemetry/instrumentation/hook.mjs", "dist/server.js"]
+CMD ["dumb-init", "node", "--import=@opentelemetry/instrumentation/hook.mjs", "server.js"]

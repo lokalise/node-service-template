@@ -62,12 +62,11 @@ typings/
 
 # next.js build output
 .next
-/apps/*/dist/
+/dist/
 /packages/*/dist/
-.turbo/
 /.idea/
 /.fleet/
-/apps/*/serviceSpec.yaml
+/serviceSpec.yaml
 
 # jwt key pair
-/apps/*/scripts/keys/
+/scripts/keys/
