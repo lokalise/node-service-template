@@ -94,7 +94,7 @@
     "opinionated-machine": "^15.0.0",
     "pino": "^10.4.0",
     "pino-pretty": "^13.2.0",
-    "postgres": "^4.1.1",
+    "postgres": "^4.3.0",
     "redis-semaphore": "^6.0.0",
     "toad-scheduler": "^4.2.0",
     "zod": "^4.6.7"
