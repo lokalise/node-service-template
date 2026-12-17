@@ -6,6 +6,7 @@
 - Remove Turborepo. The `build`, `dev`, `start:dev`, `start:dev:watch`, `lint`, `test` and `test:ci` scripts run `build:contracts` first, so they check against the current contracts instead of whatever was last built into `packages/api-contracts/dist`. The root [package.json](package.json) is the service's again, and [biome.jsonc](biome.jsonc) holds the `perf/` ignores and k6 globals
 - Remove `nodeLinker: hoisted`, so pnpm uses its default isolated linker and a dependency missing from `package.json` fails to resolve
 - The [Dockerfile](Dockerfile) is at the root again: `docker build .`. The release image holds the production `node_modules`, `packages`, the migrations and the contents of `dist` in `/home/node/app`, and starts `server.js` from there. Deployment config that refers to `/home/node/app/apps/service` or `dist/` needs updating
+- The release image no longer contains `package.json` or `src/db/drizzle.config.ts`, so a service that runs its migrations inside the container has to replace the 2.x command with `node node_modules/drizzle-kit/bin.cjs migrate --config=./db/drizzle.config.js`, run from `/home/node/app`
 - Kept from 2.0.0: `test:ci` starts and stops its own Docker stack, the CI `build` job only runs `test:ci` and `lint`, and the Dockerfile reads the pnpm version from `devEngines.packageManager`
 
 ## [2.1.2] - 2026-12-10

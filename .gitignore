@@ -69,4 +69,4 @@ typings/
 /serviceSpec.yaml
 
 # jwt key pair
-/scripts/keys/
+**/scripts/keys/

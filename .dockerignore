@@ -8,5 +8,5 @@ Dockerfile
 .github
 .gitignore
 .npmrc
-.env*
+**/.env*
 perf

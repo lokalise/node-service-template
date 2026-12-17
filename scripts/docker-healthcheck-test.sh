@@ -1,6 +1,8 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
+cd "$(dirname "$0")/.."
+
 # Configuration
 IMAGE_NAME="node-service-template-test"
 IMAGE_TAG="healthcheck-test"
