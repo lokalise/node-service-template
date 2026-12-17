@@ -1,5 +1,14 @@
 # Changelog
 
+## [3.0.0] - 2026-12-16
+
+- Move the service from `apps/service` back to the repository root, undoing the layout change of 2.0.0. Each repository holds one service, so the `apps/` level only left it unclear whether files such as docs belong to the root or to the app. `packages/api-contracts` stays where it is. A service that never took the 2.0.0 move keeps its files in place
+- Remove Turborepo. The `build`, `dev`, `start:dev`, `start:dev:watch`, `lint`, `test` and `test:ci` scripts run `build:contracts` first, so they check against the current contracts instead of whatever was last built into `packages/api-contracts/dist`. The root [package.json](package.json) is the service's again, and [biome.jsonc](biome.jsonc) holds the `perf/` ignores and k6 globals
+- Remove `nodeLinker: hoisted`, so pnpm uses its default isolated linker and a dependency missing from `package.json` fails to resolve
+- The [Dockerfile](Dockerfile) is at the root again: `docker build .`. The release image holds the production `node_modules`, `packages`, the migrations and the contents of `dist` in `/home/node/app`, and starts `server.js` from there. Deployment config that refers to `/home/node/app/apps/service` or `dist/` needs updating
+- The release image no longer contains `package.json` or `src/db/drizzle.config.ts`, so a service that runs its migrations inside the container has to replace the 2.x command with `node node_modules/drizzle-kit/bin.cjs migrate --config=./db/drizzle.config.js`, run from `/home/node/app`
+- Kept from 2.0.0: `test:ci` starts and stops its own Docker stack, the CI `build` job only runs `test:ci` and `lint`, and the Dockerfile reads the pnpm version from `devEngines.packageManager`
+
 ## [2.1.2] - 2026-12-10
 
 - Bump `@lokalise/fastify-extras` to 39, `@lokalise/backend-http-client` to 14, `@lokalise/background-jobs-common` to 19.1, `@lokalise/fastify-api-contracts` to 9, `opinionated-machine` to 15, `@message-queue-toolkit/core`, `sns` and `sqs` to 29, `@message-queue-toolkit/amqp` to 27 and `@message-queue-toolkit/metrics` to 7. None of them depends on `@lokalise/node-core` or `@lokalise/error-utils` any more, so neither is installed. The errors these libraries throw are `InternalError` and `PublicError` from `@lokalise/errors`: match them with `InternalError.isInstance` and `PublicError.isInstance` and read `code`, since node-core's `instanceof` checks no longer match. `amqplib` goes to 2.4.3, as `@message-queue-toolkit/amqp` 27 needs 2.3.1 or later

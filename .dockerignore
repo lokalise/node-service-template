@@ -1,13 +1,12 @@
+.dockerignore
 **/node_modules
 **/dist
-**/.turbo
-**/docs
+docs
 npm-debug.log
-**/Dockerfile
+Dockerfile
 .git
 .github
 .gitignore
 .npmrc
 **/.env*
-apps/*/perf
-.DS_Store
+perf
