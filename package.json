@@ -73,7 +73,7 @@
     "@lokalise/fastify-api-contracts": "^9.0.0",
     "@lokalise/fastify-extras": "^39.0.0",
     "@lokalise/healthcheck-utils": "^8.0.2",
-    "@lokalise/observability": "^1.0.0",
+    "@lokalise/observability": "^1.2.0",
     "@lokalise/opentelemetry-fastify-bootstrap": "^4.1.4",
     "@lokalise/pyroscope-profiling": "^1.1.1",
     "@lokalise/universal-ts-utils": "^4.12.0",

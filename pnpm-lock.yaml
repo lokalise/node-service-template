@@ -214,7 +214,7 @@ importers:
         version: 9.0.2(zod@4.6.7)
       '@lokalise/aws-config':
         specifier: ^12.0.0
-        version: 12.0.0(1c5a5bdb99aa21836d4bbd0aff2cd643)
+        version: 12.0.0(3219f7e508ca0aded0aff901b43c1e9b)
       '@lokalise/backend-http-client':
         specifier: ^14.0.0
         version: 14.0.0(@lokalise/api-contracts@9.0.2(zod@4.6.7))(zod@4.6.7)
@@ -232,13 +232,13 @@ importers:
         version: 9.0.0(@fastify/sse@0.6.2(fastify@5.12.8))(@lokalise/api-contracts@9.0.2(zod@4.6.7))(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.9.6(supports-color@7.2.0))(fastify@5.12.8)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.8)(zod@4.6.7)
       '@lokalise/fastify-extras':
         specifier: ^39.0.0
-        version: 39.0.0(c9911f51625bf5f8248d148120fadde8)
+        version: 39.0.0(034b71c1aa38e0ba40090a162886ed11)
       '@lokalise/healthcheck-utils':
         specifier: ^8.0.2
         version: 8.0.2(@lokalise/background-jobs-common@19.1.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(bullmq@6.7.13(ioredis@6.0.0(supports-color@7.2.0)))(dd-trace@6.13.0)(ioredis@6.0.0(supports-color@7.2.0))(pino@10.4.0)(supports-color@7.2.0)(toad-scheduler@4.2.0)(zod@4.6.7))(@prometheus-io/client@0.16.1)(ioredis@6.0.0(supports-color@7.2.0))(supports-color@7.2.0)(toad-scheduler@4.2.0)
       '@lokalise/observability':
-        specifier: ^1.0.0
-        version: 1.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)
+        specifier: ^1.2.0
+        version: 1.2.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)
       '@lokalise/opentelemetry-fastify-bootstrap':
         specifier: ^4.1.4
         version: 4.1.4(@opentelemetry/api@1.10.0)(fastify@5.12.8)(supports-color@7.2.0)
@@ -1224,22 +1224,6 @@ packages:
       postgres: ^3.4.0
     peerDependenciesMeta:
       postgres:
-        optional: true
-
-  '@lokalise/observability@1.0.0':
-    resolution: {integrity: sha512-OcK1PURtz7Xw4wBAzzAandTjqHQ8k+aSIoHyRSJoDudqhCAMM7fHy4AwTstS+qq6Jj4UiQJRQeK1Sec3O2TXIg==}
-    engines: {node: '>=24.13.1'}
-    peerDependencies:
-      '@bugsnag/node': ^9.1.0
-      '@opentelemetry/api': '>=1.9.0'
-      dd-trace: '>=5.0.0'
-      pino: '>=9.14.0'
-    peerDependenciesMeta:
-      '@bugsnag/node':
-        optional: true
-      '@opentelemetry/api':
-        optional: true
-      dd-trace:
         optional: true
 
   '@lokalise/observability@1.2.0':
@@ -5994,13 +5978,13 @@ snapshots:
     dependencies:
       zod: 4.6.7
 
-  '@lokalise/aws-config@12.0.0(1c5a5bdb99aa21836d4bbd0aff2cd643)':
+  '@lokalise/aws-config@12.0.0(3219f7e508ca0aded0aff901b43c1e9b)':
     dependencies:
       '@aws-sdk/client-sns': 3.1188.0
       '@aws-sdk/client-sqs': 3.1188.0
       '@aws-sdk/credential-providers': 3.1188.0
-      '@lokalise/fastify-extras': 39.0.0(c9911f51625bf5f8248d148120fadde8)
-      '@lokalise/observability': 1.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)
+      '@lokalise/fastify-extras': 39.0.0(034b71c1aa38e0ba40090a162886ed11)
+      '@lokalise/observability': 1.2.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)
       '@lokalise/universal-ts-utils': 4.12.0
       '@message-queue-toolkit/core': 29.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7)
       '@message-queue-toolkit/sns': 29.0.0(@aws-sdk/client-sns@3.1188.0)(@aws-sdk/client-sqs@3.1188.0)(@aws-sdk/client-sts@3.1188.0)(@bugsnag/node@9.1.0)(@message-queue-toolkit/core@29.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7))(@message-queue-toolkit/schemas@8.1.0(zod@4.6.7))(@message-queue-toolkit/sqs@29.0.0(@aws-sdk/client-sqs@3.1188.0)(@bugsnag/node@9.1.0)(@message-queue-toolkit/core@29.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7))(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(supports-color@7.2.0)(zod@4.6.7))(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(supports-color@7.2.0)(zod@4.6.7)
@@ -6069,7 +6053,7 @@ snapshots:
     optionalDependencies:
       '@fastify/sse': 0.6.2(fastify@5.12.8)
 
-  '@lokalise/fastify-extras@39.0.0(c9911f51625bf5f8248d148120fadde8)':
+  '@lokalise/fastify-extras@39.0.0(034b71c1aa38e0ba40090a162886ed11)':
     dependencies:
       '@amplitude/analytics-node': 1.5.79
       '@fastify/error': 4.2.1
@@ -6079,7 +6063,7 @@ snapshots:
       '@lokalise/background-jobs-common': 19.1.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(bullmq@6.7.13(ioredis@6.0.0(supports-color@7.2.0)))(dd-trace@6.13.0)(ioredis@6.0.0(supports-color@7.2.0))(pino@10.4.0)(supports-color@7.2.0)(toad-scheduler@4.2.0)(zod@4.6.7)
       '@lokalise/errors': 2.2.0(zod@4.6.7)
       '@lokalise/fastify-api-contracts': 9.0.0(@fastify/sse@0.6.2(fastify@5.12.8))(@lokalise/api-contracts@9.0.2(zod@4.6.7))(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.9.6(supports-color@7.2.0))(fastify@5.12.8)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.8)(zod@4.6.7)
-      '@lokalise/observability': 1.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)
+      '@lokalise/observability': 1.2.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)
       '@lokalise/universal-ts-utils': 4.12.0
       '@opentelemetry/api': 1.10.0
       '@prometheus-io/client': 0.16.1
@@ -6123,17 +6107,6 @@ snapshots:
   '@lokalise/load-testing-utils@2.0.0(postgres@4.3.0)':
     optionalDependencies:
       postgres: 4.3.0
-
-  '@lokalise/observability@1.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)':
-    dependencies:
-      pino: 10.4.0
-      pino-pretty: 13.2.0
-      safe-stable-stringify: 3.0.1
-      toad-cache: 3.7.4
-    optionalDependencies:
-      '@bugsnag/node': 9.1.0
-      '@opentelemetry/api': 1.10.0
-      dd-trace: 6.13.0
 
   '@lokalise/observability@1.2.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)':
     dependencies:
@@ -6190,7 +6163,7 @@ snapshots:
   '@message-queue-toolkit/amqp@27.0.0(@bugsnag/node@9.1.0)(@message-queue-toolkit/core@29.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7))(@message-queue-toolkit/schemas@8.1.0(zod@4.6.7))(@opentelemetry/api@1.10.0)(amqplib@2.4.3)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7)':
     dependencies:
       '@lokalise/errors': 2.2.0(zod@4.6.7)
-      '@lokalise/observability': 1.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)
+      '@lokalise/observability': 1.2.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)
       '@lokalise/universal-ts-utils': 4.12.0
       '@message-queue-toolkit/core': 29.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7)
       '@message-queue-toolkit/schemas': 8.1.0(zod@4.6.7)
@@ -6205,7 +6178,7 @@ snapshots:
   '@message-queue-toolkit/core@29.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7)':
     dependencies:
       '@lokalise/errors': 2.2.0(zod@4.6.7)
-      '@lokalise/observability': 1.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)
+      '@lokalise/observability': 1.2.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)
       '@lokalise/universal-ts-utils': 4.12.0
       '@message-queue-toolkit/schemas': 8.1.0(zod@4.6.7)
       dot-prop: 10.2.0
@@ -6236,7 +6209,7 @@ snapshots:
       '@aws-sdk/client-sqs': 3.1188.0
       '@aws-sdk/client-sts': 3.1188.0
       '@lokalise/errors': 2.2.0(zod@4.6.7)
-      '@lokalise/observability': 1.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)
+      '@lokalise/observability': 1.2.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)
       '@lokalise/universal-ts-utils': 4.12.0
       '@message-queue-toolkit/core': 29.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7)
       '@message-queue-toolkit/schemas': 8.1.0(zod@4.6.7)
@@ -6254,7 +6227,7 @@ snapshots:
     dependencies:
       '@aws-sdk/client-sqs': 3.1188.0
       '@lokalise/errors': 2.2.0(zod@4.6.7)
-      '@lokalise/observability': 1.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)
+      '@lokalise/observability': 1.2.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)
       '@lokalise/universal-ts-utils': 4.12.0
       '@message-queue-toolkit/core': 29.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7)
       sqs-consumer: 15.0.5(@aws-sdk/client-sqs@3.1188.0)(supports-color@7.2.0)
