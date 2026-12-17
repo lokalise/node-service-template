@@ -76,7 +76,7 @@
     "@lokalise/observability": "^1.2.0",
     "@lokalise/opentelemetry-fastify-bootstrap": "^4.1.4",
     "@lokalise/pyroscope-profiling": "^1.1.1",
-    "@lokalise/universal-ts-utils": "^4.12.0",
+    "@lokalise/universal-ts-utils": "^4.13.0",
     "@lokalise/zod-extras": "^3.0.2",
     "@message-queue-toolkit/amqp": "^27.0.0",
     "@message-queue-toolkit/core": "^29.0.0",
