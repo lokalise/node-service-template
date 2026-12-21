@@ -72,10 +72,10 @@ See [getUserImportJobs.ts](../scripts/cmd/getUserImportJobs.ts) for a real comma
 
 Exit codes:
 
-| Code | Meaning                                                       |
-| ---- | ------------------------------------------------------------- |
-| `0`  | Command completed without throwing                            |
-| `1`  | App failed to boot, arguments were invalid, or handler threw  |
+| Code | Meaning                                                      |
+| ---- | ------------------------------------------------------------ |
+| `0`  | Command completed without throwing                           |
+| `1`  | App failed to boot, arguments were invalid, or handler threw |
 
 The arguments schema is optional — commands that take no arguments can call `cliCommandWrapper(name, command)` and receive `args: undefined`.
 
@@ -85,12 +85,12 @@ The arguments schema is optional — commands that take no arguments can call `c
 
 Supported field types on the flag-defining object:
 
-| Schema field                                 | CLI behavior                                                  | Example                          |
-| -------------------------------------------- | ------------------------------------------------------------- | -------------------------------- |
-| `z.string()`, `z.enum([...])`, `z.guid()`, … | string flag                                                    | `--queue=active`                 |
-| `z.boolean()`                                | boolean flag (present → `true`)                                | `--dryRun`                       |
-| `z.array(<element>)`                         | repeatable flag                                                | `--id=a --id=b` → `['a', 'b']`   |
-| `.optional()` / `.nullable()` wrappers       | unwrapped transparently, both on fields and on array elements  | omitting the flag → `undefined`  |
+| Schema field                                 | CLI behavior                                                  | Example                         |
+| -------------------------------------------- | ------------------------------------------------------------- | ------------------------------- |
+| `z.string()`, `z.enum([...])`, `z.guid()`, … | string flag                                                   | `--queue=active`                |
+| `z.boolean()`                                | boolean flag (present → `true`)                               | `--dryRun`                      |
+| `z.array(<element>)`                         | repeatable flag                                               | `--id=a --id=b` → `['a', 'b']`  |
+| `.optional()` / `.nullable()` wrappers       | unwrapped transparently, both on fields and on array elements | omitting the flag → `undefined` |
 
 Notes:
 

@@ -10,7 +10,7 @@ services:
   postgres:
     image: ${PERF_POSTGRES_IMAGE:-postgres:18.4}
     ports:
-      - '127.0.0.1:${PERF_POSTGRES_PORT:-5452}:5432'
+      - "127.0.0.1:${PERF_POSTGRES_PORT:-5452}:5432"
     # tmpfs, not a volume: the dataset is recreated on every run, so durability buys nothing
     # and fsync costs measurable latency in exactly the writes a journey is timing.
     tmpfs:
@@ -24,20 +24,20 @@ services:
       PGDATA: /var/lib/postgresql/data/pgdata
     command:
       - postgres
-      - '-c'
-      - 'max_connections=300'
-      - '-c'
-      - 'full_page_writes=off'
-      - '-c'
-      - 'fsync=off'
-      - '-c'
-      - 'synchronous_commit=off'
+      - "-c"
+      - "max_connections=300"
+      - "-c"
+      - "full_page_writes=off"
+      - "-c"
+      - "fsync=off"
+      - "-c"
+      - "synchronous_commit=off"
       # What lets a run say how many statements a journey cost. The extension itself is
       # created by postgres-init.sh; preloading is the half that needs a restart.
-      - '-c'
-      - 'shared_preload_libraries=pg_stat_statements'
+      - "-c"
+      - "shared_preload_libraries=pg_stat_statements"
     healthcheck:
-      test: ['CMD-SHELL', 'pg_isready -U "$$POSTGRES_USER" -d "$$POSTGRES_DB"']
+      test: ["CMD-SHELL", 'pg_isready -U "$$POSTGRES_USER" -d "$$POSTGRES_DB"']
       interval: 2s
       timeout: 5s
       retries: 30
@@ -46,13 +46,13 @@ services:
     image: ${PERF_REDIS_IMAGE:-redis:7.4.5-alpine}
     command: redis-server --requirepass sOmE_sEcUrE_pAsS
     ports:
-      - '127.0.0.1:${PERF_REDIS_PORT:-6380}:6379'
+      - "127.0.0.1:${PERF_REDIS_PORT:-6380}:6379"
     # The image declares /data as a volume, so without this every run would leave an
     # anonymous volume behind. Nothing here outlives a run.
     tmpfs:
       - /data
     healthcheck:
-      test: ['CMD-SHELL', 'redis-cli -a sOmE_sEcUrE_pAsS ping | grep PONG']
+      test: ["CMD-SHELL", "redis-cli -a sOmE_sEcUrE_pAsS ping | grep PONG"]
       interval: 2s
       timeout: 5s
       retries: 15
@@ -60,11 +60,11 @@ services:
   rabbitmq:
     image: ${PERF_RABBITMQ_IMAGE:-rabbitmq:3.13.7-alpine}
     ports:
-      - '127.0.0.1:${PERF_RABBITMQ_PORT:-5673}:5672'
+      - "127.0.0.1:${PERF_RABBITMQ_PORT:-5673}:5672"
     tmpfs:
       - /var/lib/rabbitmq
     healthcheck:
-      test: ['CMD-SHELL', 'rabbitmq-diagnostics check_port_connectivity || exit 1']
+      test: ["CMD-SHELL", "rabbitmq-diagnostics check_port_connectivity || exit 1"]
       interval: 5s
       timeout: 10s
       retries: 15
@@ -75,7 +75,7 @@ services:
   fauxqs:
     image: ${PERF_FAUXQS_IMAGE:-kibertoad/fauxqs:2.12.0}
     ports:
-      - '127.0.0.1:${PERF_FAUXQS_PORT:-4568}:4566'
+      - "127.0.0.1:${PERF_FAUXQS_PORT:-4568}:4566"
     environment:
       FAUXQS_DEFAULT_REGION: eu-central-1
       FAUXQS_INIT: /app/init.json
@@ -98,7 +98,7 @@ services:
     profiles:
       - profiling
     ports:
-      - '127.0.0.1:${PERF_PYROSCOPE_PORT:-4041}:4040'
+      - "127.0.0.1:${PERF_PYROSCOPE_PORT:-4041}:4040"
     volumes:
       - pyroscope-data:/data
 

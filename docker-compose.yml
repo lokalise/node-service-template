@@ -2,9 +2,9 @@ services:
   postgres:
     image: postgres:18.4
     # see https://www.postgresql.org/docs/current/non-durability.html
-    command: '-c full_page_writes=off -c fsync=off -c synchronous_commit=off'
+    command: "-c full_page_writes=off -c fsync=off -c synchronous_commit=off"
     ports:
-      - '5432:5432'
+      - "5432:5432"
     environment:
       - POSTGRES_USER=serviceuser
       - POSTGRES_PASSWORD=pass
@@ -12,8 +12,8 @@ services:
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -h localhost -p 5432"]
       interval: 1s # run the check every 2 seconds
-      timeout: 5s  # fail the check if it takes longer than 5 seconds
-      retries: 10   # require 10 consecutive failures before marking unhealthy
+      timeout: 5s # fail the check if it takes longer than 5 seconds
+      retries: 10 # require 10 consecutive failures before marking unhealthy
     volumes:
       - ./scripts/db/init-dbs.sh:/docker-entrypoint-initdb.d/init-dbs.sh
 
@@ -48,7 +48,7 @@ services:
   fauxqs:
     image: kibertoad/fauxqs:latest
     ports:
-      - '4566:4566'
+      - "4566:4566"
     environment:
       # Same as AWS_REGION, so the service finds the resources seeded from init.json
       FAUXQS_DEFAULT_REGION: eu-central-1

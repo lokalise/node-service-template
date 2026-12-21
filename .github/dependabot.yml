@@ -1,63 +1,63 @@
 version: 2
 updates:
-  - package-ecosystem: 'github-actions'
-    directory: '/'
+  - package-ecosystem: "github-actions"
+    directory: "/"
     schedule:
-      interval: 'monthly'
+      interval: "monthly"
       # Open PRs inside the automerge window (see ci.yml) so they are not skipped.
-      time: '10:00'
-      timezone: 'Europe/Berlin'
+      time: "10:00"
+      timezone: "Europe/Berlin"
     open-pull-requests-limit: 10
     cooldown:
       default-days: 7
 
-  - package-ecosystem: 'npm'
+  - package-ecosystem: "npm"
     directories:
-      - '/'
-      - '/packages/*'
+      - "/"
+      - "/packages/*"
     schedule:
-      interval: 'weekly'
+      interval: "weekly"
       # Open PRs inside the automerge window (see ci.yml) so they are not skipped.
-      time: '10:00'
-      timezone: 'Europe/Berlin'
+      time: "10:00"
+      timezone: "Europe/Berlin"
     open-pull-requests-limit: 10
     cooldown:
       default-days: 7
     groups:
       types:
         patterns:
-          - '@types/*'
+          - "@types/*"
       vitest:
         patterns:
-          - 'vitest'
-          - '@vitest/*'
+          - "vitest"
+          - "@vitest/*"
       typescript:
         patterns:
-          - 'typescript'
+          - "typescript"
       fastify:
         patterns:
-          - '@fastify/*'
-          - 'fastify'
-          - 'fastify-*'
+          - "@fastify/*"
+          - "fastify"
+          - "fastify-*"
       message-queue-toolkit:
         patterns:
-          - '@message-queue-toolkit/*'
+          - "@message-queue-toolkit/*"
       drizzle:
         patterns:
-          - 'drizzle-*'
+          - "drizzle-*"
       awilix:
         patterns:
-          - 'awilix'
-          - 'awilix-*'
+          - "awilix"
+          - "awilix-*"
       aws:
         patterns:
-          - '@aws-sdk/*'
+          - "@aws-sdk/*"
       rollup:
         patterns:
-          - '@rollup/*'
+          - "@rollup/*"
       esbuild:
         patterns:
-          - '@esbuild/*'
+          - "@esbuild/*"
       biomejs:
         patterns:
-          - '@biomejs/*'
+          - "@biomejs/*"

@@ -10,10 +10,7 @@ contracts without pulling in the service itself.
 ## Usage
 
 ```ts
-import {
-  postCreateUserContract,
-  USER_SCHEMA,
-} from '@node-service-template/api-contracts'
+import { postCreateUserContract, USER_SCHEMA } from '@node-service-template/api-contracts'
 ```
 
 ## Scripts
