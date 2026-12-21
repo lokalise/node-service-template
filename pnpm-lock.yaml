@@ -253,7 +253,7 @@ importers:
         version: 3.0.2
       '@message-queue-toolkit/amqp':
         specifier: ^27.0.0
-        version: 27.0.0(@bugsnag/node@9.1.0)(@message-queue-toolkit/core@29.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7))(@message-queue-toolkit/schemas@8.1.0(zod@4.6.7))(@opentelemetry/api@1.10.0)(amqplib@2.4.3)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7)
+        version: 27.0.0(@bugsnag/node@9.1.0)(@message-queue-toolkit/core@29.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7))(@message-queue-toolkit/schemas@8.1.0(zod@4.6.7))(@opentelemetry/api@1.10.0)(amqplib@2.4.4)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7)
       '@message-queue-toolkit/core':
         specifier: ^29.0.0
         version: 29.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7)
@@ -288,8 +288,8 @@ importers:
         specifier: ^0.16.1
         version: 0.16.1
       amqplib:
-        specifier: ^2.4.3
-        version: 2.4.3
+        specifier: ^2.4.4
+        version: 2.4.4
       awilix:
         specifier: ^14.0.2
         version: 14.0.2
@@ -3100,8 +3100,8 @@ packages:
   ajv@8.20.0:
     resolution: {integrity: sha512-Thbli+OlOj+iMPYFBVBfJ3OmCAnaSyNn4M1vz9T6Gka5Jt9ba/HIR56joy65tY6kx/FCF5VXNB819Y7/GUrBGA==}
 
-  amqplib@2.4.3:
-    resolution: {integrity: sha512-WWdpwphKYa2UxVYXqN1QjBdgs5j7pcGPmmLqz+wcvyRdp7bsM+SWP17wMFvYepziVseGLutYsvlV7tnjg/9W0Q==}
+  amqplib@2.4.4:
+    resolution: {integrity: sha512-IY11nvnVG1rGFqWt6Wb6HST5DjEF0lkstjqonhyfVFn4ASsQwcAqPUdgP0lpCxHRYU8w+BaVz8ZCqkxrhrnI4Q==}
     engines: {node: '>=18'}
 
   ansi-regex@5.0.1:
@@ -6168,14 +6168,14 @@ snapshots:
 
   '@lukeed/ms@2.0.2': {}
 
-  '@message-queue-toolkit/amqp@27.0.0(@bugsnag/node@9.1.0)(@message-queue-toolkit/core@29.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7))(@message-queue-toolkit/schemas@8.1.0(zod@4.6.7))(@opentelemetry/api@1.10.0)(amqplib@2.4.3)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7)':
+  '@message-queue-toolkit/amqp@27.0.0(@bugsnag/node@9.1.0)(@message-queue-toolkit/core@29.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7))(@message-queue-toolkit/schemas@8.1.0(zod@4.6.7))(@opentelemetry/api@1.10.0)(amqplib@2.4.4)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7)':
     dependencies:
       '@lokalise/errors': 2.2.0(zod@4.6.7)
       '@lokalise/observability': 1.2.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)
       '@lokalise/universal-ts-utils': 4.13.0
       '@message-queue-toolkit/core': 29.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7)
       '@message-queue-toolkit/schemas': 8.1.0(zod@4.6.7)
-      amqplib: 2.4.3
+      amqplib: 2.4.4
       zod: 4.6.7
     transitivePeerDependencies:
       - '@bugsnag/node'
@@ -8301,7 +8301,7 @@ snapshots:
       json-schema-traverse: 1.0.0
       require-from-string: 2.0.2
 
-  amqplib@2.4.3: {}
+  amqplib@2.4.4: {}
 
   ansi-regex@5.0.1: {}
 
