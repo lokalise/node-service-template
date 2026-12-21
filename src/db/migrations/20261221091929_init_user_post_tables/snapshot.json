@@ -2,7 +2,7 @@
   "type": "base",
   "version": "10",
   "dialect": "postgres",
-  "id": "4a8f3238-87cc-4b5f-ad9c-5071375bb015",
+  "id": "e7c5dc10-c023-4a6b-975d-14a143335a86",
   "prevIds": ["00000000-0000-0000-0000-000000000000"],
   "footprints": [
     {
@@ -38,8 +38,7 @@
         "n|rel|user.profile",
         "n|type|user.profile",
         "n|rel|user.profile_pkey",
-        "n|rel|user.profile_email_unique",
-        "n|rel|user.profile_user_id_unique"
+        "n|rel|user.profile_user_id_key"
       ],
       "reads": ["n|sch|user"]
     },
@@ -52,8 +51,7 @@
         "e|tbl|user.user",
         "n|rel|user.user",
         "n|type|user.user",
-        "n|rel|user.user_pkey",
-        "n|rel|user.user_email_unique"
+        "n|rel|user.user_pkey"
       ],
       "reads": ["n|sch|user"]
     },
@@ -67,6 +65,50 @@
         "n|rel|post.author_id_idx"
       ],
       "reads": ["n|tbl|post.post", "n|sch|post", "n|col|post.post.author_id"]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": ["index", "user", "profile", "profile_email_unique"],
+      "writes": [
+        "s|idx|user.profile_email_unique",
+        "n|idx|user.profile_email_unique",
+        "e|idx|user.profile_email_unique",
+        "n|rel|user.profile_email_unique"
+      ],
+      "reads": ["n|tbl|user.profile", "n|sch|user", "n|col|user.profile.email"]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": ["index", "user", "profile", "profile_user_id_idx"],
+      "writes": [
+        "s|idx|user.profile_user_id_idx",
+        "n|idx|user.profile_user_id_idx",
+        "e|idx|user.profile_user_id_idx",
+        "n|rel|user.profile_user_id_idx"
+      ],
+      "reads": ["n|tbl|user.profile", "n|sch|user", "n|col|user.profile.user_id"]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": ["index", "user", "user", "user_email_unique"],
+      "writes": [
+        "s|idx|user.user_email_unique",
+        "n|idx|user.user_email_unique",
+        "e|idx|user.user_email_unique",
+        "n|rel|user.user_email_unique"
+      ],
+      "reads": ["n|tbl|user.user", "n|sch|user", "n|col|user.user.email"]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": ["index", "user", "user", "user_name_idx"],
+      "writes": [
+        "s|idx|user.user_name_idx",
+        "n|idx|user.user_name_idx",
+        "e|idx|user.user_name_idx",
+        "n|rel|user.user_name_idx"
+      ],
+      "reads": ["n|tbl|user.user", "n|sch|user", "n|col|user.user.name"]
     }
   ],
   "ddl": [
@@ -104,7 +146,7 @@
       "typeSchema": null,
       "notNull": true,
       "dimensions": 0,
-      "default": "gen_random_uuid()",
+      "default": null,
       "generated": null,
       "identity": null,
       "entityType": "columns"
@@ -195,7 +237,7 @@
       "typeSchema": null,
       "notNull": true,
       "dimensions": 0,
-      "default": "gen_random_uuid()",
+      "default": null,
       "generated": null,
       "identity": null,
       "entityType": "columns"
@@ -260,7 +302,7 @@
       "typeSchema": null,
       "notNull": true,
       "dimensions": 0,
-      "default": "gen_random_uuid()",
+      "default": null,
       "generated": null,
       "identity": null,
       "entityType": "columns"
@@ -338,6 +380,86 @@
       "entityType": "indexes"
     },
     {
+      "schema": "user",
+      "table": "profile",
+      "name": "profile_email_unique",
+      "nameExplicit": true,
+      "columns": [
+        {
+          "value": "email",
+          "isExpression": false,
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null
+        }
+      ],
+      "isUnique": true,
+      "where": null,
+      "with": "",
+      "method": "btree",
+      "entityType": "indexes"
+    },
+    {
+      "schema": "user",
+      "table": "profile",
+      "name": "profile_user_id_idx",
+      "nameExplicit": true,
+      "columns": [
+        {
+          "value": "user_id",
+          "isExpression": false,
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null
+        }
+      ],
+      "isUnique": false,
+      "where": null,
+      "with": "",
+      "method": "btree",
+      "entityType": "indexes"
+    },
+    {
+      "schema": "user",
+      "table": "user",
+      "name": "user_email_unique",
+      "nameExplicit": true,
+      "columns": [
+        {
+          "value": "email",
+          "isExpression": false,
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null
+        }
+      ],
+      "isUnique": true,
+      "where": null,
+      "with": "",
+      "method": "btree",
+      "entityType": "indexes"
+    },
+    {
+      "schema": "user",
+      "table": "user",
+      "name": "user_name_idx",
+      "nameExplicit": true,
+      "columns": [
+        {
+          "value": "name",
+          "isExpression": false,
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null
+        }
+      ],
+      "isUnique": false,
+      "where": null,
+      "with": "",
+      "method": "btree",
+      "entityType": "indexes"
+    },
+    {
       "schema": "post",
       "table": "post",
       "name": "post_pkey",
@@ -364,27 +486,9 @@
     {
       "schema": "user",
       "table": "profile",
-      "name": "profile_email_unique",
-      "nameExplicit": false,
-      "columns": ["email"],
-      "nullsNotDistinct": false,
-      "entityType": "uniques"
-    },
-    {
-      "schema": "user",
-      "table": "profile",
-      "name": "profile_user_id_unique",
+      "name": "profile_user_id_key",
       "nameExplicit": false,
       "columns": ["user_id"],
-      "nullsNotDistinct": false,
-      "entityType": "uniques"
-    },
-    {
-      "schema": "user",
-      "table": "user",
-      "name": "user_email_unique",
-      "nameExplicit": false,
-      "columns": ["email"],
       "nullsNotDistinct": false,
       "entityType": "uniques"
     }
