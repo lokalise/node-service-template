@@ -171,17 +171,17 @@ importers:
   .:
     dependencies:
       '@aws-sdk/client-sns':
-        specifier: ^3.1188.0
-        version: 3.1188.0
+        specifier: ^3.1189.0
+        version: 3.1189.0
       '@aws-sdk/client-sqs':
-        specifier: ^3.1188.0
-        version: 3.1188.0
+        specifier: ^3.1189.0
+        version: 3.1189.0
       '@aws-sdk/client-sts':
-        specifier: ^3.1188.0
-        version: 3.1188.0
+        specifier: ^3.1189.0
+        version: 3.1189.0
       '@aws-sdk/credential-providers':
-        specifier: ^3.1188.0
-        version: 3.1188.0
+        specifier: ^3.1189.0
+        version: 3.1189.0
       '@bugsnag/node':
         specifier: ^9.1.0
         version: 9.1.0
@@ -214,7 +214,7 @@ importers:
         version: 9.0.2(zod@4.6.7)
       '@lokalise/aws-config':
         specifier: ^12.0.0
-        version: 12.0.0(ec67312f0fa28fae2bc6f12c72741735)
+        version: 12.0.0(2f214a2b61706d1cce5c21b7f81737dd)
       '@lokalise/backend-http-client':
         specifier: ^14.0.0
         version: 14.0.0(@lokalise/api-contracts@9.0.2(zod@4.6.7))(zod@4.6.7)
@@ -265,10 +265,10 @@ importers:
         version: 8.1.0(zod@4.6.7)
       '@message-queue-toolkit/sns':
         specifier: ^29.0.0
-        version: 29.0.0(@aws-sdk/client-sns@3.1188.0)(@aws-sdk/client-sqs@3.1188.0)(@aws-sdk/client-sts@3.1188.0)(@bugsnag/node@9.1.0)(@message-queue-toolkit/core@29.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7))(@message-queue-toolkit/schemas@8.1.0(zod@4.6.7))(@message-queue-toolkit/sqs@29.0.0(@aws-sdk/client-sqs@3.1188.0)(@bugsnag/node@9.1.0)(@message-queue-toolkit/core@29.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7))(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(supports-color@7.2.0)(zod@4.6.7))(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(supports-color@7.2.0)(zod@4.6.7)
+        version: 29.0.0(@aws-sdk/client-sns@3.1189.0)(@aws-sdk/client-sqs@3.1189.0)(@aws-sdk/client-sts@3.1189.0)(@bugsnag/node@9.1.0)(@message-queue-toolkit/core@29.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7))(@message-queue-toolkit/schemas@8.1.0(zod@4.6.7))(@message-queue-toolkit/sqs@29.0.0(@aws-sdk/client-sqs@3.1189.0)(@bugsnag/node@9.1.0)(@message-queue-toolkit/core@29.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7))(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(supports-color@7.2.0)(zod@4.6.7))(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(supports-color@7.2.0)(zod@4.6.7)
       '@message-queue-toolkit/sqs':
         specifier: ^29.0.0
-        version: 29.0.0(@aws-sdk/client-sqs@3.1188.0)(@bugsnag/node@9.1.0)(@message-queue-toolkit/core@29.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7))(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(supports-color@7.2.0)(zod@4.6.7)
+        version: 29.0.0(@aws-sdk/client-sqs@3.1189.0)(@bugsnag/node@9.1.0)(@message-queue-toolkit/core@29.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7))(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(supports-color@7.2.0)(zod@4.6.7)
       '@node-service-template/api-contracts':
         specifier: workspace:*
         version: link:packages/api-contracts
@@ -480,16 +480,16 @@ packages:
     resolution: {integrity: sha512-tv7KzK7PY7GqBwA6nzAVAsazIY/tAagDjlqvmCwlIYpH2SMfUuD6pJklg++LGcMaNy5p0VMvz+F+/es1BpoyRw==}
     engines: {node: '>=20.0.0'}
 
-  '@aws-sdk/client-sns@3.1188.0':
-    resolution: {integrity: sha512-K3fQieQNpVvfF3m14HnE4Dq/24W3rE/tDzrZQCwPr7GEjoV6TNt6JAq3MOn++iTucwbWCYBnJi7+dsyfcAbEbg==}
+  '@aws-sdk/client-sns@3.1189.0':
+    resolution: {integrity: sha512-vMTpfiJx7qXhNqs9iHb8Q5NSfuZ5vYojM1fO/XHeD2nu+LzT3wJ4nvYfAbZmL+HDgWMvcfQl6Aq73HxlZWoGEg==}
     engines: {node: '>=20.0.0'}
 
-  '@aws-sdk/client-sqs@3.1188.0':
-    resolution: {integrity: sha512-O6JWmtCo17Vp3LY92HlNkxLLSVVWCKZKikBQcTm8LSv+sZuFtazyKddn5f9rTFrL2NdJu7sOFkdgclorggBOWQ==}
+  '@aws-sdk/client-sqs@3.1189.0':
+    resolution: {integrity: sha512-SI6fuemD17P7EoTuEG2AcY2n/GFT3NtrKshIrxHSQ6J3v0346qyMynFnWHzFKCrQQClE2zm4TiQjxxasGuPlqw==}
     engines: {node: '>=20.0.0'}
 
-  '@aws-sdk/client-sts@3.1188.0':
-    resolution: {integrity: sha512-0e7cyReEj3ykV71j2EebR2Duf1J5mzucZsmRe3TXEYsJV4wGPRzrgZh5XO3vJf9aqfBamgVoCvdmDvy/JtQpZA==}
+  '@aws-sdk/client-sts@3.1189.0':
+    resolution: {integrity: sha512-OGoTD+vLlbpcMqciqKsCMVE9ayOfTa6/ST51N0bApe69KS8ZCumwVcJOV7sKdnQlBE3TGmLIcxyFRlBC5flpfQ==}
     engines: {node: '>=20.0.0'}
 
   '@aws-sdk/core@3.981.2':
@@ -568,8 +568,8 @@ packages:
     resolution: {integrity: sha512-iuwN8CQOZ5NwhcY+/1kiYQc62yo6ROgLnYQIh9/fn221mXionBzDnAT67AK2F3kG4tFLxL7cvhS1OoLKUUP/8A==}
     engines: {node: '>=20.0.0'}
 
-  '@aws-sdk/credential-providers@3.1188.0':
-    resolution: {integrity: sha512-eGs+4NoNJu44mRkykDBgKj4VjY/SFtWUSsOH/PzBS3xmUVErcXRuCyckiyebCqyHiY7y7Otd6x4joTAhzn811A==}
+  '@aws-sdk/credential-providers@3.1189.0':
+    resolution: {integrity: sha512-BrsBb3jKTPx29XzEoa37Wi62srE1/z5NOTTl97eyc6DJL+ADTQ67yy4x9823KsxXYheQHKH3xfVwa/fQLatQ4A==}
     engines: {node: '>=20.0.0'}
 
   '@aws-sdk/middleware-sdk-s3@3.972.79':
@@ -5179,7 +5179,7 @@ snapshots:
       '@smithy/types': 4.20.0
       tslib: 2.9.1
 
-  '@aws-sdk/client-sns@3.1188.0':
+  '@aws-sdk/client-sns@3.1189.0':
     dependencies:
       '@aws-sdk/core': 3.981.4
       '@aws-sdk/credential-provider-node': 3.972.102
@@ -5190,7 +5190,7 @@ snapshots:
       '@smithy/types': 4.21.0
       tslib: 2.9.1
 
-  '@aws-sdk/client-sqs@3.1188.0':
+  '@aws-sdk/client-sqs@3.1189.0':
     dependencies:
       '@aws-sdk/core': 3.981.4
       '@aws-sdk/credential-provider-node': 3.972.102
@@ -5202,7 +5202,7 @@ snapshots:
       '@smithy/types': 4.21.0
       tslib: 2.9.1
 
-  '@aws-sdk/client-sts@3.1188.0':
+  '@aws-sdk/client-sts@3.1189.0':
     dependencies:
       '@aws-sdk/core': 3.981.4
       '@aws-sdk/credential-provider-node': 3.972.102
@@ -5412,7 +5412,7 @@ snapshots:
       '@smithy/types': 4.21.0
       tslib: 2.9.1
 
-  '@aws-sdk/credential-providers@3.1188.0':
+  '@aws-sdk/credential-providers@3.1189.0':
     dependencies:
       '@aws-sdk/core': 3.981.4
       '@aws-sdk/credential-provider-cognito-identity': 3.972.87
@@ -5986,17 +5986,17 @@ snapshots:
     dependencies:
       zod: 4.6.7
 
-  '@lokalise/aws-config@12.0.0(ec67312f0fa28fae2bc6f12c72741735)':
+  '@lokalise/aws-config@12.0.0(2f214a2b61706d1cce5c21b7f81737dd)':
     dependencies:
-      '@aws-sdk/client-sns': 3.1188.0
-      '@aws-sdk/client-sqs': 3.1188.0
-      '@aws-sdk/credential-providers': 3.1188.0
+      '@aws-sdk/client-sns': 3.1189.0
+      '@aws-sdk/client-sqs': 3.1189.0
+      '@aws-sdk/credential-providers': 3.1189.0
       '@lokalise/fastify-extras': 39.0.0(034b71c1aa38e0ba40090a162886ed11)
       '@lokalise/observability': 1.2.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)
       '@lokalise/universal-ts-utils': 4.13.0
       '@message-queue-toolkit/core': 29.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7)
-      '@message-queue-toolkit/sns': 29.0.0(@aws-sdk/client-sns@3.1188.0)(@aws-sdk/client-sqs@3.1188.0)(@aws-sdk/client-sts@3.1188.0)(@bugsnag/node@9.1.0)(@message-queue-toolkit/core@29.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7))(@message-queue-toolkit/schemas@8.1.0(zod@4.6.7))(@message-queue-toolkit/sqs@29.0.0(@aws-sdk/client-sqs@3.1188.0)(@bugsnag/node@9.1.0)(@message-queue-toolkit/core@29.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7))(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(supports-color@7.2.0)(zod@4.6.7))(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(supports-color@7.2.0)(zod@4.6.7)
-      '@message-queue-toolkit/sqs': 29.0.0(@aws-sdk/client-sqs@3.1188.0)(@bugsnag/node@9.1.0)(@message-queue-toolkit/core@29.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7))(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(supports-color@7.2.0)(zod@4.6.7)
+      '@message-queue-toolkit/sns': 29.0.0(@aws-sdk/client-sns@3.1189.0)(@aws-sdk/client-sqs@3.1189.0)(@aws-sdk/client-sts@3.1189.0)(@bugsnag/node@9.1.0)(@message-queue-toolkit/core@29.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7))(@message-queue-toolkit/schemas@8.1.0(zod@4.6.7))(@message-queue-toolkit/sqs@29.0.0(@aws-sdk/client-sqs@3.1189.0)(@bugsnag/node@9.1.0)(@message-queue-toolkit/core@29.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7))(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(supports-color@7.2.0)(zod@4.6.7))(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(supports-color@7.2.0)(zod@4.6.7)
+      '@message-queue-toolkit/sqs': 29.0.0(@aws-sdk/client-sqs@3.1189.0)(@bugsnag/node@9.1.0)(@message-queue-toolkit/core@29.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7))(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(supports-color@7.2.0)(zod@4.6.7)
       envase: 2.1.0
       zod: 4.6.7
     transitivePeerDependencies:
@@ -6211,18 +6211,18 @@ snapshots:
     dependencies:
       zod: 4.6.7
 
-  '@message-queue-toolkit/sns@29.0.0(@aws-sdk/client-sns@3.1188.0)(@aws-sdk/client-sqs@3.1188.0)(@aws-sdk/client-sts@3.1188.0)(@bugsnag/node@9.1.0)(@message-queue-toolkit/core@29.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7))(@message-queue-toolkit/schemas@8.1.0(zod@4.6.7))(@message-queue-toolkit/sqs@29.0.0(@aws-sdk/client-sqs@3.1188.0)(@bugsnag/node@9.1.0)(@message-queue-toolkit/core@29.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7))(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(supports-color@7.2.0)(zod@4.6.7))(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(supports-color@7.2.0)(zod@4.6.7)':
+  '@message-queue-toolkit/sns@29.0.0(@aws-sdk/client-sns@3.1189.0)(@aws-sdk/client-sqs@3.1189.0)(@aws-sdk/client-sts@3.1189.0)(@bugsnag/node@9.1.0)(@message-queue-toolkit/core@29.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7))(@message-queue-toolkit/schemas@8.1.0(zod@4.6.7))(@message-queue-toolkit/sqs@29.0.0(@aws-sdk/client-sqs@3.1189.0)(@bugsnag/node@9.1.0)(@message-queue-toolkit/core@29.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7))(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(supports-color@7.2.0)(zod@4.6.7))(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(supports-color@7.2.0)(zod@4.6.7)':
     dependencies:
-      '@aws-sdk/client-sns': 3.1188.0
-      '@aws-sdk/client-sqs': 3.1188.0
-      '@aws-sdk/client-sts': 3.1188.0
+      '@aws-sdk/client-sns': 3.1189.0
+      '@aws-sdk/client-sqs': 3.1189.0
+      '@aws-sdk/client-sts': 3.1189.0
       '@lokalise/errors': 2.2.0(zod@4.6.7)
       '@lokalise/observability': 1.2.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)
       '@lokalise/universal-ts-utils': 4.13.0
       '@message-queue-toolkit/core': 29.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7)
       '@message-queue-toolkit/schemas': 8.1.0(zod@4.6.7)
-      '@message-queue-toolkit/sqs': 29.0.0(@aws-sdk/client-sqs@3.1188.0)(@bugsnag/node@9.1.0)(@message-queue-toolkit/core@29.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7))(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(supports-color@7.2.0)(zod@4.6.7)
-      sqs-consumer: 15.0.5(@aws-sdk/client-sqs@3.1188.0)(supports-color@7.2.0)
+      '@message-queue-toolkit/sqs': 29.0.0(@aws-sdk/client-sqs@3.1189.0)(@bugsnag/node@9.1.0)(@message-queue-toolkit/core@29.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7))(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(supports-color@7.2.0)(zod@4.6.7)
+      sqs-consumer: 15.0.5(@aws-sdk/client-sqs@3.1189.0)(supports-color@7.2.0)
       zod: 4.6.7
     transitivePeerDependencies:
       - '@bugsnag/node'
@@ -6231,14 +6231,14 @@ snapshots:
       - pino
       - supports-color
 
-  '@message-queue-toolkit/sqs@29.0.0(@aws-sdk/client-sqs@3.1188.0)(@bugsnag/node@9.1.0)(@message-queue-toolkit/core@29.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7))(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(supports-color@7.2.0)(zod@4.6.7)':
+  '@message-queue-toolkit/sqs@29.0.0(@aws-sdk/client-sqs@3.1189.0)(@bugsnag/node@9.1.0)(@message-queue-toolkit/core@29.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7))(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(supports-color@7.2.0)(zod@4.6.7)':
     dependencies:
-      '@aws-sdk/client-sqs': 3.1188.0
+      '@aws-sdk/client-sqs': 3.1189.0
       '@lokalise/errors': 2.2.0(zod@4.6.7)
       '@lokalise/observability': 1.2.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)
       '@lokalise/universal-ts-utils': 4.13.0
       '@message-queue-toolkit/core': 29.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7)
-      sqs-consumer: 15.0.5(@aws-sdk/client-sqs@3.1188.0)(supports-color@7.2.0)
+      sqs-consumer: 15.0.5(@aws-sdk/client-sqs@3.1189.0)(supports-color@7.2.0)
       zod: 4.6.7
     transitivePeerDependencies:
       - '@bugsnag/node'
@@ -8881,8 +8881,8 @@ snapshots:
   fauxqs@2.15.0(typescript@7.0.2):
     dependencies:
       '@aws-sdk/client-s3': 3.1150.0
-      '@aws-sdk/client-sns': 3.1188.0
-      '@aws-sdk/client-sqs': 3.1188.0
+      '@aws-sdk/client-sns': 3.1189.0
+      '@aws-sdk/client-sqs': 3.1189.0
       '@fastify/cors': 11.4.3
       '@smithy/node-http-handler': 4.14.2
       fastify: 5.12.8
@@ -9957,9 +9957,9 @@ snapshots:
 
   split2@4.2.0: {}
 
-  sqs-consumer@15.0.5(@aws-sdk/client-sqs@3.1188.0)(supports-color@7.2.0):
+  sqs-consumer@15.0.5(@aws-sdk/client-sqs@3.1189.0)(supports-color@7.2.0):
     dependencies:
-      '@aws-sdk/client-sqs': 3.1188.0
+      '@aws-sdk/client-sqs': 3.1189.0
       debug: 4.4.3(supports-color@7.2.0)
     transitivePeerDependencies:
       - supports-color
