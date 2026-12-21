@@ -95,12 +95,12 @@ contracts are published as a separate package. The service consumes them via
 `@node-service-template/api-contracts` (`workspace:*`), from the compiled `dist`, so these scripts
 build the contracts first:
 
-| Command | What it does |
-| --- | --- |
-| `pnpm run build` | Builds the contracts, then the service |
-| `pnpm run dev` | Builds the contracts, then starts the service in watch mode |
-| `pnpm run lint` | Builds the contracts, then lints the service and the contracts |
-| `pnpm run test` | Builds the contracts, then runs the tests |
+| Command            | What it does                                                                                                             |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------ |
+| `pnpm run build`   | Builds the contracts, then the service                                                                                   |
+| `pnpm run dev`     | Builds the contracts, then starts the service in watch mode                                                              |
+| `pnpm run lint`    | Builds the contracts, then lints the service and the contracts                                                           |
+| `pnpm run test`    | Builds the contracts, then runs the tests                                                                                |
 | `pnpm run test:ci` | Starts the Docker stack, applies test migrations, builds the contracts, runs the tests with coverage and stops the stack |
 
 ## Getting Started
@@ -131,13 +131,13 @@ build the contracts first:
    ```
 
    This starts PostgreSQL, Redis, RabbitMQ, and [fauxqs](https://github.com/kibertoad/fauxqs) (local SQS/SNS emulator).
-
    - Database is initialized via [scripts/db/init-dbs.sh](./scripts/db/init-dbs.sh).
    - SQS/SNS queues, topics, and subscriptions are seeded from [scripts/fauxqs-init.json](./scripts/fauxqs-init.json). The service only locates them, see [SNS/SQS resources](#snssqs-resources).
 
    In tests, fauxqs runs as an embedded library (no Docker required) and is seeded by [test/FauxqsHelper.ts](./test/FauxqsHelper.ts).
 
 6. Run migrations to synchronize your database schema with defined models:
+
    ```shell
    pnpm run db:apply-migrations
    ```
@@ -182,13 +182,13 @@ per mode, and a gitignored `.local` file on top of it for your own overrides. Th
 [src/infrastructure/config.ts](./src/infrastructure/config.ts) take the place of Vite's generic
 `.env`. There is no `.env` or `.env.local`, because Vite loads those in every mode, tests included.
 
-| File | Committed | Read by | Purpose |
-| --- | --- | --- | --- |
-| `.env.development` | yes | start, db and script commands | Local development values (localhost hosts, local credentials). Never read by tests or deployed environments. |
-| `.env.development.local` | no | start, db and script commands, on top of `.env.development` | Your secrets and personal overrides for local development. Optional. |
-| `.env.test` | yes | tests ([test/envSetupHook.ts](./test/envSetupHook.ts)), `test:migrate`, Docker healthcheck | Every variable the test suite runs with: test database, in-process fakes, vendors switched off. |
-| `.env.test.local` | no | tests and `test:migrate`, on top of `.env.test` | Your personal overrides for test runs, for example a database on another port. Optional. |
-| `.env.docker-test` | yes | [scripts/docker-healthcheck-test.sh](./scripts/docker-healthcheck-test.sh) | Overrides on top of `.env.test` for the container healthcheck. |
+| File                     | Committed | Read by                                                                                    | Purpose                                                                                                      |
+| ------------------------ | --------- | ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------ |
+| `.env.development`       | yes       | start, db and script commands                                                              | Local development values (localhost hosts, local credentials). Never read by tests or deployed environments. |
+| `.env.development.local` | no        | start, db and script commands, on top of `.env.development`                                | Your secrets and personal overrides for local development. Optional.                                         |
+| `.env.test`              | yes       | tests ([test/envSetupHook.ts](./test/envSetupHook.ts)), `test:migrate`, Docker healthcheck | Every variable the test suite runs with: test database, in-process fakes, vendors switched off.              |
+| `.env.test.local`        | no        | tests and `test:migrate`, on top of `.env.test`                                            | Your personal overrides for test runs, for example a database on another port. Optional.                     |
+| `.env.docker-test`       | yes       | [scripts/docker-healthcheck-test.sh](./scripts/docker-healthcheck-test.sh)                 | Overrides on top of `.env.test` for the container healthcheck.                                               |
 
 A variable that needs a value in every environment gets a schema default, set to the production
 value. A variable that has a sensible local value but must be set explicitly in deployed
@@ -326,17 +326,19 @@ You have multiple options to ease your development:
 
 #### Validate env var doc script
 
-- Script will get all environment variables used in [config.ts](./src/infrastructure/config.ts) and validate that 
-all are documented in [docs](./docs/environment-variables.md)
+- Script will get all environment variables used in [config.ts](./src/infrastructure/config.ts) and validate that
+  all are documented in [docs](./docs/environment-variables.md)
 
   ```shell
   node --run docs:validate
   ```
 On successful validation, the script will print a message to the console:
+
 ```
 ✅ All environment variables are documented!
 ```
 If any variable is not documented you will see a list of undocumented ones:
+
 ```
 ❌ Missing documentation for the following environment variables:
 - VARIABLE_NAME

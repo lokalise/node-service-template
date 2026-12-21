@@ -55,11 +55,11 @@ it proves the stack comes up and every journey works before you spend a minute o
 
 ## What it measures
 
-| Journey | `JOURNEYS=` | What it exercises | p95 budget |
-|---|---|---|---|
-| Get user | `get-user` | `GET /users/:userId` over a pool of seeded users. Mostly served from the in-memory `UserLoader` cache | 50 ms |
-| Get users by ids | `get-users-by-ids` | `POST /internal/users/get-by-ids` with 10 random ids, as an internal caller | 75 ms |
-| User lifecycle | `user-lifecycle` | The write path: `POST /users`, `GET` it back, `PATCH`, `DELETE` | 100 ms |
+| Journey          | `JOURNEYS=`        | What it exercises                                                                                     | p95 budget |
+| ---------------- | ------------------ | ----------------------------------------------------------------------------------------------------- | ---------- |
+| Get user         | `get-user`         | `GET /users/:userId` over a pool of seeded users. Mostly served from the in-memory `UserLoader` cache | 50 ms      |
+| Get users by ids | `get-users-by-ids` | `POST /internal/users/get-by-ids` with 10 random ids, as an internal caller                           | 75 ms      |
+| User lifecycle   | `user-lifecycle`   | The write path: `POST /users`, `GET` it back, `PATCH`, `DELETE`                                       | 100 ms     |
 
 Budgets are per request, held only under load (a smoke run checks failures only, because single
 requests include every cold cache and connection). They live in
@@ -96,28 +96,28 @@ last profile window reaches Pyroscope before the container goes.
 Anything the runner does not recognise goes to `k6 run`, so `-e NAME=value` reaches the script's
 `__ENV`. The variables the script reads:
 
-| Variable | Default | What it does |
-|---|---|---|
-| `TEST_TYPE` | `average-load` | `smoke` (one iteration of every journey), `average-load` (5 VUs, 60s hold), `stress` (20 VUs, 3m hold) |
-| `JOURNEYS` | all | Comma-separated subset of the journeys above |
-| `VUS` | per profile | VUs per journey. Each journey ramps to it over 10s, holds, and ramps down over 10s |
-| `DURATION` | per profile | The hold between the two ramps |
-| `THINK_TIME` | `0.1` | Seconds each VU sleeps between iterations. `0` for maximum pressure |
-| `SEED_USERS` | `100` | Users the runner creates for the read journeys before k6 starts (read by the runner from the same `-e`) |
-| `BATCH_SIZE` | `10` | Ids per `get-users-by-ids` request |
+| Variable     | Default        | What it does                                                                                            |
+| ------------ | -------------- | ------------------------------------------------------------------------------------------------------- |
+| `TEST_TYPE`  | `average-load` | `smoke` (one iteration of every journey), `average-load` (5 VUs, 60s hold), `stress` (20 VUs, 3m hold)  |
+| `JOURNEYS`   | all            | Comma-separated subset of the journeys above                                                            |
+| `VUS`        | per profile    | VUs per journey. Each journey ramps to it over 10s, holds, and ramps down over 10s                      |
+| `DURATION`   | per profile    | The hold between the two ramps                                                                          |
+| `THINK_TIME` | `0.1`          | Seconds each VU sleeps between iterations. `0` for maximum pressure                                     |
+| `SEED_USERS` | `100`          | Users the runner creates for the read journeys before k6 starts (read by the runner from the same `-e`) |
+| `BATCH_SIZE` | `10`           | Ids per `get-users-by-ids` request                                                                      |
 
 The runner's own flags, recognised wherever they appear (including after the `--` that `node --run`
 needs before forwarded arguments):
 
-| Flag | What it does |
-|---|---|
-| `--keep` | Leave the stack up afterwards, for more runs against warm caches |
-| `--profiling` | Start Pyroscope and profile the service during the run |
-| `--no-docker` | Leave the containers alone, up and down |
-| `--no-migrate` | Skip the migrations |
-| `--no-probe`, `--no-service` | Do not start that process; the run uses whatever answers on its port. Against a `--keep` stack the run joins it: it leaves the stack's containers and record alone, and `perf:down` still takes the stack down |
-| `--purge-profiles` | With `down`, delete the Pyroscope volume too |
-| `--k6=local`, `--k6=docker` | Force one k6 instead of picking whichever is available. With Docker k6 the service listens on `0.0.0.0` instead of loopback, which exposes it to your network while the stack is up; the probe, which serves every statement's SQL text, stays on loopback. A stack brought up for a local k6 records that, and `perf:k6:docker` against it refuses and says to bring it up with `-- --k6=docker` |
+| Flag                         | What it does                                                                                                                                                                                                                                                                                                                                                                                      |
+| ---------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `--keep`                     | Leave the stack up afterwards, for more runs against warm caches                                                                                                                                                                                                                                                                                                                                  |
+| `--profiling`                | Start Pyroscope and profile the service during the run                                                                                                                                                                                                                                                                                                                                            |
+| `--no-docker`                | Leave the containers alone, up and down                                                                                                                                                                                                                                                                                                                                                           |
+| `--no-migrate`               | Skip the migrations                                                                                                                                                                                                                                                                                                                                                                               |
+| `--no-probe`, `--no-service` | Do not start that process; the run uses whatever answers on its port. Against a `--keep` stack the run joins it: it leaves the stack's containers and record alone, and `perf:down` still takes the stack down                                                                                                                                                                                    |
+| `--purge-profiles`           | With `down`, delete the Pyroscope volume too                                                                                                                                                                                                                                                                                                                                                      |
+| `--k6=local`, `--k6=docker`  | Force one k6 instead of picking whichever is available. With Docker k6 the service listens on `0.0.0.0` instead of loopback, which exposes it to your network while the stack is up; the probe, which serves every statement's SQL text, stays on loopback. A stack brought up for a local k6 records that, and `perf:k6:docker` against it refuses and says to bring it up with `-- --k6=docker` |
 
 ### Holding the stack open
 
@@ -267,19 +267,19 @@ runPerfStack ──► service :9080/metrics, probe :3323/db-stats
 
 Every file here:
 
-| File | What it is |
-|---|---|
-| [`runPerfStack.ts`](runPerfStack.ts) | The runner: lifecycle, env, ports |
-| [`runnerOptions.ts`](runnerOptions.ts) | Its flag parsing and port retargeting, split out so it is testable |
-| [`auth.ts`](auth.ts) | The key pair and the JWT the run authenticates with |
-| [`seed.ts`](seed.ts) | Creates and deletes the users the read journeys draw from |
-| [`perf.env`](perf.env) | The service's configuration for a run |
-| [`docker-compose.perf.yml`](docker-compose.perf.yml) | The containers |
-| [`postgres-init.sh`](postgres-init.sh) | Creates `pg_stat_statements` |
-| [`probe/server.ts`](probe/server.ts) | The database probe |
-| [`k6/user-journeys.js`](k6/user-journeys.js) | The k6 script: journeys and summary |
-| [`k6/lib/config.js`](k6/lib/config.js) | Load profiles, journey selection, scenarios, thresholds, budgets |
-| [`k6/lib/report.js`](k6/lib/report.js) | The markdown report |
+| File                                                 | What it is                                                         |
+| ---------------------------------------------------- | ------------------------------------------------------------------ |
+| [`runPerfStack.ts`](runPerfStack.ts)                 | The runner: lifecycle, env, ports                                  |
+| [`runnerOptions.ts`](runnerOptions.ts)               | Its flag parsing and port retargeting, split out so it is testable |
+| [`auth.ts`](auth.ts)                                 | The key pair and the JWT the run authenticates with                |
+| [`seed.ts`](seed.ts)                                 | Creates and deletes the users the read journeys draw from          |
+| [`perf.env`](perf.env)                               | The service's configuration for a run                              |
+| [`docker-compose.perf.yml`](docker-compose.perf.yml) | The containers                                                     |
+| [`postgres-init.sh`](postgres-init.sh)               | Creates `pg_stat_statements`                                       |
+| [`probe/server.ts`](probe/server.ts)                 | The database probe                                                 |
+| [`k6/user-journeys.js`](k6/user-journeys.js)         | The k6 script: journeys and summary                                |
+| [`k6/lib/config.js`](k6/lib/config.js)               | Load profiles, journey selection, scenarios, thresholds, budgets   |
+| [`k6/lib/report.js`](k6/lib/report.js)               | The markdown report                                                |
 
 ### Configuration
 
@@ -318,16 +318,16 @@ Every one is off the default, so the stack runs next to the root `docker-compose
 `pnpm test` without evicting either, and every one but the metrics port is overridable. The variable
 moves the container or the process, and the runner rewrites the matching address in `perf.env`.
 
-| What | Port | Variable |
-|---|---|---|
-| The service | 3100 | `PERF_SERVICE_PORT` |
+| What                  | Port | Variable                       |
+| --------------------- | ---- | ------------------------------ |
+| The service           | 3100 | `PERF_SERVICE_PORT`            |
 | The service's metrics | 9080 | none: fixed in `metricsPlugin` |
-| Database probe | 3323 | `PERF_PROBE_PORT` |
-| Postgres | 5452 | `PERF_POSTGRES_PORT` |
-| Redis | 6380 | `PERF_REDIS_PORT` |
-| RabbitMQ | 5673 | `PERF_RABBITMQ_PORT` |
-| fauxqs | 4568 | `PERF_FAUXQS_PORT` |
-| Pyroscope | 4041 | `PERF_PYROSCOPE_PORT` |
+| Database probe        | 3323 | `PERF_PROBE_PORT`              |
+| Postgres              | 5452 | `PERF_POSTGRES_PORT`           |
+| Redis                 | 6380 | `PERF_REDIS_PORT`              |
+| RabbitMQ              | 5673 | `PERF_RABBITMQ_PORT`           |
+| fauxqs                | 4568 | `PERF_FAUXQS_PORT`             |
+| Pyroscope             | 4041 | `PERF_PYROSCOPE_PORT`          |
 
 The metrics port is shared by every service built from this template with `METRICS_ENABLED=true`,
 so only one of them can be under load at a time. `PERF_*_IMAGE` substitutes a different image for

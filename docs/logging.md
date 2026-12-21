@@ -27,7 +27,6 @@ For REST API calls this value is automatically filled by `req.reqContext.logger`
 - In order to preserve `x-request-id` across the multiple webservices involved in the flow, all API calls to other webservices must include `reqContext` or explicitly set the `x-request-id` header.
 
 - It should be easy to understand what has happened:
-
   - message field must include clear, human-readable, unambiguous explanation of what has happened;
   - identifiers of key entities involved in the current step of the flow (e. g. a user or content unit) must be included (e. g. as fields `userId` and `contentUnitId`);
   - All significant steps of the flow should have a separate log entry, so that it is easy to determine which steps have occurred prior to the issue, and which may have not happened at all.
@@ -40,15 +39,12 @@ For REST API calls this value is automatically filled by `req.reqContext.logger`
 We recommend using the following logging levels:
 
 - ERROR: Something has failed during the execution of the flow, and this is our fault. We have to fix it. Everything with a log level ERROR should also be reported to BugSnag, and needs to be investigated and addressed with a high priority. Everything that doesn’t need to be fixed shouldn’t use the ERROR level, so that there is a clear visibility of real issues.
-
   - Example of an error: connection failure when sending a request, and all the retries have failed
 
 - WARN: Whenever there is a system behaviour that deviates from expected, but isn’t necessarily an issue, we use WARN log level. This level requires attention of engineers, but doesn’t always require action;
-
   - Examples of warnings: an operation took longer to execute than the expected threshold, or some parameter had an unexpected value, but that wasn’t critical for the execution of the flow
 
 - INFO: When a domain event has happened, we create an INFO log entry.
-
   - Examples: user was created, Translation was reviewed.
 
 - DEBUG: When a meaningful internal event has happened, we create a DEBUG entry.
