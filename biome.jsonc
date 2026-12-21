@@ -12,6 +12,11 @@
       "!**/dist",
       "!**/coverage",
       "!packages",
+      // Written by tools: pnpm, the release workflow and envase (docs:generate)
+      "!pnpm-lock.yaml",
+      "!pnpm-workspace.yaml",
+      "!CHANGELOG.md",
+      "!docs/environment-variables.md",
       // Load-test output and the key pair the runner generates, all gitignored
       "!perf/.auth",
       "!perf/k6/k6-summary.json",

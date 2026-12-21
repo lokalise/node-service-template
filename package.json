@@ -116,7 +116,7 @@
   "devDependencies": {
     "@amplitude/analytics-types": "^2.11.1",
     "@biomejs/biome": "2.6.10",
-    "@lokalise/biome-config": "^4.0.0",
+    "@lokalise/biome-config": "^5.0.0",
     "@lokalise/load-testing-utils": "^2.0.0",
     "@lokalise/tsconfig": "^5.0.0",
     "@lokalise/universal-testing-utils": "^5.0.1",

@@ -361,8 +361,8 @@ importers:
         specifier: 2.6.10
         version: 2.6.10
       '@lokalise/biome-config':
-        specifier: ^4.0.0
-        version: 4.0.0
+        specifier: ^5.0.0
+        version: 5.0.0(@biomejs/biome@2.6.10)
       '@lokalise/load-testing-utils':
         specifier: ^2.0.0
         version: 2.0.0(postgres@4.3.0)
@@ -1167,8 +1167,10 @@ packages:
       toad-scheduler: ^4.2.0
       zod: '>=4.5.0 <5.0.0'
 
-  '@lokalise/biome-config@4.0.0':
-    resolution: {integrity: sha512-ShVhPJpEiXcEu+yhusmg6053YP4oHhMa5/Lzm9gPkIElpmGwsnoaclaKPOa9uMZYz2UfynRD3J3PKwts/nl46Q==}
+  '@lokalise/biome-config@5.0.0':
+    resolution: {integrity: sha512-ZtK58OBgMnSV0Ix5qxBW/csTiZNEMEplEu0WBpemStaWue1bc5bLCnoWqbZE6598Z1vGlBnqq83TWGlw6T5NMA==}
+    peerDependencies:
+      '@biomejs/biome': ^2.6.4
 
   '@lokalise/config@1.0.3':
     resolution: {integrity: sha512-Q53v9wPci0vETOGvb1bcLSocOsjlcK+lV2etWqVFD0RMenM44c6AZvDZE4ZfsnSm68q7reQpnSSYVw9rnHguRw==}
@@ -6061,7 +6063,9 @@ snapshots:
       - dd-trace
       - supports-color
 
-  '@lokalise/biome-config@4.0.0': {}
+  '@lokalise/biome-config@5.0.0(@biomejs/biome@2.6.10)':
+    dependencies:
+      '@biomejs/biome': 2.6.10
 
   '@lokalise/config@1.0.3(envase@2.1.0)(zod@4.6.7)':
     dependencies:
