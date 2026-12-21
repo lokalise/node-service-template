@@ -69,7 +69,7 @@
     "@lokalise/backend-http-client": "^14.0.0",
     "@lokalise/background-jobs-common": "^19.1.0",
     "@lokalise/config": "^1.0.3",
-    "@lokalise/errors": "^2.2.0",
+    "@lokalise/errors": "^2.3.0",
     "@lokalise/fastify-api-contracts": "^9.0.0",
     "@lokalise/fastify-extras": "^39.0.0",
     "@lokalise/healthcheck-utils": "^8.0.2",
