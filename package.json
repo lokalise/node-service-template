@@ -90,7 +90,7 @@
     "@opentelemetry/exporter-trace-otlp-grpc": "0.302.0",
     "@opentelemetry/instrumentation": "^0.302.0",
     "@prometheus-io/client": "^0.16.1",
-    "amqplib": "^2.4.3",
+    "amqplib": "^2.4.4",
     "awilix": "^14.0.2",
     "awilix-manager": "^7.2.0",
     "bullmq": "^6.7.13",
