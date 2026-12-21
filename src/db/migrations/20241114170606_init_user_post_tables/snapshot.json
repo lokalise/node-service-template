@@ -1,8 +1,74 @@
 {
+  "type": "base",
+  "version": "10",
+  "dialect": "postgres",
   "id": "4a8f3238-87cc-4b5f-ad9c-5071375bb015",
   "prevIds": ["00000000-0000-0000-0000-000000000000"],
-  "version": "8",
-  "dialect": "postgres",
+  "footprints": [
+    {
+      "statementType": "create_schema",
+      "statementTarget": ["schema", "post"],
+      "writes": ["s|sch|post", "n|sch|post", "e|sch|post"]
+    },
+    {
+      "statementType": "create_schema",
+      "statementTarget": ["schema", "user"],
+      "writes": ["s|sch|user", "n|sch|user", "e|sch|user"]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": ["table", "post", "post"],
+      "writes": [
+        "s|tbl|post.post",
+        "n|tbl|post.post",
+        "e|tbl|post.post",
+        "n|rel|post.post",
+        "n|type|post.post",
+        "n|rel|post.post_pkey"
+      ],
+      "reads": ["n|sch|post"]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": ["table", "user", "profile"],
+      "writes": [
+        "s|tbl|user.profile",
+        "n|tbl|user.profile",
+        "e|tbl|user.profile",
+        "n|rel|user.profile",
+        "n|type|user.profile",
+        "n|rel|user.profile_pkey",
+        "n|rel|user.profile_email_unique",
+        "n|rel|user.profile_user_id_unique"
+      ],
+      "reads": ["n|sch|user"]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": ["table", "user", "user"],
+      "writes": [
+        "s|tbl|user.user",
+        "n|tbl|user.user",
+        "e|tbl|user.user",
+        "n|rel|user.user",
+        "n|type|user.user",
+        "n|rel|user.user_pkey",
+        "n|rel|user.user_email_unique"
+      ],
+      "reads": ["n|sch|user"]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": ["index", "post", "post", "author_id_idx"],
+      "writes": [
+        "s|idx|post.author_id_idx",
+        "n|idx|post.author_id_idx",
+        "e|idx|post.author_id_idx",
+        "n|rel|post.author_id_idx"
+      ],
+      "reads": ["n|tbl|post.post", "n|sch|post", "n|col|post.post.author_id"]
+    }
+  ],
   "ddl": [
     {
       "name": "post",
@@ -13,20 +79,27 @@
       "entityType": "schemas"
     },
     {
-      "isRlsEnabled": false,
-      "name": "post",
       "schema": "post",
+      "name": "post",
+      "isRlsEnabled": false,
       "entityType": "tables"
     },
     {
-      "columns": ["id"],
-      "nameExplicit": false,
-      "name": "post_pkey",
-      "schema": "post",
-      "table": "post",
-      "entityType": "pks"
+      "schema": "user",
+      "name": "profile",
+      "isRlsEnabled": false,
+      "entityType": "tables"
     },
     {
+      "schema": "user",
+      "name": "user",
+      "isRlsEnabled": false,
+      "entityType": "tables"
+    },
+    {
+      "schema": "post",
+      "table": "post",
+      "name": "id",
       "type": "uuid",
       "typeSchema": null,
       "notNull": true,
@@ -34,12 +107,12 @@
       "default": "gen_random_uuid()",
       "generated": null,
       "identity": null,
-      "name": "id",
-      "schema": "post",
-      "table": "post",
       "entityType": "columns"
     },
     {
+      "schema": "post",
+      "table": "post",
+      "name": "created_at",
       "type": "timestamp with time zone",
       "typeSchema": null,
       "notNull": true,
@@ -47,12 +120,12 @@
       "default": "now()",
       "generated": null,
       "identity": null,
-      "name": "created_at",
-      "schema": "post",
-      "table": "post",
       "entityType": "columns"
     },
     {
+      "schema": "post",
+      "table": "post",
+      "name": "updated_at",
       "type": "timestamp with time zone",
       "typeSchema": null,
       "notNull": false,
@@ -60,12 +133,12 @@
       "default": null,
       "generated": null,
       "identity": null,
-      "name": "updated_at",
-      "schema": "post",
-      "table": "post",
       "entityType": "columns"
     },
     {
+      "schema": "post",
+      "table": "post",
+      "name": "title",
       "type": "varchar(256)",
       "typeSchema": null,
       "notNull": true,
@@ -73,12 +146,12 @@
       "default": null,
       "generated": null,
       "identity": null,
-      "name": "title",
-      "schema": "post",
-      "table": "post",
       "entityType": "columns"
     },
     {
+      "schema": "post",
+      "table": "post",
+      "name": "content",
       "type": "varchar",
       "typeSchema": null,
       "notNull": false,
@@ -86,12 +159,12 @@
       "default": null,
       "generated": null,
       "identity": null,
-      "name": "content",
-      "schema": "post",
-      "table": "post",
       "entityType": "columns"
     },
     {
+      "schema": "post",
+      "table": "post",
+      "name": "published",
       "type": "boolean",
       "typeSchema": null,
       "notNull": false,
@@ -99,12 +172,12 @@
       "default": "false",
       "generated": null,
       "identity": null,
-      "name": "published",
-      "schema": "post",
-      "table": "post",
       "entityType": "columns"
     },
     {
+      "schema": "post",
+      "table": "post",
+      "name": "author_id",
       "type": "varchar",
       "typeSchema": null,
       "notNull": true,
@@ -112,12 +185,142 @@
       "default": null,
       "generated": null,
       "identity": null,
-      "name": "author_id",
-      "schema": "post",
-      "table": "post",
       "entityType": "columns"
     },
     {
+      "schema": "user",
+      "table": "profile",
+      "name": "id",
+      "type": "uuid",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "gen_random_uuid()",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "user",
+      "table": "profile",
+      "name": "bio",
+      "type": "varchar",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "user",
+      "table": "profile",
+      "name": "age",
+      "type": "integer",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "user",
+      "table": "profile",
+      "name": "email",
+      "type": "varchar",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "user",
+      "table": "profile",
+      "name": "user_id",
+      "type": "uuid",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "user",
+      "table": "user",
+      "name": "id",
+      "type": "uuid",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "gen_random_uuid()",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "user",
+      "table": "user",
+      "name": "age",
+      "type": "integer",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "user",
+      "table": "user",
+      "name": "email",
+      "type": "varchar",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "user",
+      "table": "user",
+      "name": "name",
+      "type": "varchar",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "user",
+      "table": "user",
+      "name": "internal_note",
+      "type": "varchar",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "post",
+      "table": "post",
+      "name": "author_id_idx",
       "nameExplicit": true,
       "columns": [
         {
@@ -132,197 +335,58 @@
       "where": null,
       "with": "",
       "method": "btree",
-      "concurrently": false,
-      "name": "author_id_idx",
-      "schema": "post",
-      "table": "post",
       "entityType": "indexes"
     },
     {
-      "isRlsEnabled": false,
-      "name": "profile",
-      "schema": "user",
-      "entityType": "tables"
-    },
-    {
+      "schema": "post",
+      "table": "post",
+      "name": "post_pkey",
       "columns": ["id"],
       "nameExplicit": false,
-      "name": "profile_pkey",
-      "schema": "user",
-      "table": "profile",
       "entityType": "pks"
     },
     {
-      "type": "uuid",
-      "typeSchema": null,
-      "notNull": true,
-      "dimensions": 0,
-      "default": "gen_random_uuid()",
-      "generated": null,
-      "identity": null,
-      "name": "id",
       "schema": "user",
       "table": "profile",
-      "entityType": "columns"
+      "name": "profile_pkey",
+      "columns": ["id"],
+      "nameExplicit": false,
+      "entityType": "pks"
     },
     {
-      "type": "varchar",
-      "typeSchema": null,
-      "notNull": false,
-      "dimensions": 0,
-      "default": null,
-      "generated": null,
-      "identity": null,
-      "name": "bio",
+      "schema": "user",
+      "table": "user",
+      "name": "user_pkey",
+      "columns": ["id"],
+      "nameExplicit": false,
+      "entityType": "pks"
+    },
+    {
       "schema": "user",
       "table": "profile",
-      "entityType": "columns"
-    },
-    {
-      "type": "integer",
-      "typeSchema": null,
-      "notNull": false,
-      "dimensions": 0,
-      "default": null,
-      "generated": null,
-      "identity": null,
-      "name": "age",
-      "schema": "user",
-      "table": "profile",
-      "entityType": "columns"
-    },
-    {
-      "type": "varchar",
-      "typeSchema": null,
-      "notNull": true,
-      "dimensions": 0,
-      "default": null,
-      "generated": null,
-      "identity": null,
-      "name": "email",
-      "schema": "user",
-      "table": "profile",
-      "entityType": "columns"
-    },
-    {
-      "type": "uuid",
-      "typeSchema": null,
-      "notNull": true,
-      "dimensions": 0,
-      "default": null,
-      "generated": null,
-      "identity": null,
-      "name": "user_id",
-      "schema": "user",
-      "table": "profile",
-      "entityType": "columns"
-    },
-    {
+      "name": "profile_email_unique",
       "nameExplicit": false,
       "columns": ["email"],
       "nullsNotDistinct": false,
-      "name": "profile_email_unique",
-      "schema": "user",
-      "table": "profile",
       "entityType": "uniques"
     },
     {
+      "schema": "user",
+      "table": "profile",
+      "name": "profile_user_id_unique",
       "nameExplicit": false,
       "columns": ["user_id"],
       "nullsNotDistinct": false,
-      "name": "profile_user_id_unique",
-      "schema": "user",
-      "table": "profile",
       "entityType": "uniques"
     },
     {
-      "isRlsEnabled": false,
-      "name": "user",
-      "schema": "user",
-      "entityType": "tables"
-    },
-    {
-      "columns": ["id"],
-      "nameExplicit": false,
-      "name": "user_pkey",
       "schema": "user",
       "table": "user",
-      "entityType": "pks"
-    },
-    {
-      "type": "uuid",
-      "typeSchema": null,
-      "notNull": true,
-      "dimensions": 0,
-      "default": "gen_random_uuid()",
-      "generated": null,
-      "identity": null,
-      "name": "id",
-      "schema": "user",
-      "table": "user",
-      "entityType": "columns"
-    },
-    {
-      "type": "integer",
-      "typeSchema": null,
-      "notNull": false,
-      "dimensions": 0,
-      "default": null,
-      "generated": null,
-      "identity": null,
-      "name": "age",
-      "schema": "user",
-      "table": "user",
-      "entityType": "columns"
-    },
-    {
-      "type": "varchar",
-      "typeSchema": null,
-      "notNull": true,
-      "dimensions": 0,
-      "default": null,
-      "generated": null,
-      "identity": null,
-      "name": "email",
-      "schema": "user",
-      "table": "user",
-      "entityType": "columns"
-    },
-    {
-      "type": "varchar",
-      "typeSchema": null,
-      "notNull": true,
-      "dimensions": 0,
-      "default": null,
-      "generated": null,
-      "identity": null,
-      "name": "name",
-      "schema": "user",
-      "table": "user",
-      "entityType": "columns"
-    },
-    {
-      "type": "varchar",
-      "typeSchema": null,
-      "notNull": true,
-      "dimensions": 0,
-      "default": null,
-      "generated": null,
-      "identity": null,
-      "name": "internal_note",
-      "schema": "user",
-      "table": "user",
-      "entityType": "columns"
-    },
-    {
+      "name": "user_email_unique",
       "nameExplicit": false,
       "columns": ["email"],
       "nullsNotDistinct": false,
-      "name": "user_email_unique",
-      "schema": "user",
-      "table": "user",
       "entityType": "uniques"
     }
-  ],
-  "renames": []
+  ]
 }
