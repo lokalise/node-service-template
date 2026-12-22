@@ -18,12 +18,12 @@ services:
       - ./scripts/db/init-dbs.sh:/docker-entrypoint-initdb.d/init-dbs.sh
 
   redis:
-    image: redis:7.4.5-alpine
-    command: redis-server --requirepass sOmE_sEcUrE_pAsS
+    image: valkey/valkey:7.2.6-alpine
+    command: valkey-server --requirepass sOmE_sEcUrE_pAsS
     ports:
       - ${DOCKER_REDIS_PORT:-6379}:6379
     healthcheck:
-      test: ["CMD-SHELL", "redis-cli -a sOmE_sEcUrE_pAsS ping | grep PONG"]
+      test: ["CMD-SHELL", "valkey-cli -a sOmE_sEcUrE_pAsS ping | grep PONG"]
       interval: 2s
       timeout: 5s
       retries: 10
