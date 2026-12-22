@@ -279,7 +279,6 @@ export async function getApp(
   const externalDependencies: ExternalDependencies = {
     app,
     logger: app.log,
-    monitoringEnabled: !!configOverrides.monitoringEnabled,
   }
   diContext.registerDependencies(
     {
@@ -309,10 +308,9 @@ export async function getApp(
       disablePrometheusRequestLogging: true,
     })
 
-    // Collection is driven by QueueMetricsCollectJob, so only one instance polls the queues.
+    // Every instance reports the counts of the whole queue; aggregate across pods with avg or max, not sum.
     await app.register(bullMqMetricsPlugin, {
       redisConfigs: [config.redis],
-      collectionOptions: { type: 'manual' },
     })
   }
 
