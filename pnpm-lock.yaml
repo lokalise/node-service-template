@@ -209,6 +209,9 @@ importers:
       '@fastify/swagger':
         specifier: ^9.10.0
         version: 9.10.0(supports-color@7.2.0)
+      '@kubiks/otel-drizzle':
+        specifier: ^2.1.0
+        version: 2.1.0(@opentelemetry/api@1.10.0)(drizzle-orm@1.0.0-rc.6(@opentelemetry/api@1.10.0)(@types/pg@8.15.6)(postgres@4.3.0)(valibot@1.5.0(typescript@7.0.2))(zod@4.6.7))
       '@lokalise/api-contracts':
         specifier: ^9.0.2
         version: 9.0.2(zod@4.6.7)
@@ -912,6 +915,13 @@ packages:
 
   '@js-sdsl/ordered-map@4.4.2':
     resolution: {integrity: sha512-iUKgm52T8HOE/makSxjqoWhe95ZJA1/G1sYsGev2JDKUSS14KAgg1LHb+Ba+IPow0xflbnSkOsZcO08C7w1gYw==}
+
+  '@kubiks/otel-drizzle@2.1.0':
+    resolution: {integrity: sha512-9UHb0od3jwa6zTWMyEYPIZcUq5PDaziCmQLMLakSK2zeqy12SFZ3SAGWXJTgEr8valn/Wa+DKVs+Z3aqKQUpvg==}
+    engines: {node: ^18.19.0 || >=20.6.0}
+    peerDependencies:
+      '@opentelemetry/api': '>=1.9.0 <2.0.0'
+      drizzle-orm: '>=0.28.0'
 
   '@lokalise/api-contracts@9.0.2':
     resolution: {integrity: sha512-5WKVLgVoiZnv2L5SKpdExMH5IBdNJvWsz7ptsa3/NxweTgqEjzXoS198G7MespovFtCv4FLx9huKcr08SF05dQ==}
@@ -5425,6 +5435,11 @@ snapshots:
       '@jridgewell/sourcemap-codec': 1.6.0
 
   '@js-sdsl/ordered-map@4.4.2': {}
+
+  '@kubiks/otel-drizzle@2.1.0(@opentelemetry/api@1.10.0)(drizzle-orm@1.0.0-rc.6(@opentelemetry/api@1.10.0)(@types/pg@8.15.6)(postgres@4.3.0)(valibot@1.5.0(typescript@7.0.2))(zod@4.6.7))':
+    dependencies:
+      '@opentelemetry/api': 1.10.0
+      drizzle-orm: 1.0.0-rc.6(@opentelemetry/api@1.10.0)(@types/pg@8.15.6)(postgres@4.3.0)(valibot@1.5.0(typescript@7.0.2))(zod@4.6.7)
 
   '@lokalise/api-contracts@9.0.2(zod@4.6.7)':
     dependencies:
