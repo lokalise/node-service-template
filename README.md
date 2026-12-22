@@ -130,7 +130,7 @@ build the contracts first:
    pnpm run docker:start:dev
    ```
 
-   This starts PostgreSQL, Redis, RabbitMQ, and [fauxqs](https://github.com/kibertoad/fauxqs) (local SQS/SNS emulator).
+   This starts PostgreSQL, Valkey (Redis-compatible), RabbitMQ, and [fauxqs](https://github.com/kibertoad/fauxqs) (local SQS/SNS emulator).
    - Database is initialized via [scripts/db/init-dbs.sh](./scripts/db/init-dbs.sh).
    - SQS/SNS queues, topics, and subscriptions are seeded from [scripts/fauxqs-init.json](./scripts/fauxqs-init.json). The service only locates them, see [SNS/SQS resources](#snssqs-resources).
 

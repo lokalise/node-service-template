@@ -43,8 +43,8 @@ services:
       retries: 30
 
   redis:
-    image: ${PERF_REDIS_IMAGE:-redis:7.4.5-alpine}
-    command: redis-server --requirepass sOmE_sEcUrE_pAsS
+    image: ${PERF_REDIS_IMAGE:-valkey/valkey:7.2.6-alpine}
+    command: valkey-server --requirepass sOmE_sEcUrE_pAsS
     ports:
       - "127.0.0.1:${PERF_REDIS_PORT:-6380}:6379"
     # The image declares /data as a volume, so without this every run would leave an
@@ -52,7 +52,7 @@ services:
     tmpfs:
       - /data
     healthcheck:
-      test: ["CMD-SHELL", "redis-cli -a sOmE_sEcUrE_pAsS ping | grep PONG"]
+      test: ["CMD-SHELL", "valkey-cli -a sOmE_sEcUrE_pAsS ping | grep PONG"]
       interval: 2s
       timeout: 5s
       retries: 15
