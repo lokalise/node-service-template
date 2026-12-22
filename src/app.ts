@@ -12,6 +12,7 @@ import {
   amplitudePlugin,
   apiDocumentationPlugin,
   apiVisibilityPlugin,
+  bullMqMetricsPlugin,
   commonSyncHealthcheckPlugin,
   createErrorHandler,
   getFastifyAppLoggingConfig,
@@ -278,6 +279,7 @@ export async function getApp(
   const externalDependencies: ExternalDependencies = {
     app,
     logger: app.log,
+    monitoringEnabled: !!configOverrides.monitoringEnabled,
   }
   diContext.registerDependencies(
     {
@@ -305,6 +307,12 @@ export async function getApp(
       errorObjectResolver: (err, correlationId) => ({ err, 'x-request-id': correlationId }),
       logger,
       disablePrometheusRequestLogging: true,
+    })
+
+    // Collection is driven by QueueMetricsCollectJob, so only one instance polls the queues.
+    await app.register(bullMqMetricsPlugin, {
+      redisConfigs: [config.redis],
+      collectionOptions: { type: 'manual' },
     })
   }
 

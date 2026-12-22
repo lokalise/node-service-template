@@ -29,6 +29,7 @@ import { drizzle, type PostgresJsDatabase } from 'drizzle-orm/postgres-js'
 import { Redis } from 'ioredis'
 import {
   AbstractModule,
+  asPeriodicJobClass,
   asSingletonClass,
   asSingletonFunction,
   type DependencyInjectionOptions,
@@ -47,6 +48,7 @@ import { type UsersModuleDependencies, userBullmqQueues } from '../modules/users
 import { type Config, getConfig, nodeEnv, SERVICE_NAME } from './config.ts'
 import { FakeAmplitude } from './fakes/FakeAmplitude.ts'
 import { DbHealthcheck, RedisHealthcheck } from './healthchecks/healthchecks.ts'
+import { QueueMetricsCollectJob } from './jobs/QueueMetricsCollectJob.ts'
 import { MessageProcessingMetricsManager } from './metrics/MessageProcessingMetricsManager.ts'
 import { PublisherManagerAdapter } from './PublisherManagerAdapter.ts'
 
@@ -54,6 +56,8 @@ export type ExternalDependencies = {
   app?: AppInstance
   logger: CommonLogger
   amqpConnection?: Connection
+  /** Whether the metrics plugins are registered on `app`; gates the jobs that feed them. */
+  monitoringEnabled?: boolean
 }
 export type DependencyOverrides = Partial<DiConfig>
 export type Dependencies = CommonDependencies & UsersModuleDependencies
@@ -323,6 +327,23 @@ export class CommonModule extends AbstractModule<unknown, ExternalDependencies> 
           HealthcheckRefreshJob.JOB_NAME,
         ),
       }),
+
+      bullmqMetricsCollector: asSingletonFunction(() => {
+        if (!externalDependencies.app?.bullMqMetrics) {
+          throw new Error('app with bullMqMetricsPlugin registered is necessary to collect metrics')
+        }
+        return externalDependencies.app.bullMqMetrics
+      }),
+
+      queueMetricsCollectJob: asPeriodicJobClass(
+        QueueMetricsCollectJob,
+        { jobName: QueueMetricsCollectJob.JOB_NAME, diOptions },
+        {
+          enabled:
+            !!externalDependencies.monitoringEnabled &&
+            isPeriodicJobEnabled(diOptions.periodicJobsEnabled, QueueMetricsCollectJob.JOB_NAME),
+        },
+      ),
 
       dbHealthcheck: asSingletonClass(DbHealthcheck),
       redisHealthcheck: asSingletonClass(RedisHealthcheck),

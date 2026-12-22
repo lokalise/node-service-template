@@ -65,6 +65,9 @@ Service template also comes with a curated set of plugins [installed](./src/app.
 - `fastify-graceful-shutdown` (handling `SEGTERM` gracefully)
 - `fastify-no-icon` (avoiding warnings when sending GET calls via browser)
 - `@lokalise/fastify-extras` -> `metricsPlugin` (exposing Prometheus metrics)
+- `@lokalise/fastify-extras` -> `bullMqMetricsPlugin` (BullMQ queue metrics such as `bullmq_jobs_count` on the same
+  Prometheus endpoint, port 9080; [QueueMetricsCollectJob](./src/infrastructure/jobs/QueueMetricsCollectJob.ts) collects
+  them every 5 seconds from a single instance)
 - `@lokalise/fastify-extras` -> `requestContextProviderPlugin` (storing requestId in AsyncLocalStorage and populating
   requestContext on request)
 - `@lokalise/observability` -> `OpenTelemetryTransactionManager` (creating custom OpenTelemetry spans for background jobs)
