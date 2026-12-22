@@ -1,6 +1,7 @@
 import { SNSClient } from '@aws-sdk/client-sns'
 import { SQSClient } from '@aws-sdk/client-sqs'
 import { STSClient } from '@aws-sdk/client-sts'
+import { instrumentDrizzleClient } from '@kubiks/otel-drizzle'
 import {
   CommonBullmqFactoryNew,
   type ModuleAwareQueueConfiguration,
@@ -167,7 +168,11 @@ export class CommonModule extends AbstractModule<unknown, ExternalDependencies> 
         }: {
           config: CommonDependencies['config']
         }): PostgresJsDatabase & { $client: { end(): Promise<void> } } => {
-          return drizzle(config.db.databaseUrl)
+          const db = drizzle(config.db.databaseUrl)
+          // OTel auto-instrumentation does not cover postgres.js, so without this
+          // queries never show up as spans in traces.
+          instrumentDrizzleClient(db, { dbSystem: 'postgresql' })
+          return db
         },
         {
           public: true,
