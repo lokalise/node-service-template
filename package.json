@@ -98,7 +98,7 @@
     "drizzle-kit": "1.0.0-rc.6",
     "drizzle-orm": "1.0.0-rc.6",
     "envase": "^2.1.0",
-    "fastify": "^5.12.9",
+    "fastify": "^5.12.10",
     "fastify-graceful-shutdown": "^5.0.0",
     "fastify-metrics": "^15.0.2",
     "fastify-no-icon": "^7.0.0",
