@@ -87,7 +87,7 @@
     "@message-queue-toolkit/sqs": "^29.0.0",
     "@node-service-template/api-contracts": "workspace:*",
     "@opentelemetry/api": "^1.10.0",
-    "@opentelemetry/auto-instrumentations-node": "0.84.1",
+    "@opentelemetry/auto-instrumentations-node": "0.85.0",
     "@opentelemetry/exporter-trace-otlp-grpc": "0.302.0",
     "@opentelemetry/instrumentation": "^0.302.0",
     "@prometheus-io/client": "^0.16.1",
