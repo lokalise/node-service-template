@@ -333,8 +333,8 @@ importers:
         specifier: 6.0.0
         version: 6.0.0(supports-color@7.2.0)
       layered-loader:
-        specifier: ^17.0.0
-        version: 17.0.0(ioredis@6.0.0(supports-color@7.2.0))
+        specifier: ^18.0.0
+        version: 18.0.0(ioredis@6.0.0(supports-color@7.2.0))
       opinionated-machine:
         specifier: ^15.0.0
         version: 15.0.0(@lokalise/api-contracts@9.0.2(zod@4.6.7))(@lokalise/fastify-api-contracts@9.0.0(@fastify/sse@0.6.2(fastify@5.12.10))(@lokalise/api-contracts@9.0.2(zod@4.6.7))(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.10.0(supports-color@7.2.0))(fastify@5.12.10)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.10)(zod@4.6.7))(awilix-manager@7.2.0(awilix@14.0.2))(awilix@14.0.2)(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.10.0(supports-color@7.2.0))(fastify@5.12.10)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.10)(zod@4.6.7)
@@ -1192,10 +1192,6 @@ packages:
   '@open-draft/until@2.1.0':
     resolution: {integrity: sha512-U69T3ItWHvLwGg5eJ0n3I62nWuE6ilHlmz7zM0npLBRvPRd7e6NYmg54vvRtP5mZG7kZqZCFVdsTWo7BPtBujg==}
 
-  '@opentelemetry/api-config@0.302.0':
-    resolution: {integrity: sha512-IJboc3K8crc3KMNmDA4Q3G1KYsVwWU9qma+RjEORA8o0KQ17DnC6ARilFBEFEY+ur4IG6cFqJ5YgTkDRWgw85Q==}
-    engines: {node: '>=8.0.0'}
-
   '@opentelemetry/api-config@0.303.0':
     resolution: {integrity: sha512-tpMc1X29W4e7YH8BzHxXPZJUXVQ8QwEngXUVq0QgzlgB8IhBIh7MvZ8EO8t1HWAo1Jo3ZX0FEqEMYpHwn2DBzw==}
     engines: {node: '>=8.0.0'}
@@ -1910,12 +1906,6 @@ packages:
 
   '@opentelemetry/instrumentation@0.301.2':
     resolution: {integrity: sha512-14ZUepvK+YiMfhy3Hugh4UuY5THEfVOcsY0+L+DertoVmdh4MTR5H0JvD1IT2jGLKPZiIg+apDCM2CTuGh6UzQ==}
-    engines: {node: '>=22.15.0'}
-    peerDependencies:
-      '@opentelemetry/api': '>=1.10.0 <1.11.0'
-
-  '@opentelemetry/instrumentation@0.302.0':
-    resolution: {integrity: sha512-O0pLYfhVeFakXHMOmaoATv1y6DYAh/mblWbhlJVx4F2rqmBgYJp/cmzi7jaWp3i+2WSLfEJmY4cN0OL9lmSCBw==}
     engines: {node: '>=22.15.0'}
     peerDependencies:
       '@opentelemetry/api': '>=1.10.0 <1.11.0'
@@ -3838,9 +3828,9 @@ packages:
     resolution: {integrity: sha512-p/nXbhSEcu3pZRdkW1OfJhpsVtW1gd4Wa1fnQc9YLiTfAjn0312eMKimbdIQzuZl9aa9xUGaRlP9T/CJE/ditQ==}
     engines: {node: '>=0.10.0'}
 
-  layered-loader@17.0.0:
-    resolution: {integrity: sha512-ofB3sZLjrlJ9b4W5sIT4PiuNldBT4j0Az7lOv26ZQgnqS/3zEBDKxaKgVO0joGvBgoKAOow1iTITjrhaDQiyiw==}
-    engines: {node: '>=22'}
+  layered-loader@18.0.0:
+    resolution: {integrity: sha512-98lEr673jGniExDJxfv3/2hr0DowWHJMpQ8OCyGiKCRhvwE0Up1MjCH+Xa4HG3yZc5+YGy9ai+YUZCee+3PeRQ==}
+    engines: {node: '>=24'}
     peerDependencies:
       ioredis: 6.0.0
     peerDependenciesMeta:
@@ -5841,8 +5831,6 @@ snapshots:
 
   '@open-draft/until@2.1.0': {}
 
-  '@opentelemetry/api-config@0.302.0': {}
-
   '@opentelemetry/api-config@0.303.0': {}
 
   '@opentelemetry/api-logs@0.223.0':
@@ -6886,15 +6874,6 @@ snapshots:
   '@opentelemetry/instrumentation@0.301.2(@opentelemetry/api@1.10.0)(supports-color@7.2.0)':
     dependencies:
       '@opentelemetry/api': 1.10.0
-      import-in-the-middle: 3.5.2
-      require-in-the-middle: 8.0.1(supports-color@7.2.0)
-    transitivePeerDependencies:
-      - supports-color
-
-  '@opentelemetry/instrumentation@0.302.0(@opentelemetry/api@1.10.0)(supports-color@7.2.0)':
-    dependencies:
-      '@opentelemetry/api': 1.10.0
-      '@opentelemetry/api-config': 0.302.0
       import-in-the-middle: 3.5.2
       require-in-the-middle: 8.0.1(supports-color@7.2.0)
     transitivePeerDependencies:
@@ -8688,7 +8667,7 @@ snapshots:
 
   jsonpointer@5.0.1: {}
 
-  layered-loader@17.0.0(ioredis@6.0.0(supports-color@7.2.0)):
+  layered-loader@18.0.0(ioredis@6.0.0(supports-color@7.2.0)):
     dependencies:
       toad-cache: 3.7.4
     optionalDependencies:
