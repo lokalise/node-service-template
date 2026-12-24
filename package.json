@@ -65,7 +65,7 @@
     "@fastify/schedule": "^7.0.2",
     "@fastify/swagger": "^9.10.0",
     "@kubiks/otel-drizzle": "^2.1.0",
-    "@lokalise/api-contracts": "^9.0.2",
+    "@lokalise/api-contracts": "^9.1.0",
     "@lokalise/aws-config": "^12.0.0",
     "@lokalise/backend-http-client": "^14.0.0",
     "@lokalise/background-jobs-common": "^19.1.0",
