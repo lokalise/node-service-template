@@ -12,6 +12,7 @@ import {
   amplitudePlugin,
   apiDocumentationPlugin,
   apiVisibilityPlugin,
+  bullMqMetricsPlugin,
   commonSyncHealthcheckPlugin,
   createErrorHandler,
   getFastifyAppLoggingConfig,
@@ -305,6 +306,11 @@ export async function getApp(
       errorObjectResolver: (err, correlationId) => ({ err, 'x-request-id': correlationId }),
       logger,
       disablePrometheusRequestLogging: true,
+    })
+
+    // Every instance reports the counts of the whole queue; aggregate across pods with avg or max, not sum.
+    await app.register(bullMqMetricsPlugin, {
+      redisConfigs: [config.redis],
     })
   }
 
