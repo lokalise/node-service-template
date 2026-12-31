@@ -116,7 +116,7 @@
   },
   "devDependencies": {
     "@amplitude/analytics-types": "^2.11.1",
-    "@biomejs/biome": "2.6.11",
+    "@biomejs/biome": "2.6.12",
     "@lokalise/biome-config": "^5.0.0",
     "@lokalise/load-testing-utils": "^2.0.0",
     "@lokalise/tsconfig": "^5.0.0",
@@ -134,10 +134,10 @@
     "yaml": "^2.9.1"
   },
   "optionalDependencies": {
-    "@biomejs/cli-darwin-arm64": "^2.6.11",
-    "@biomejs/cli-linux-arm64": "^2.6.11",
-    "@biomejs/cli-linux-x64": "^2.6.11",
-    "@biomejs/cli-win32-x64": "^2.6.11",
+    "@biomejs/cli-darwin-arm64": "^2.6.12",
+    "@biomejs/cli-linux-arm64": "^2.6.12",
+    "@biomejs/cli-linux-x64": "^2.6.12",
+    "@biomejs/cli-win32-x64": "^2.6.12",
     "@esbuild/darwin-arm64": "^0.28.2",
     "@esbuild/linux-arm64": "^0.28.2",
     "@esbuild/linux-x64": "^0.28.2",
