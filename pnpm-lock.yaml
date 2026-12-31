@@ -198,8 +198,8 @@ importers:
         specifier: ^13.2.1
         version: 13.2.1
       '@fastify/jwt':
-        specifier: ^10.2.9
-        version: 10.2.9
+        specifier: ^10.2.10
+        version: 10.2.10
       '@fastify/otel':
         specifier: 1.0.3
         version: 1.0.3(@opentelemetry/api@1.10.0)(supports-color@7.2.0)
@@ -217,7 +217,7 @@ importers:
         version: 9.1.0(zod@4.6.7)
       '@lokalise/aws-config':
         specifier: ^12.0.0
-        version: 12.0.0(a0f01756819f3c197fd23335fe1f75cf)
+        version: 12.0.0(83ec5eba2b0f80038e4dc6ecf8be5f1b)
       '@lokalise/backend-http-client':
         specifier: ^14.0.0
         version: 14.0.0(@lokalise/api-contracts@9.1.0(zod@4.6.7))(zod@4.6.7)
@@ -235,7 +235,7 @@ importers:
         version: 9.0.0(@fastify/sse@0.6.2(fastify@5.12.10))(@lokalise/api-contracts@9.1.0(zod@4.6.7))(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.10.0(supports-color@7.2.0))(fastify@5.12.10)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.10)(zod@4.6.7)
       '@lokalise/fastify-extras':
         specifier: ^39.0.0
-        version: 39.0.0(9bda1c65b997cdff1dca54532bdb3234)
+        version: 39.0.0(7e7bf57b437736009f01ef12ac7de079)
       '@lokalise/healthcheck-utils':
         specifier: ^8.0.2
         version: 8.0.2(@lokalise/background-jobs-common@19.1.1(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(bullmq@6.7.15(ioredis@6.0.0(supports-color@7.2.0)))(dd-trace@6.13.0)(ioredis@6.0.0(supports-color@7.2.0))(pino@10.4.0)(supports-color@7.2.0)(toad-scheduler@4.2.0)(zod@4.6.7))(@prometheus-io/client@0.16.1)(ioredis@6.0.0(supports-color@7.2.0))(supports-color@7.2.0)(toad-scheduler@4.2.0)
@@ -808,6 +808,9 @@ packages:
   '@fastify/error@4.2.1':
     resolution: {integrity: sha512-MYBumuIwP+5MIpXSyKm6/o1Eigcoij186lWUssX3LH5U8KWqU0ktZhzC4CErIX9EJeQeRGI+zJZQWakBlFbUcg==}
 
+  '@fastify/error@5.0.0':
+    resolution: {integrity: sha512-f4/7r4hRbG3rh8a5psj+li3JqwNMRSz4DXpEFqCXGaftdoC8pKUB1lZrg7jfyLikf29fzln41udh9IiIWZ6V7Q==}
+
   '@fastify/fast-json-stringify-compiler@5.1.1':
     resolution: {integrity: sha512-pyxRKk7UpUnnrztP9pF4+ZYxusEQ4LifTyzRdiXmyql1QezNHxO02D25MVU2o4kMeAMYWAjG6RKRlojgkbiDAw==}
 
@@ -817,8 +820,8 @@ packages:
   '@fastify/helmet@13.2.1':
     resolution: {integrity: sha512-MRrH6nA7Xx89yJqYgycvVfzAnXsfoZtpFVRyqy7Kt+WphRDRsnSKjBTHbzruw9sRVGGwW6CcHRliFL7ycRDeiQ==}
 
-  '@fastify/jwt@10.2.9':
-    resolution: {integrity: sha512-jkjTnL6MVKuSw/cyP9ax1N7gY3/ISNzvKC6hlGF2y4AU5kLN9BuI0VqNxBjnbZa3qZp+jwVFVkxhn7kYrmF//w==}
+  '@fastify/jwt@10.2.10':
+    resolution: {integrity: sha512-oX1yIVJ1RTeZs2q0DI1wh5P0CYDTq0OA6+ppr04U18Mr7Wh5V+fuuGKlIO1sbh9lBr5r0AnGK9ZA6bYwq4h1TQ==}
 
   '@fastify/merge-json-schemas@0.2.2':
     resolution: {integrity: sha512-d/gx9sRbUCVgGRGzma46wLcwiY8noTqO2Nmjg/vbTARxHRE5bdh5PIL8s97Lt1X7ScRWRW52eVYxwIoPwIdVUA==}
@@ -5470,6 +5473,8 @@ snapshots:
 
   '@fastify/error@4.2.1': {}
 
+  '@fastify/error@5.0.0': {}
+
   '@fastify/fast-json-stringify-compiler@5.1.1':
     dependencies:
       fast-json-stringify: 7.1.0
@@ -5481,9 +5486,9 @@ snapshots:
       fastify-plugin: 6.0.1
       helmet: 8.3.0
 
-  '@fastify/jwt@10.2.9':
+  '@fastify/jwt@10.2.10':
     dependencies:
-      '@fastify/error': 4.2.1
+      '@fastify/error': 5.0.0
       '@lukeed/ms': 2.0.2
       fast-jwt: 6.3.8
       fastify-plugin: 6.0.1
@@ -5670,12 +5675,12 @@ snapshots:
     dependencies:
       zod: 4.6.7
 
-  '@lokalise/aws-config@12.0.0(a0f01756819f3c197fd23335fe1f75cf)':
+  '@lokalise/aws-config@12.0.0(83ec5eba2b0f80038e4dc6ecf8be5f1b)':
     dependencies:
       '@aws-sdk/client-sns': 3.1192.0
       '@aws-sdk/client-sqs': 3.1192.0
       '@aws-sdk/credential-providers': 3.1192.0
-      '@lokalise/fastify-extras': 39.0.0(9bda1c65b997cdff1dca54532bdb3234)
+      '@lokalise/fastify-extras': 39.0.0(7e7bf57b437736009f01ef12ac7de079)
       '@lokalise/observability': 1.2.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)
       '@lokalise/universal-ts-utils': 4.13.0
       '@message-queue-toolkit/core': 29.0.0(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(dd-trace@6.13.0)(pino@10.4.0)(zod@4.6.7)
@@ -5743,11 +5748,11 @@ snapshots:
     optionalDependencies:
       '@fastify/sse': 0.6.2(fastify@5.12.10)
 
-  '@lokalise/fastify-extras@39.0.0(9bda1c65b997cdff1dca54532bdb3234)':
+  '@lokalise/fastify-extras@39.0.0(7e7bf57b437736009f01ef12ac7de079)':
     dependencies:
       '@amplitude/analytics-node': 1.5.79
       '@fastify/error': 4.2.1
-      '@fastify/jwt': 10.2.9
+      '@fastify/jwt': 10.2.10
       '@fastify/swagger': 9.10.0(supports-color@7.2.0)
       '@lokalise/api-contracts': 9.1.0(zod@4.6.7)
       '@lokalise/background-jobs-common': 19.1.1(@bugsnag/node@9.1.0)(@opentelemetry/api@1.10.0)(bullmq@6.7.15(ioredis@6.0.0(supports-color@7.2.0)))(dd-trace@6.13.0)(ioredis@6.0.0(supports-color@7.2.0))(pino@10.4.0)(supports-color@7.2.0)(toad-scheduler@4.2.0)(zod@4.6.7)
