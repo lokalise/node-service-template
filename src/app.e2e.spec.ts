@@ -4,7 +4,8 @@ import { HealthcheckRefreshJob } from '@lokalise/healthcheck-utils'
 import { validate } from '@readme/openapi-parser'
 import type { AppInstance } from './app.ts'
 import { getApp } from './app.ts'
-import type { Config } from './infrastructure/config.ts'
+import { type Config, SERVICE_NAME } from './infrastructure/config.ts'
+import { UserImportJob } from './modules/users/job-queue-processors/UserImportJob.ts'
 
 describe('app', () => {
   let app: AppInstance
@@ -13,6 +14,7 @@ describe('app', () => {
       monitoringEnabled: true,
       healthchecksEnabled: true,
       periodicJobsEnabled: [HealthcheckRefreshJob.JOB_NAME],
+      jobQueuesEnabled: [UserImportJob.QUEUE_ID],
       app: {
         metrics: {
           isEnabled: true,
@@ -69,6 +71,20 @@ describe('app', () => {
       )
 
       expect(response.result.statusCode).toBe(200)
+    })
+
+    it('Returns BullMQ queue metrics after collection', async () => {
+      await app.bullMqMetrics.collect()
+      const response = await sendGet(
+        buildPool('http://127.0.0.1:9080', { connections: 1 }),
+        '/metrics',
+        TEST_OPTIONS,
+      )
+
+      expect(response.result.statusCode).toBe(200)
+      expect(response.result.body).toContain(
+        `bullmq_jobs_count{status="waiting",queue="${SERVICE_NAME}.user.${UserImportJob.QUEUE_ID}"} 0`,
+      )
     })
 
     it('Returns Prometheus healthcheck metrics', async () => {
